@@ -1,0 +1,7 @@
+# Irvine Auditorium LOD2 — local high-roof normal trial
+
+Targeted the 16 broad sloped central roof faces (29.0–40.5 m elevation). The trial compresses abnormal tangent-space excursions in that selection while preserving variation under 6°. It excludes a 14.9-texel guard around the separately rasterized remaining faces (including the spire, dormers, walls, and the previously corrected low wing). Only the local far Normal candidate differs: 30,948 changed texels, no changes on the 433,881 protected face texels at base resolution; geometry, UV, base color and other textures stay the same. This is a localized test, not a global flat normal.
+
+With 768 deterministic barycentric samples per face, roof samples above 35° deviation fell from 1,190 to 159 at native scale and 609 to 58 at the 8× filtered check. The non-target probes are identical at 1×, 2×, 4× and 8×. The simulated 16× filter is not entirely isolated: 50,997 non-target probes changed, max channel delta 10.66/255. These are synthetic box-downsample/bilinear checks, not game mips.
+
+[Matched original / roof-only trial / bypass control](irvine-roof-local-repair.jpg). Black speckling on the wide roof panels is reduced; bands remain on the northwest roof and at some dormer edges. Do not mark the asset complete. Next verify whether those remaining streaks correspond to padding/UV ownership, local tangent handedness, or remaining untouched sector edges before trying a same-tier rebake. No assets transferred, no Editor or game run.
