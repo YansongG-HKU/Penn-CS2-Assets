@@ -1,0 +1,50 @@
+{
+  "filename": "Penn-28-geometry-and-source-reconstruction-20261224.zip",
+  "bytes": 22222496,
+  "sha256": "760ae78ad667841ba2fcd633b0187b0d9f92a06cae67158c16a3f48aa773fb99",
+  "parts": [
+    {
+      "name": "Penn-28-geometry-and-source-reconstruction-20261224.zip.part001",
+      "offset": 0,
+      "bytes": 4194304,
+      "sha256": "a360a85b2033b6b2f980af6f51b7682ef076e91d4e33e8934205e1b7380aeedd",
+      "git_sha": "413280c93133c5cccf27d26614d74aca8feafd5f"
+    },
+    {
+      "name": "Penn-28-geometry-and-source-reconstruction-20261224.zip.part002",
+      "offset": 4194304,
+      "bytes": 4194304,
+      "sha256": "8df874408d91e5c1eb939748a51257ab220541cd9b6db2f0f25eb61776036631",
+      "git_sha": "ecd3317dc5fba65cb9dcd07ab95d1f20f37b0881"
+    },
+    {
+      "name": "Penn-28-geometry-and-source-reconstruction-20261224.zip.part003",
+      "offset": 8388608,
+      "bytes": 4194304,
+      "sha256": "f13d0e010d858da6704bde6428731c4fd77134dcf85296de30eeae6c42f001bb",
+      "git_sha": "d3c0cd03bb3b1f753a3ebae89839e114f1a9d5fe"
+    },
+    {
+      "name": "Penn-28-geometry-and-source-reconstruction-20261224.zip.part004",
+      "offset": 12582912,
+      "bytes": 4194304,
+      "sha256": "4049b5724feba9e738790575e9d1f31edf0ec0ceee36ecf9ef916ac34a87175a",
+      "git_sha": "d2ae071effe2ee299660339a881c0341c20da3cf"
+    },
+    {
+      "name": "Penn-28-geometry-and-source-reconstruction-20261224.zip.part005",
+      "offset": 16777216,
+      "bytes": 4194304,
+      "sha256": "c1d21d69c6d299ae7aa2ce8314182f436f0fc220a4ab1b50388db737e6c46425",
+      "git_sha": "76b3ff24329d4a23f9fe394c0bc13c66c9f8d3f6"
+    },
+    {
+      "name": "Penn-28-geometry-and-source-reconstruction-20261224.zip.part006",
+      "offset": 20971520,
+      "bytes": 1250976,
+      "sha256": "0cd880a2858f92055db54a90c12c71aa7384d58efd876355e04b2faddcb5512c",
+      "git_sha": "de45cd4cb1cd118f185b814536d8f180cdad2580"
+    }
+  ],
+  "scope": "168 actual model geometry files and source-bound exact map reconstruction; paired with 28 far delta archive and public original source LFS objects, model-stage only"
+}
