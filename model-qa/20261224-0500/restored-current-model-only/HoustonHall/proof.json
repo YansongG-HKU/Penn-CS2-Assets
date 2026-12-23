@@ -575,5 +575,39 @@
     "nonzero": 0,
     "max_RGB8": 0,
     "stage": "diagnostic only; if nonzero, review before editor"
+  },
+  "ordinary_emissive_near_mid_actual_backing_probe_audit": {
+    "near": {
+      "family": "HoustonHall",
+      "tier": "",
+      "actual_paired_window_probes": 1428,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "mid": {
+      "family": "HoustonHall",
+      "tier": "_LOD1",
+      "actual_paired_window_probes": 1428,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "shared_near_mid_emissive_entire_atlas_RGB_extrema": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "all_RGB_zero": true,
+    "scope": "Actual native window backing probes. A miss in a near/mid real window opening is not a required LOD2 simplified body backing test; whole atlas RGB extrema provide independent no-duplicate light evidence when fully black."
   }
 }

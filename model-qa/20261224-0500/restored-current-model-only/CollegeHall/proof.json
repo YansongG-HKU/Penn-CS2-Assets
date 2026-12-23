@@ -209,7 +209,7 @@
           ],
           "resolved": true,
           "path_is_local_atlas": true,
-          "sha256": "4e2f4b69b6e20cc1765750027b2ee61ba8507d70fef0cf216b626528ddacaf48"
+          "sha256": "7e12d1439df7023c263ed411a407a3d519b057c3994a843df76c48c04a34aea4"
         },
         {
           "name": "NA_CollegeHall_11x7_LOD2_Normal.png",
@@ -348,12 +348,106 @@
     },
     "NA_CollegeHall_11x7_LOD2_Emissive.png": {
       "archive_member": "CollegeHall/textures/NA_CollegeHall_11x7_LOD2_Emissive.png",
-      "sha256": "4e2f4b69b6e20cc1765750027b2ee61ba8507d70fef0cf216b626528ddacaf48",
+      "sha256": "7e12d1439df7023c263ed411a407a3d519b057c3994a843df76c48c04a34aea4",
       "resolution": [
         1024,
         1024
       ],
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "source_original_sha256": "4e2f4b69b6e20cc1765750027b2ee61ba8507d70fef0cf216b626528ddacaf48"
     }
+  },
+  "far_ordinary_emissive_native_window_precise_repair": {
+    "original_emissive_sha256": "4e2f4b69b6e20cc1765750027b2ee61ba8507d70fef0cf216b626528ddacaf48",
+    "corrected_emissive_sha256": "7e12d1439df7023c263ed411a407a3d519b057c3994a843df76c48c04a34aea4",
+    "source_mapped_faces": [
+      6,
+      7,
+      8,
+      9,
+      13,
+      15,
+      19,
+      21,
+      30,
+      31,
+      32,
+      33,
+      37,
+      39,
+      43,
+      45,
+      54,
+      55,
+      56,
+      57,
+      61,
+      63,
+      78,
+      79,
+      80,
+      81,
+      85,
+      87,
+      91,
+      93,
+      102,
+      103,
+      104,
+      105,
+      109,
+      111,
+      115,
+      117,
+      126,
+      127,
+      128,
+      129,
+      133,
+      135,
+      153,
+      159
+    ],
+    "native_window_polygons": 3289,
+    "precisely_cleared_nonzero_pixels": 30212,
+    "other_mapped_body_UV_shared_changes": 0,
+    "outside_window_mask_rgb_exact": true,
+    "physical_backing_reopen_probes": 22029,
+    "nonzero_remaining": 0,
+    "max_remaining": 0
+  },
+  "ordinary_emissive_near_mid_actual_backing_probe_audit": {
+    "near": {
+      "family": "CollegeHall",
+      "tier": "",
+      "actual_paired_window_probes": 22029,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "mid": {
+      "family": "CollegeHall",
+      "tier": "_LOD1",
+      "actual_paired_window_probes": 22029,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "shared_near_mid_emissive_entire_atlas_RGB_extrema": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        231
+      ],
+      [
+        0,
+        196
+      ]
+    ],
+    "all_RGB_zero": false,
+    "scope": "Actual native window backing probes. A miss in a near/mid real window opening is not a required LOD2 simplified body backing test; whole atlas RGB extrema provide independent no-duplicate light evidence when fully black."
   }
 }

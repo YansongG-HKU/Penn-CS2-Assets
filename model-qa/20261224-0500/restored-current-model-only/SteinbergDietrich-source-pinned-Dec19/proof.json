@@ -1,0 +1,580 @@
+{
+  "scope": "Exact restored current named source checkpoint, selected actual model files only. LowMemorial sculpture and lamp excluded; no third-party scan or source archive. Model-only, not game/Editor/release.",
+  "repo": "Penn-CS2-Assets",
+  "family": "SteinbergDietrich",
+  "source_exact_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+  "source_exact_archive_sha256": "1aba04a40e5a957eee0581b2064e3c8d9fa6ff2024199e7e11d0b26939ac3112",
+  "source_member_receipts": {
+    "NA_SteinbergDietrich_16x10.fbx": {
+      "source_exact_sha256": "de4db716b7a3dedc7dd45b67715749f208d822a9ee76acf0961f0add3ba0b966",
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4"
+    },
+    "NA_SteinbergDietrich_16x10_LOD1.fbx": {
+      "source_exact_sha256": "ec716250057b4e6f745e2c4dd5b96ca6fd8048732d72013795709ff486515273",
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4"
+    },
+    "NA_SteinbergDietrich_16x10_Win.fbx": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "6282050305e571a8c27de869eb808ebf6e51119a9e6a99c86b23f9489b519864"
+    },
+    "NA_SteinbergDietrich_16x10_LOD1_Win.fbx": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "fd8c90ff524251dd6ee0da67595f0ca2f3155653f72a875eec9dda906571ce39"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2.fbx": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "27377142b904bae2cc9482dfe8de66f62c6c10599fb504315ee1e195b813d7f1"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_Win.fbx": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "source_exact_sha256": "ec370480cfbec0bbe845ac50d6c8522f6ac17d072d99a84f33addfe6b7ea610f"
+    }
+  },
+  "source_exact_lineage": {
+    "checkpoint_archive_sha256": "1aba04a40e5a957eee0581b2064e3c8d9fa6ff2024199e7e11d0b26939ac3112",
+    "pinned_source_members": {
+      "NA_SteinbergDietrich_16x10.fbx": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "fbx/split/NA_SteinbergDietrich_16x10.fbx",
+        "sha256": "de4db716b7a3dedc7dd45b67715749f208d822a9ee76acf0961f0add3ba0b966",
+        "size": 580588
+      },
+      "NA_SteinbergDietrich_16x10_LOD1.fbx": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "fbx/split/NA_SteinbergDietrich_16x10_LOD1.fbx",
+        "sha256": "ec716250057b4e6f745e2c4dd5b96ca6fd8048732d72013795709ff486515273",
+        "size": 400284
+      },
+      "NA_SteinbergDietrich_16x10_Gls.fbx": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "fbx/split/NA_SteinbergDietrich_16x10_Gls.fbx",
+        "sha256": "07105db0a55de4c1d189c9ffc6a44c2a55f07c651450a2a702fe060801db4537",
+        "size": 21420
+      },
+      "NA_SteinbergDietrich_16x10_LOD1_Gls.fbx": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "fbx/split/NA_SteinbergDietrich_16x10_LOD1_Gls.fbx",
+        "sha256": "0e76c75a9b77edb3586d110e628d911f5a2b42bae93d2cbc864bfa5b5c12b6dd",
+        "size": 21420
+      },
+      "NA_SteinbergDietrich_16x10_BaseColor.png": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "textures/NA_SteinbergDietrich_16x10_BaseColor.png",
+        "sha256": "0da10dede36093cb68a69f8e6708e89f8f231f027f8d66acea16ea8fb8fca5b5",
+        "size": 10207006
+      },
+      "NA_SteinbergDietrich_16x10_Normal.png": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "textures/NA_SteinbergDietrich_16x10_Normal.png",
+        "sha256": "87b3f5cd2e4028a6aeb6603d741f8c53cb3828f7c4b5cb38223b8ef1d0ae01fb",
+        "size": 4963690
+      },
+      "NA_SteinbergDietrich_16x10_MaskMap.png": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "textures/NA_SteinbergDietrich_16x10_MaskMap.png",
+        "sha256": "06b9d471d8fe8f17560a75a45cbcc39faf4ddce5a61ca492e62e8af019a87dfd",
+        "size": 312313
+      },
+      "NA_SteinbergDietrich_16x10_ControlMask.png": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "textures/NA_SteinbergDietrich_16x10_ControlMask.png",
+        "sha256": "d4b78f0a283504d43c23013d34f85ee9479a81a038eddd5b016fb191bef42b42",
+        "size": 310971
+      },
+      "NA_SteinbergDietrich_16x10_Emissive.png": {
+        "source_pinned_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+        "source_path": "textures/NA_SteinbergDietrich_16x10_Emissive.png",
+        "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+        "size": 304626
+      }
+    },
+    "direct_source_original_far_72_faces_and_roof_238_readback": {
+      "pinned_original_triangles": 72,
+      "first_roof_current_triangles": 216,
+      "original_triangles_exact_match": 72,
+      "roof_up_triangles": 34,
+      "new_roof_actual_mid_surface_probes": 238,
+      "miss": 0,
+      "max_deviation": 2.6702880866480427e-06,
+      "under_1mm": 238
+    },
+    "source_first_roof_archive_sha256": "d6a1c60029b888c67debee6be19f3b1d98212a6517da7711971a534084d5b156",
+    "candidate_far_source_sha256": "c6e9b8ec0e7682f22668f556a5fd5437c36a0c7515220da9e69ff2ee7e252a15",
+    "scope": "Dec19 current named source-derived geometry, distinct from independent newer historical variants 24820/14812; not an implicit substitute.",
+    "empty_glass_source_no_output": {
+      "NA_SteinbergDietrich_16x10_Gls.fbx": "07105db0a55de4c1d189c9ffc6a44c2a55f07c651450a2a702fe060801db4537",
+      "NA_SteinbergDietrich_16x10_LOD1_Gls.fbx": "0e76c75a9b77edb3586d110e628d911f5a2b42bae93d2cbc864bfa5b5c12b6dd"
+    }
+  },
+  "far_actual_reopened_backing_probes": 2310,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017996906619070364,
+    0.018006642659795447
+  ],
+  "body_triangles": [
+    24036,
+    14028,
+    1248
+  ],
+  "native_win_triangles": [
+    330,
+    330,
+    330
+  ],
+  "components": {
+    "NA_SteinbergDietrich_16x10.fbx": {
+      "triangles": 24036,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "de4db716b7a3dedc7dd45b67715749f208d822a9ee76acf0961f0add3ba0b966",
+      "output_sha256": "0b5d1b8c21468dfe25ebcbff28dd608948d9bf6ee55946f07d5fd096376684a0",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 57
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "bytes": 90
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Normal.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "bytes": 90
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "bytes": 90
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Normal.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Normal.png",
+          "bytes": 88
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "0da10dede36093cb68a69f8e6708e89f8f231f027f8d66acea16ea8fb8fca5b5"
+        },
+        {
+          "name": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01"
+        },
+        {
+          "name": "NA_SteinbergDietrich_16x10_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "87b3f5cd2e4028a6aeb6603d741f8c53cb3828f7c4b5cb38223b8ef1d0ae01fb"
+        }
+      ]
+    },
+    "NA_SteinbergDietrich_16x10_LOD1.fbx": {
+      "triangles": 14028,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "ec716250057b4e6f745e2c4dd5b96ca6fd8048732d72013795709ff486515273",
+      "output_sha256": "428f15078ee8d98cc4a246463c70e3dda55752f8a8281b1d7fdbed554a456f36",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "work_baked.blend",
+          "bytes": 57
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "bytes": 90
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Normal.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "bytes": 91
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "bytes": 90
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "bytes": 90
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Normal.png",
+          "bytes": 88
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_Normal.png",
+          "bytes": 88
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_SteinbergDietrich_16x10_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "0da10dede36093cb68a69f8e6708e89f8f231f027f8d66acea16ea8fb8fca5b5"
+        },
+        {
+          "name": "NA_SteinbergDietrich_16x10_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01"
+        },
+        {
+          "name": "NA_SteinbergDietrich_16x10_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "87b3f5cd2e4028a6aeb6603d741f8c53cb3828f7c4b5cb38223b8ef1d0ae01fb"
+        }
+      ]
+    },
+    "NA_SteinbergDietrich_16x10_Win.fbx": {
+      "triangles": 330,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "6282050305e571a8c27de869eb808ebf6e51119a9e6a99c86b23f9489b519864",
+      "output_sha256": "6282050305e571a8c27de869eb808ebf6e51119a9e6a99c86b23f9489b519864",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 330,
+        "groups": 163,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_SteinbergDietrich_16x10_LOD1_Win.fbx": {
+      "triangles": 330,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "fd8c90ff524251dd6ee0da67595f0ca2f3155653f72a875eec9dda906571ce39",
+      "output_sha256": "fd8c90ff524251dd6ee0da67595f0ca2f3155653f72a875eec9dda906571ce39",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 330,
+        "groups": 163,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_SteinbergDietrich_16x10_LOD2.fbx": {
+      "triangles": 1248,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "27377142b904bae2cc9482dfe8de66f62c6c10599fb504315ee1e195b813d7f1",
+      "output_sha256": "2960cf9fbbdc9bc2422d3185afbeb750bbd079f669464e96bbfce317d0acf524",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+          "bytes": 144
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+          "bytes": 143
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_Normal.png",
+          "bytes": 141
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+          "bytes": 144
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+          "bytes": 144
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+          "bytes": 143
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+          "bytes": 143
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_Normal.png",
+          "bytes": 141
+        },
+        {
+          "relative_filename": "NA_SteinbergDietrich_16x10_LOD2_Normal.png",
+          "bytes": 141
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "0e19998238fa2aeaf2f8d0ac06995723b2cd74345aedb48c12ca4ac0358613b6"
+        },
+        {
+          "name": "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "788d80cd7275c09470dfbf5dd261d09361fc7d1750d9a9b15fdb80f2f535bfa0"
+        },
+        {
+          "name": "NA_SteinbergDietrich_16x10_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "e1434bb50d236af239a4f26ba8ae3d907f50a90d452e69bce839696102a63f42"
+        }
+      ]
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_Win.fbx": {
+      "triangles": 330,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "ec370480cfbec0bbe845ac50d6c8522f6ac17d072d99a84f33addfe6b7ea610f",
+      "output_sha256": "ec370480cfbec0bbe845ac50d6c8522f6ac17d072d99a84f33addfe6b7ea610f",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 330,
+        "groups": 163,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_SteinbergDietrich_16x10_BaseColor.png": {
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+      "sha256": "0da10dede36093cb68a69f8e6708e89f8f231f027f8d66acea16ea8fb8fca5b5",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_SteinbergDietrich_16x10_Normal.png": {
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+      "sha256": "87b3f5cd2e4028a6aeb6603d741f8c53cb3828f7c4b5cb38223b8ef1d0ae01fb",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_SteinbergDietrich_16x10_MaskMap.png": {
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+      "sha256": "06b9d471d8fe8f17560a75a45cbcc39faf4ddce5a61ca492e62e8af019a87dfd",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_SteinbergDietrich_16x10_ControlMask.png": {
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+      "sha256": "d4b78f0a283504d43c23013d34f85ee9479a81a038eddd5b016fb191bef42b42",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_SteinbergDietrich_16x10_Emissive.png": {
+      "source_commit": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+      "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_Emissive.png": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "sha256": "788d80cd7275c09470dfbf5dd261d09361fc7d1750d9a9b15fdb80f2f535bfa0",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "source_original_sha256": "8ecbad2354fff92b99ccd5dececd38b5f730f7ce29cd1ee7a289746f4e4ccb4b"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "sha256": "0e19998238fa2aeaf2f8d0ac06995723b2cd74345aedb48c12ca4ac0358613b6",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_Normal.png": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "sha256": "e1434bb50d236af239a4f26ba8ae3d907f50a90d452e69bce839696102a63f42",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_MaskMap.png": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "sha256": "1f309b67629e5101dde9f4fd5bb4cc17b3463606ea1eb206220d748375a2164e",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_ControlMask.png": {
+      "source_exact_current_far_archive": "Steinberg_Dietrich_Hall_\u8fdc\u666f\u6b63\u95e8\u53ca\u4e0a\u7a97_\u5efa\u6a21\u68c0\u67e5\u70b9.zip",
+      "sha256": "b6fe8797b08083169cb6c9c97272f074d70a4530b1603a01de47b5c0636cf1e0",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "far_ordinary_emissive_native_window_precise_repair": {
+    "original_emissive_sha256": "8ecbad2354fff92b99ccd5dececd38b5f730f7ce29cd1ee7a289746f4e4ccb4b",
+    "corrected_emissive_sha256": "788d80cd7275c09470dfbf5dd261d09361fc7d1750d9a9b15fdb80f2f535bfa0",
+    "source_mapped_faces": [
+      7,
+      9,
+      15,
+      27,
+      33,
+      43,
+      45,
+      51,
+      63,
+      69,
+      1224,
+      1233,
+      1236
+    ],
+    "native_window_polygons": 392,
+    "precisely_cleared_nonzero_pixels": 12864,
+    "other_mapped_body_UV_shared_changes": 0,
+    "outside_window_mask_rgb_exact": true,
+    "physical_backing_reopen_probes": 2310,
+    "nonzero_remaining": 0,
+    "max_remaining": 0
+  },
+  "ordinary_emissive_near_mid_actual_backing_probe_audit": {
+    "near": {
+      "family": "SteinbergDietrich",
+      "tier": "",
+      "actual_paired_window_probes": 2310,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "mid": {
+      "family": "SteinbergDietrich",
+      "tier": "_LOD1",
+      "actual_paired_window_probes": 2310,
+      "miss": 0,
+      "ordinary_emissive_nonzero": 0,
+      "max_RGB8": 0
+    },
+    "shared_near_mid_emissive_entire_atlas_RGB_extrema": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "all_RGB_zero": true,
+    "scope": "Actual native window backing probes. A miss in a near/mid real window opening is not a required LOD2 simplified body backing test; whole atlas RGB extrema provide independent no-duplicate light evidence when fully black."
+  }
+}
