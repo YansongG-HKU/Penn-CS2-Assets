@@ -1,0 +1,1941 @@
+{
+  "current_complete_remote_head": "cc6e9230883f11a856a1620aae78b749c5cc8916",
+  "current_tree_nodes": 2270,
+  "current_tree_truncated": false,
+  "known_public_historical_pin": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+  "historical_pin_direct_tree_result": "403 Forbidden, no further retry nor alternate access to denied content",
+  "scope": "Exact existing source shared near maps for the selected six-family geometry. No prior map changed, no historical denied pin bypass. Identical byte content shares a Git blob. Model stage dependencies only.",
+  "missing_maps_count": 21,
+  "missing_maps_bytes": 60121524,
+  "missing_maps": [
+    {
+      "family": "FisherFineArts",
+      "map": "BaseColor",
+      "required_sha256": "0e68f46ed8044ef01e90c6556308fcb296a3fe7c1deafee8a7b922d2b8d90355",
+      "bytes": 9510238,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "89b42235752c9e4e682cfaa681a7999aefb0c3a6",
+      "standard_LFS_pointer_git_sha1": "e2173f4605e66bd73a0a9e54f56103cc3c32a4e4",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      },
+      "staged_relative_path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_BaseColor.png"
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "Normal",
+      "required_sha256": "cd3984cc00bbeed5cfbb06d7173f437c8b8df2d1edd93b06b0be13b385615e67",
+      "bytes": 7641711,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "af6d3c95a8b799cebf3a6a357d96de4f9f45a862",
+      "standard_LFS_pointer_git_sha1": "1dda77ebf525c5d8b55f3dbc0a378bc58ff104f0",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      },
+      "staged_relative_path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_Normal.png"
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "MaskMap",
+      "required_sha256": "92f8910d6e52cd970f5b9080155f2de839d3d7dc387b77d514182d9f7c72733a",
+      "bytes": 81512,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "0d25ae20572c7b8da307abf9cd4f4b9fb26c97d8",
+      "standard_LFS_pointer_git_sha1": "54e9e7779b710a5deb9e47410ea50746c886639f",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      },
+      "staged_relative_path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_MaskMap.png"
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "ControlMask",
+      "required_sha256": "37e42ed8d9e86411f10727780f149187ddb808bea52048a9ceba3d3b2c1ac912",
+      "bytes": 77992,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "d0b7ea5b84b958ed6f2c9b84d475f606870113b9",
+      "standard_LFS_pointer_git_sha1": "2b47144d93134f0b6a7ec6f55e0d98d31c85538d",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      },
+      "staged_relative_path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_ControlMask.png"
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "Emissive",
+      "required_sha256": "5ea06ce8ac68b6b6693862bcb1679809b999bc8db20e53644fa0b7e66b7b9d98",
+      "bytes": 75547,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "f4205c3050df60a333f065de23f89955167b8846",
+      "standard_LFS_pointer_git_sha1": "71c0e3a01fbe71b7d0699d4870875323fe5def22",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      },
+      "staged_relative_path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_Emissive.png"
+    },
+    {
+      "family": "QuadWard",
+      "map": "BaseColor",
+      "required_sha256": "62755bea406baeaf3434e137cc3007c278cfe7b3f42e96b557d311703f090454",
+      "bytes": 9213166,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "723688a01b76f0e59a0d2880930c49fbc9b5928b",
+      "standard_LFS_pointer_git_sha1": "694d7569c428bb7a206951408f490476169c10f7",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      },
+      "staged_relative_path": "QuadWard/NA_QuadWardTrial_4x4_BaseColor.png"
+    },
+    {
+      "family": "QuadWard",
+      "map": "Normal",
+      "required_sha256": "0f157924ad20a8b111be97961a03cbb95e212d7d026d9abd06ac4abb1884b0db",
+      "bytes": 6511847,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "11d06aadfcf526fba1ccde390028a8b310021470",
+      "standard_LFS_pointer_git_sha1": "fb38202e4ec673072236d3b7722829e9c814f22a",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      },
+      "staged_relative_path": "QuadWard/NA_QuadWardTrial_4x4_Normal.png"
+    },
+    {
+      "family": "QuadWard",
+      "map": "MaskMap",
+      "required_sha256": "50751245a8fa5038e3e69aebba0212d1cec5f5270e17958181b4c6145b440d31",
+      "bytes": 78486,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "a00b50eb0852f58fa9648b0215e3a22a9bae6667",
+      "standard_LFS_pointer_git_sha1": "da3f4488e134027567363d006d48d89777d83e07",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      },
+      "staged_relative_path": "QuadWard/NA_QuadWardTrial_4x4_MaskMap.png"
+    },
+    {
+      "family": "QuadWard",
+      "map": "ControlMask",
+      "required_sha256": "7d810a4c44758317f746d19f8c943b606ab824ffac72368af3189d9ff4de1fe9",
+      "bytes": 77969,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "93fc0676e902c0859eb9ea17f1d997a510c6bc81",
+      "standard_LFS_pointer_git_sha1": "94de58d34e2044f91a54255350c917bf3d6e1e40",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      },
+      "staged_relative_path": "QuadWard/NA_QuadWardTrial_4x4_ControlMask.png"
+    },
+    {
+      "family": "QuadWard",
+      "map": "Emissive",
+      "required_sha256": "f62100b7c338cc24d27c66df17322938af01a838785d3fd488798d1f2a39e8c4",
+      "bytes": 75550,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "c85b58fe4d86527f2d9652caa1c01f274682ad7e",
+      "standard_LFS_pointer_git_sha1": "ace0a3fc34cdfffb4dc05eb0f105204183786170",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      },
+      "staged_relative_path": "QuadWard/NA_QuadWardTrial_4x4_Emissive.png"
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "BaseColor",
+      "required_sha256": "97d4d486d356edf84ea991f7ca399bd6a5a8ade821450d6975103deedbf1305d",
+      "bytes": 11073208,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "cfcce2fd0a800ed12122173795e0052a8560b6c6",
+      "standard_LFS_pointer_git_sha1": "0f66a4cbfbe4c7836eb3aa4f2cc8051c81d2fbaf",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      },
+      "staged_relative_path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_BaseColor.png"
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "Normal",
+      "required_sha256": "f951044f96cf878c27a736579eb81ce86b52572206d8d8dfd36b948fbbcb90aa",
+      "bytes": 6126071,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "bc96576617db27f71694fcb5392aa4e6c7d4cf3b",
+      "standard_LFS_pointer_git_sha1": "b68acabaf1e69d49bd04e5ed8c1587a3e140aed1",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      },
+      "staged_relative_path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_Normal.png"
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "BaseColor",
+      "required_sha256": "935f39e0ab249e1967a5836efcbe5c297e4f5601f9eecff7fdadca6d332be70d",
+      "bytes": 2957164,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "8016bab17c04dee0b700113b64e0c3470fabf028",
+      "standard_LFS_pointer_git_sha1": "8266f24b3c92a8be09fe3d95a58514955406ff37",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      },
+      "staged_relative_path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_BaseColor.png"
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "Normal",
+      "required_sha256": "a4d733e24a69dc893a23ea7850b8c9479b8fa52a736d6a5d53b2e10093f53b56",
+      "bytes": 2133322,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "78bb73a6e893b0da44dae867998bac777f20af33",
+      "standard_LFS_pointer_git_sha1": "760f15daff139a82d84905587d35b6b18230674a",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      },
+      "staged_relative_path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_Normal.png"
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "MaskMap",
+      "required_sha256": "d810456a57bae50ff26732ec8551f1f4ae8d5612c1d09e3d7e89a38eeb830f56",
+      "bytes": 38491,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "bbf54f05f87d976a5e5fb9f26a24e01cf0f72e65",
+      "standard_LFS_pointer_git_sha1": "4df411359a1f05881dc9c035ac59e453070cbf98",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      },
+      "staged_relative_path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_MaskMap.png"
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "Emissive",
+      "required_sha256": "d6b4a1fcb34149eaf293865b24ae0ee48af16db1bc8f246b8f1473fa1e1a8103",
+      "bytes": 21237,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "7cc1bb4336a06c2b2798272b3bbc3c2de4c06662",
+      "standard_LFS_pointer_git_sha1": "34234ba50315c038824677f25314d7dde4ebf31c",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      },
+      "staged_relative_path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_Emissive.png"
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "BaseColor",
+      "required_sha256": "58dfe9ff0128151057229889aecc6084844244d9de6b15068eacee776111af0f",
+      "bytes": 2657831,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "4f2aeda7895a2f4a811ac1ce56e1865cb96bac19",
+      "standard_LFS_pointer_git_sha1": "8a2c45fbeb1fc12e145f791023c96fb6a55a4b19",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      },
+      "staged_relative_path": "QuadWarwick/NA_QuadWarwick_4x3_BaseColor.png"
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "Normal",
+      "required_sha256": "3d6b0dedba46e0efa1fe9c107d059635f18f7c13f3c6f1ab992fa241c1b46376",
+      "bytes": 1703697,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "25663d652ba7150e11db47112adb5d1f2c88eae7",
+      "standard_LFS_pointer_git_sha1": "2f09d7c7e90ffe045723e5fa898835ad4f342e9a",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      },
+      "staged_relative_path": "QuadWarwick/NA_QuadWarwick_4x3_Normal.png"
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "MaskMap",
+      "required_sha256": "cec16d2d2bdc53516d504183a357f80032c5f4446f26a848e1f5ac0b9b019507",
+      "bytes": 22857,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "a939f5d306fcd956c163d5714070f877edeec8ca",
+      "standard_LFS_pointer_git_sha1": "445c39bd88e2517c80b4ecc77557649af0632697",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      },
+      "staged_relative_path": "QuadWarwick/NA_QuadWarwick_4x3_MaskMap.png"
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "ControlMask",
+      "required_sha256": "22cb05f0b4555bf974e90e8f6b88770a53e1985c2115769e29db9b708cb09104",
+      "bytes": 22391,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "a167632a6e8ce0aedddec436eef4f835b864c3a8",
+      "standard_LFS_pointer_git_sha1": "d0dffdcb76f44357106e1f6850c6286f80f93430",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      },
+      "staged_relative_path": "QuadWarwick/NA_QuadWarwick_4x3_ControlMask.png"
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "Emissive",
+      "required_sha256": "d6b4a1fcb34149eaf293865b24ae0ee48af16db1bc8f246b8f1473fa1e1a8103",
+      "bytes": 21237,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "7cc1bb4336a06c2b2798272b3bbc3c2de4c06662",
+      "standard_LFS_pointer_git_sha1": "34234ba50315c038824677f25314d7dde4ebf31c",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      },
+      "staged_relative_path": "QuadWarwick/NA_QuadWarwick_4x3_Emissive.png"
+    }
+  ],
+  "all_dependencies": [
+    {
+      "family": "FisherFineArts",
+      "map": "BaseColor",
+      "required_sha256": "0e68f46ed8044ef01e90c6556308fcb296a3fe7c1deafee8a7b922d2b8d90355",
+      "bytes": 9510238,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "89b42235752c9e4e682cfaa681a7999aefb0c3a6",
+      "standard_LFS_pointer_git_sha1": "e2173f4605e66bd73a0a9e54f56103cc3c32a4e4",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      }
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "Normal",
+      "required_sha256": "cd3984cc00bbeed5cfbb06d7173f437c8b8df2d1edd93b06b0be13b385615e67",
+      "bytes": 7641711,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "af6d3c95a8b799cebf3a6a357d96de4f9f45a862",
+      "standard_LFS_pointer_git_sha1": "1dda77ebf525c5d8b55f3dbc0a378bc58ff104f0",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      }
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "MaskMap",
+      "required_sha256": "92f8910d6e52cd970f5b9080155f2de839d3d7dc387b77d514182d9f7c72733a",
+      "bytes": 81512,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "0d25ae20572c7b8da307abf9cd4f4b9fb26c97d8",
+      "standard_LFS_pointer_git_sha1": "54e9e7779b710a5deb9e47410ea50746c886639f",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      }
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "ControlMask",
+      "required_sha256": "37e42ed8d9e86411f10727780f149187ddb808bea52048a9ceba3d3b2c1ac912",
+      "bytes": 77992,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "d0b7ea5b84b958ed6f2c9b84d475f606870113b9",
+      "standard_LFS_pointer_git_sha1": "2b47144d93134f0b6a7ec6f55e0d98d31c85538d",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      }
+    },
+    {
+      "family": "FisherFineArts",
+      "map": "Emissive",
+      "required_sha256": "5ea06ce8ac68b6b6693862bcb1679809b999bc8db20e53644fa0b7e66b7b9d98",
+      "bytes": 75547,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "f4205c3050df60a333f065de23f89955167b8846",
+      "standard_LFS_pointer_git_sha1": "71c0e3a01fbe71b7d0699d4870875323fe5def22",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6.fbx",
+            "sha256": "08a0a7fabf65a70d1407fa3ab7350aa681fb955cd03c4470a44c3e55baf639bc"
+          },
+          "_LOD1": {
+            "path": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+            "sha256": "0b7bfd5d3fe21bf300303139ae0a91e491a0f8eb33569ff992620a2f72d1386b"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "b00bb56a6b8f2621ef646f3dfb8e2a6ff780fda5ab8bb1bab73941c10a58b569",
+        "_LOD1": "bd5a1e9eca6f975c0ace9186613935249e43c58b943e626338c81fffaeb43e36"
+      }
+    },
+    {
+      "family": "QuadWard",
+      "map": "BaseColor",
+      "required_sha256": "62755bea406baeaf3434e137cc3007c278cfe7b3f42e96b557d311703f090454",
+      "bytes": 9213166,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "723688a01b76f0e59a0d2880930c49fbc9b5928b",
+      "standard_LFS_pointer_git_sha1": "694d7569c428bb7a206951408f490476169c10f7",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      }
+    },
+    {
+      "family": "QuadWard",
+      "map": "Normal",
+      "required_sha256": "0f157924ad20a8b111be97961a03cbb95e212d7d026d9abd06ac4abb1884b0db",
+      "bytes": 6511847,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "11d06aadfcf526fba1ccde390028a8b310021470",
+      "standard_LFS_pointer_git_sha1": "fb38202e4ec673072236d3b7722829e9c814f22a",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      }
+    },
+    {
+      "family": "QuadWard",
+      "map": "MaskMap",
+      "required_sha256": "50751245a8fa5038e3e69aebba0212d1cec5f5270e17958181b4c6145b440d31",
+      "bytes": 78486,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "a00b50eb0852f58fa9648b0215e3a22a9bae6667",
+      "standard_LFS_pointer_git_sha1": "da3f4488e134027567363d006d48d89777d83e07",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      }
+    },
+    {
+      "family": "QuadWard",
+      "map": "ControlMask",
+      "required_sha256": "7d810a4c44758317f746d19f8c943b606ab824ffac72368af3189d9ff4de1fe9",
+      "bytes": 77969,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "93fc0676e902c0859eb9ea17f1d997a510c6bc81",
+      "standard_LFS_pointer_git_sha1": "94de58d34e2044f91a54255350c917bf3d6e1e40",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      }
+    },
+    {
+      "family": "QuadWard",
+      "map": "Emissive",
+      "required_sha256": "f62100b7c338cc24d27c66df17322938af01a838785d3fd488798d1f2a39e8c4",
+      "bytes": 75550,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "c85b58fe4d86527f2d9652caa1c01f274682ad7e",
+      "standard_LFS_pointer_git_sha1": "ace0a3fc34cdfffb4dc05eb0f105204183786170",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-three-near-mid-native-dark-backing.zip",
+        "archive_sha256": "cc0613d7be09667c65ba9194eb96102fbd106badbf7c7e93b8e5ff9a87d3d30b",
+        "commit": "bc8372daf3d43342236dcf7cb0010c9058174e6e",
+        "body": {
+          "Main": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4.fbx",
+            "sha256": "1c3751ac9c2d1d8c9be3c209904eef2260849a71ea7e3aa0cc70015cfd90c9b9"
+          },
+          "_LOD1": {
+            "path": "QuadWard/NA_QuadWardTrial_4x4_LOD1.fbx",
+            "sha256": "585d6222ac6dee622fd4d9d7efe3b5dfb490148339d1c00de009b4f5aed6daeb"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "7bbbbbe100123e8a2d13d094809a9bbff8a581bed45864f5b6eb646fb7f4dee8",
+        "_LOD1": "f5ff9bb5288e09637c145d79c28804f960163c288846d9504f2a50474d3ad57c"
+      }
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "BaseColor",
+      "required_sha256": "97d4d486d356edf84ea991f7ca399bd6a5a8ade821450d6975103deedbf1305d",
+      "bytes": 11073208,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "cfcce2fd0a800ed12122173795e0052a8560b6c6",
+      "standard_LFS_pointer_git_sha1": "0f66a4cbfbe4c7836eb3aa4f2cc8051c81d2fbaf",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      }
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "Normal",
+      "required_sha256": "f951044f96cf878c27a736579eb81ce86b52572206d8d8dfd36b948fbbcb90aa",
+      "bytes": 6126071,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "bc96576617db27f71694fcb5392aa4e6c7d4cf3b",
+      "standard_LFS_pointer_git_sha1": "b68acabaf1e69d49bd04e5ed8c1587a3e140aed1",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      }
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "MaskMap",
+      "required_sha256": "402573b4b4aa219761e3730793a1aa8c13a95ca675b3c58eff5a3b579ed3508f",
+      "bytes": 630944,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [
+        "exif"
+      ],
+      "git_blob_sha1": "61f775d07e0c5c47b60f4b117a9625778615436e",
+      "standard_LFS_pointer_git_sha1": "de3041d55edd930bb21983c5295d8e628457adee",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [
+        "ClaudiaCohenHall/textures/NA_ClaudiaCohenHall_7x5_MaskMap.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      }
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "ControlMask",
+      "required_sha256": "5093efd8c0a8247dff30f0a00c2e8336a8c69dfc7f1c66184cec179c74d73356",
+      "bytes": 311317,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [
+        "exif"
+      ],
+      "git_blob_sha1": "6ec842c99aaf2087256b7c33b1182956e93bedba",
+      "standard_LFS_pointer_git_sha1": "504da86b09e8e865319923bd7bcd135f3822c25d",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [
+        "ClaudiaCohenHall/textures/NA_ClaudiaCohenHall_7x5_ControlMask.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      }
+    },
+    {
+      "family": "ClaudiaCohenHall",
+      "map": "Emissive",
+      "required_sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+      "bytes": 304626,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [
+        "exif"
+      ],
+      "git_blob_sha1": "c6e26a4550ed4389975763e8da40315ce6bee037",
+      "standard_LFS_pointer_git_sha1": "cd2bdeb84d548792b725a2fe9d03fcf69668174c",
+      "matching_raw_paths": [
+        "model-qa/20261224-0500/restored-current-model-only/HoustonHall/fbx/split/NA_HoustonHall_11x5_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/HoustonHall/textures/NA_HoustonHall_11x5_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/IrvineAuditorium-source-derived-corrective/fbx/split/NA_IrvineAuditorium_7x7_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/IrvineAuditorium-source-derived-corrective/textures/NA_IrvineAuditorium_7x7_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/SteinbergDietrich-source-pinned-Dec19/fbx/split/NA_SteinbergDietrich_16x10_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/SteinbergDietrich-source-pinned-Dec19/textures/NA_SteinbergDietrich_16x10_Emissive.png"
+      ],
+      "matching_LFS_pointer_paths": [
+        "AnnenbergCenter/textures/NA_AnnenbergCenter_10x9_Emissive.png",
+        "ClaudiaCohenHall/textures/NA_ClaudiaCohenHall_7x5_Emissive.png",
+        "FisherFineArts/textures/NA_FisherFineArts_8x6_Emissive.png",
+        "FranklinField/textures/NA_FranklinField_28x19_Emissive.png",
+        "HillCollegeHouse/textures/NA_HillCollegeHouse_10x6_Emissive.png",
+        "HoustonHall/textures/NA_HoustonHall_11x5_Emissive.png",
+        "IrvineAuditorium/textures/NA_IrvineAuditorium_7x7_Emissive.png",
+        "QuadMcClelland/textures/NA_QuadMcClelland_6x3_Emissive.png",
+        "QuadSpeakman/textures/NA_QuadSpeakman_7x3_Emissive.png",
+        "QuadWard/textures/NA_QuadWard_4x4_Emissive.png",
+        "SteinbergDietrich/textures/NA_SteinbergDietrich_16x10_Emissive.png",
+        "VanPeltLibrary/textures/NA_VanPeltLibrary_18x6_Emissive.png",
+        "WistarInstitute/textures/NA_WistarInstitute_17x8_Emissive.png",
+        "model-qa/20261224-0500/VanPelt-canonical-54-model-only/textures/NA_VanPeltLibrary_18x6_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/HillCollegeHouse/fbx/split/NA_HillCollegeHouse_10x6_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/HillCollegeHouse/textures/NA_HillCollegeHouse_10x6_Emissive.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5.fbx",
+            "sha256": "81c92aed01d23e66841eeee570c758cd514c428bb098a5533c86d30af14b7eb3"
+          },
+          "_LOD1": {
+            "path": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+            "sha256": "c571e933d94db82793570c830fcbf427c1127532e324837d5ffb23f9acd22636"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "cc1b3c6fb38f7cf3117b1a812044c51d8eb1786ce79c48c5ab1db0953a6b99e5",
+        "_LOD1": "508d607a3a8db86ba2b2eeb0ed495c4f2c6100e0550c3d5607677c349a9b8728"
+      }
+    },
+    {
+      "family": "QuadMcClelland",
+      "map": "BaseColor",
+      "required_sha256": "3e135b6da17645400f3464b7b5c3810e0ede913435433586427b0df2ada067c4",
+      "bytes": 9056069,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "46232f6aca7957ade12cac66bc15ebc1852434c1",
+      "standard_LFS_pointer_git_sha1": "d8b1d363463de9075ab4a571b4f2297716c267d4",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [
+        "QuadMcClelland/textures/NA_QuadMcClelland_6x3_BaseColor.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3.fbx",
+            "sha256": "8474e3195386ed3a0964b615e546a2a07cf072ae0fba81228ea8442aab89c04c"
+          },
+          "_LOD1": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3_LOD1.fbx",
+            "sha256": "065026fdbba5c4a30259e130f8ffd96404785abf3c04a366a006b71b4e54fdaf"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "f5c37ad6e7d8f32ab8d6b6ec018b913ed3bf40dc7669f9dcf8693e683e9bef0e",
+        "_LOD1": "f6b97260a4358a275a1b0c98f751f92f346b85ae457c120c6646eb581d6a267f"
+      }
+    },
+    {
+      "family": "QuadMcClelland",
+      "map": "Normal",
+      "required_sha256": "4adb4a4967c339d2a52464bd8fc084c5cb2da05ee42d0400016f3f4cc3d6c6c1",
+      "bytes": 6291764,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "753e6223870889e67505a2e2f51849b70fe01a4c",
+      "standard_LFS_pointer_git_sha1": "4318266ab23e96b65e399762521f0fced6997405",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [
+        "QuadMcClelland/textures/NA_QuadMcClelland_6x3_Normal.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3.fbx",
+            "sha256": "8474e3195386ed3a0964b615e546a2a07cf072ae0fba81228ea8442aab89c04c"
+          },
+          "_LOD1": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3_LOD1.fbx",
+            "sha256": "065026fdbba5c4a30259e130f8ffd96404785abf3c04a366a006b71b4e54fdaf"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "f5c37ad6e7d8f32ab8d6b6ec018b913ed3bf40dc7669f9dcf8693e683e9bef0e",
+        "_LOD1": "f6b97260a4358a275a1b0c98f751f92f346b85ae457c120c6646eb581d6a267f"
+      }
+    },
+    {
+      "family": "QuadMcClelland",
+      "map": "MaskMap",
+      "required_sha256": "e5ae9993df8a59ea8577dc7d1ffc88cd1ff671ffbe3db48b7e5c43f891f18f5b",
+      "bytes": 312470,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [
+        "exif"
+      ],
+      "git_blob_sha1": "4f8a3d96f5273893adf36ad7feda59012731fd11",
+      "standard_LFS_pointer_git_sha1": "84ffe3d2272890cee0ff19e6c6afbf7f64a8f073",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [
+        "QuadMcClelland/textures/NA_QuadMcClelland_6x3_MaskMap.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3.fbx",
+            "sha256": "8474e3195386ed3a0964b615e546a2a07cf072ae0fba81228ea8442aab89c04c"
+          },
+          "_LOD1": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3_LOD1.fbx",
+            "sha256": "065026fdbba5c4a30259e130f8ffd96404785abf3c04a366a006b71b4e54fdaf"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "f5c37ad6e7d8f32ab8d6b6ec018b913ed3bf40dc7669f9dcf8693e683e9bef0e",
+        "_LOD1": "f6b97260a4358a275a1b0c98f751f92f346b85ae457c120c6646eb581d6a267f"
+      }
+    },
+    {
+      "family": "QuadMcClelland",
+      "map": "ControlMask",
+      "required_sha256": "54e9b1c6ae2f226b75ee48ff9d5efc68a807b42af809bc7c73a2a6d8723ea6af",
+      "bytes": 311382,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [
+        "exif"
+      ],
+      "git_blob_sha1": "948bbdccd1c56d7d647989049742c35c10f25687",
+      "standard_LFS_pointer_git_sha1": "82a07255ecfab89035f37b1912dc7c16dc2ab07b",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [
+        "QuadMcClelland/textures/NA_QuadMcClelland_6x3_ControlMask.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3.fbx",
+            "sha256": "8474e3195386ed3a0964b615e546a2a07cf072ae0fba81228ea8442aab89c04c"
+          },
+          "_LOD1": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3_LOD1.fbx",
+            "sha256": "065026fdbba5c4a30259e130f8ffd96404785abf3c04a366a006b71b4e54fdaf"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "f5c37ad6e7d8f32ab8d6b6ec018b913ed3bf40dc7669f9dcf8693e683e9bef0e",
+        "_LOD1": "f6b97260a4358a275a1b0c98f751f92f346b85ae457c120c6646eb581d6a267f"
+      }
+    },
+    {
+      "family": "QuadMcClelland",
+      "map": "Emissive",
+      "required_sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+      "bytes": 304626,
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [
+        "exif"
+      ],
+      "git_blob_sha1": "c6e26a4550ed4389975763e8da40315ce6bee037",
+      "standard_LFS_pointer_git_sha1": "cd2bdeb84d548792b725a2fe9d03fcf69668174c",
+      "matching_raw_paths": [
+        "model-qa/20261224-0500/restored-current-model-only/HoustonHall/fbx/split/NA_HoustonHall_11x5_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/HoustonHall/textures/NA_HoustonHall_11x5_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/IrvineAuditorium-source-derived-corrective/fbx/split/NA_IrvineAuditorium_7x7_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/IrvineAuditorium-source-derived-corrective/textures/NA_IrvineAuditorium_7x7_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/SteinbergDietrich-source-pinned-Dec19/fbx/split/NA_SteinbergDietrich_16x10_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/SteinbergDietrich-source-pinned-Dec19/textures/NA_SteinbergDietrich_16x10_Emissive.png"
+      ],
+      "matching_LFS_pointer_paths": [
+        "AnnenbergCenter/textures/NA_AnnenbergCenter_10x9_Emissive.png",
+        "ClaudiaCohenHall/textures/NA_ClaudiaCohenHall_7x5_Emissive.png",
+        "FisherFineArts/textures/NA_FisherFineArts_8x6_Emissive.png",
+        "FranklinField/textures/NA_FranklinField_28x19_Emissive.png",
+        "HillCollegeHouse/textures/NA_HillCollegeHouse_10x6_Emissive.png",
+        "HoustonHall/textures/NA_HoustonHall_11x5_Emissive.png",
+        "IrvineAuditorium/textures/NA_IrvineAuditorium_7x7_Emissive.png",
+        "QuadMcClelland/textures/NA_QuadMcClelland_6x3_Emissive.png",
+        "QuadSpeakman/textures/NA_QuadSpeakman_7x3_Emissive.png",
+        "QuadWard/textures/NA_QuadWard_4x4_Emissive.png",
+        "SteinbergDietrich/textures/NA_SteinbergDietrich_16x10_Emissive.png",
+        "VanPeltLibrary/textures/NA_VanPeltLibrary_18x6_Emissive.png",
+        "WistarInstitute/textures/NA_WistarInstitute_17x8_Emissive.png",
+        "model-qa/20261224-0500/VanPelt-canonical-54-model-only/textures/NA_VanPeltLibrary_18x6_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/HillCollegeHouse/fbx/split/NA_HillCollegeHouse_10x6_Emissive.png",
+        "model-qa/20261224-0500/restored-current-model-only/HillCollegeHouse/textures/NA_HillCollegeHouse_10x6_Emissive.png"
+      ],
+      "status": "existing exact raw or LFS pointer dependency",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3.fbx",
+            "sha256": "8474e3195386ed3a0964b615e546a2a07cf072ae0fba81228ea8442aab89c04c"
+          },
+          "_LOD1": {
+            "path": "QuadMcClelland/NA_QuadMcClelland_6x3_LOD1.fbx",
+            "sha256": "065026fdbba5c4a30259e130f8ffd96404785abf3c04a366a006b71b4e54fdaf"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "f5c37ad6e7d8f32ab8d6b6ec018b913ed3bf40dc7669f9dcf8693e683e9bef0e",
+        "_LOD1": "f6b97260a4358a275a1b0c98f751f92f346b85ae457c120c6646eb581d6a267f"
+      }
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "BaseColor",
+      "required_sha256": "935f39e0ab249e1967a5836efcbe5c297e4f5601f9eecff7fdadca6d332be70d",
+      "bytes": 2957164,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "8016bab17c04dee0b700113b64e0c3470fabf028",
+      "standard_LFS_pointer_git_sha1": "8266f24b3c92a8be09fe3d95a58514955406ff37",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      }
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "Normal",
+      "required_sha256": "a4d733e24a69dc893a23ea7850b8c9479b8fa52a736d6a5d53b2e10093f53b56",
+      "bytes": 2133322,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "78bb73a6e893b0da44dae867998bac777f20af33",
+      "standard_LFS_pointer_git_sha1": "760f15daff139a82d84905587d35b6b18230674a",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      }
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "MaskMap",
+      "required_sha256": "d810456a57bae50ff26732ec8551f1f4ae8d5612c1d09e3d7e89a38eeb830f56",
+      "bytes": 38491,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "bbf54f05f87d976a5e5fb9f26a24e01cf0f72e65",
+      "standard_LFS_pointer_git_sha1": "4df411359a1f05881dc9c035ac59e453070cbf98",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      }
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "ControlMask",
+      "required_latest_sha256": "71317cbadf4448b8d013cf67746fe4e956a0adc89eb1094fc8e2b1c4bae92dfe",
+      "source_nearmid_manifest_original_sha256": "71317cbadf4448b8d013cf67746fe4e956a0adc89eb1094fc8e2b1c4bae92dfe",
+      "archive_member": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_ControlMask.png",
+      "remote_archive_path": "model-stage/20261224/patches/NormalAndMemorial/Penn-seven-normal-and-Memorial-ControlMask-20261224.zip",
+      "remote_commit": "1fd5335520ed9b6865a4e4360d312ef544c3722a",
+      "bytes": 45969,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "status": "already pushed latest CM patch, do not retransmit",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      }
+    },
+    {
+      "family": "QuadMemorialTower",
+      "map": "Emissive",
+      "required_sha256": "d6b4a1fcb34149eaf293865b24ae0ee48af16db1bc8f246b8f1473fa1e1a8103",
+      "bytes": 21237,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "7cc1bb4336a06c2b2798272b3bbc3c2de4c06662",
+      "standard_LFS_pointer_git_sha1": "34234ba50315c038824677f25314d7dde4ebf31c",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx",
+            "sha256": "36a7896a0abf518f11ddaeef77ff9f814adfb13b1e19875b523d7c533cf8d649"
+          },
+          "_LOD1": {
+            "path": "QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+            "sha256": "b7ac24d41d2a73162e193dd504f426bb11d7c78458dbc65e6d49c3163fa35c0e"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "8958a1ed58e1cedc5d82e9f154d5c816124ceacd23721952d497f8b08e1adfd3",
+        "_LOD1": "8004160d5c963b092925354c1b72e3ba5efc064558ab6f4fb5e3ada8090c16b4"
+      }
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "BaseColor",
+      "required_sha256": "58dfe9ff0128151057229889aecc6084844244d9de6b15068eacee776111af0f",
+      "bytes": 2657831,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "4f2aeda7895a2f4a811ac1ce56e1865cb96bac19",
+      "standard_LFS_pointer_git_sha1": "8a2c45fbeb1fc12e145f791023c96fb6a55a4b19",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      }
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "Normal",
+      "required_sha256": "3d6b0dedba46e0efa1fe9c107d059635f18f7c13f3c6f1ab992fa241c1b46376",
+      "bytes": 1703697,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGB",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "25663d652ba7150e11db47112adb5d1f2c88eae7",
+      "standard_LFS_pointer_git_sha1": "2f09d7c7e90ffe045723e5fa898835ad4f342e9a",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      }
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "MaskMap",
+      "required_sha256": "cec16d2d2bdc53516d504183a357f80032c5f4446f26a848e1f5ac0b9b019507",
+      "bytes": 22857,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "a939f5d306fcd956c163d5714070f877edeec8ca",
+      "standard_LFS_pointer_git_sha1": "445c39bd88e2517c80b4ecc77557649af0632697",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      }
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "ControlMask",
+      "required_sha256": "22cb05f0b4555bf974e90e8f6b88770a53e1985c2115769e29db9b708cb09104",
+      "bytes": 22391,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "a167632a6e8ce0aedddec436eef4f835b864c3a8",
+      "standard_LFS_pointer_git_sha1": "d0dffdcb76f44357106e1f6850c6286f80f93430",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      }
+    },
+    {
+      "family": "QuadWarwick",
+      "map": "Emissive",
+      "required_sha256": "d6b4a1fcb34149eaf293865b24ae0ee48af16db1bc8f246b8f1473fa1e1a8103",
+      "bytes": 21237,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "image_mode": "RGBA",
+      "private_metadata_categories": [],
+      "git_blob_sha1": "7cc1bb4336a06c2b2798272b3bbc3c2de4c06662",
+      "standard_LFS_pointer_git_sha1": "34234ba50315c038824677f25314d7dde4ebf31c",
+      "matching_raw_paths": [],
+      "matching_LFS_pointer_paths": [],
+      "status": "local exact source map not found by SHA in complete current tree; historical pin read denied403; no unsafe retries",
+      "actual_corrected_near_mid_body_dependency": {
+        "remote_path": "model-stage/20261224/Penn-four-near-mid-native-dark-backing.zip",
+        "archive_sha256": "dd746bd69a8c9c8345f78e0b749a2d711feb71272ecb618f64d8702cb4340d31",
+        "commit": "740db845c1bac54a7fae66e67ffdc53912552a0d",
+        "body": {
+          "Main": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3.fbx",
+            "sha256": "3d28564580c82875bdd14d2098b92269aa7df928147f7504d5c264927c464b7f"
+          },
+          "_LOD1": {
+            "path": "QuadWarwick/NA_QuadWarwick_4x3_LOD1.fbx",
+            "sha256": "b46d20801a772069e219fc94bf846bf3c134ac54aea3401ab804f2263cd3d7f6"
+          }
+        }
+      },
+      "actual_selected_native_win_source_sha256": {
+        "Main": "375141338c4d9889b79c43cffd1e0de9e0feea7a7c8201fd33f5b5d782b075c9",
+        "_LOD1": "296bf0a97c4b78a9a018ef1b6f7bce9fd146d1526d2f9f5f05fda7b55251dbe5"
+      }
+    }
+  ]
+}
