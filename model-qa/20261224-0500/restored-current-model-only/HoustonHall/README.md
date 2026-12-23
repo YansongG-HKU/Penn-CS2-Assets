@@ -1,0 +1,3 @@
+# Houston Hall – exact-source current three-tier offline model candidate
+
+Native controlled windows 102/102 source groups, body 13,908 / 9,288 / 244 triangles, Win 204 each tier. 1,428 actual far support probes, all passing. Original far pilot used only the fully baked shared opaque material; building and lot combined preserving geometry/UV/normals. Precisely removed native-window duplicate ordinary Emissive on actual 24 body faces with no shared non-window body UV changes; all 1,428 near/mid/far emission backing probes are zero. Source-pinned dependency SHA exact. No Editor/game/release claim. See proof.json.
