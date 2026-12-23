@@ -1,0 +1,208 @@
+{
+  "NA_PennPedestrianAcorn12ft": {
+    "source": "Penn 2015 official 12ft acorn landscape detail and 2023 existing/upgrade fixture image; 4000K LED source, RAL6009, original analytical shape with approximate intermediate radii. No buried footing in Prop.",
+    "editor_light_effect_required": true,
+    "editor_light_anchor_m": [
+      0,
+      0,
+      3.33
+    ],
+    "effect_CCT_K": 4000,
+    "distribution_family": "Type V campus retrofit",
+    "tiers": {
+      "Main": {
+        "triangles": 960,
+        "vertices": 482,
+        "bounds_m": [
+          [
+            -0.16249999403953552,
+            -0.16249942779541016,
+            -2.4112258856234803e-08
+          ],
+          [
+            0.16249999403953552,
+            0.1625005602836609,
+            3.657599925994873
+          ]
+        ],
+        "closed_mesh_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_orientation_errors": 0,
+        "zero_geometry": 0,
+        "positive_UV_triangles": 960,
+        "native_UV_overlap_pairs": 0,
+        "lens_triangles": 200,
+        "nonemissive_housing_probes": 5320,
+        "housing_emission_leak_probes": 0,
+        "lens_emission_probes": 850,
+        "lens_total_probes": 1400,
+        "surface_readback_max_error": 5.963146686559923e-07,
+        "normal_readback_max_angle_deg": 0.050007964809040455,
+        "sha256": "8c63c225c6b212c7a32d3034881a92c3d642407240bfeb2b284ab7a2336f0d74"
+      },
+      "_LOD1": {
+        "triangles": 408,
+        "vertices": 206,
+        "bounds_m": [
+          [
+            -0.16099999845027924,
+            -0.16099943220615387,
+            -2.4112258856234803e-08
+          ],
+          [
+            0.16099999845027924,
+            0.1610005646944046,
+            3.657599925994873
+          ]
+        ],
+        "closed_mesh_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_orientation_errors": 0,
+        "zero_geometry": 0,
+        "positive_UV_triangles": 408,
+        "native_UV_overlap_pairs": 0,
+        "lens_triangles": 72,
+        "nonemissive_housing_probes": 2352,
+        "housing_emission_leak_probes": 0,
+        "lens_emission_probes": 480,
+        "lens_total_probes": 504,
+        "surface_readback_max_error": 5.963146686559923e-07,
+        "normal_readback_max_angle_deg": 0.6559910482653808,
+        "sha256": "01182a69a8b1a5026124eb1d0dd503ba4662b9e89bd270471b4f8afa4e981355"
+      },
+      "_LOD2": {
+        "triangles": 192,
+        "vertices": 98,
+        "bounds_m": [
+          [
+            -0.16099999845027924,
+            -0.16099943220615387,
+            -2.4112258856234803e-08
+          ],
+          [
+            0.16099999845027924,
+            0.1610005646944046,
+            3.657599925994873
+          ]
+        ],
+        "closed_mesh_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_orientation_errors": 0,
+        "zero_geometry": 0,
+        "positive_UV_triangles": 192,
+        "native_UV_overlap_pairs": 0,
+        "lens_triangles": 32,
+        "nonemissive_housing_probes": 1120,
+        "housing_emission_leak_probes": 0,
+        "lens_emission_probes": 212,
+        "lens_total_probes": 224,
+        "surface_readback_max_error": 5.963957703334494e-07,
+        "normal_readback_max_angle_deg": 0.0010026152962225956,
+        "sha256": "609dc73cda182e16167ffc5b2120a3c710a31e35829c58d915284e0e3c011d38"
+      }
+    }
+  },
+  "NA_PennShoemakerPathlight15ft": {
+    "source": "Penn official 2023 Shoemaker Green 15ft single-head option, 3000K type III LED; original functional geometry using manufacturer 2014 FLA730 physical envelope 16.14in\u00d79.84in\u00d75.51in and yoke 12.6in, representative fixture; not a CAD reproduction of proprietary design or IES photometric simulation.",
+    "editor_light_effect_required": true,
+    "editor_light_anchor_m": [
+      0.37,
+      0,
+      4.419046
+    ],
+    "effect_CCT_K": 3000,
+    "distribution_family": "Type III side throw +X, lens normal -Z",
+    "tiers": {
+      "Main": {
+        "triangles": 244,
+        "vertices": 136,
+        "bounds_m": [
+          [
+            -0.0729999989271164,
+            -0.17201927304267883,
+            -1.1893209084234968e-08
+          ],
+          [
+            0.5749559998512268,
+            0.17202073335647583,
+            4.572000026702881
+          ]
+        ],
+        "closed_mesh_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_orientation_errors": 0,
+        "zero_geometry": 0,
+        "positive_UV_triangles": 244,
+        "native_UV_overlap_pairs": 0,
+        "lens_triangles": 2,
+        "nonemissive_housing_probes": 1694,
+        "housing_emission_leak_probes": 0,
+        "lens_emission_probes": 14,
+        "lens_total_probes": 14,
+        "surface_readback_max_error": 7.455289363841877e-07,
+        "normal_readback_max_angle_deg": 0.0007685195945975189,
+        "sha256": "c4164782cb73089491af4cd9542c9d172d22060257b21da8a2e4f0149d80eb74"
+      },
+      "_LOD1": {
+        "triangles": 204,
+        "vertices": 116,
+        "bounds_m": [
+          [
+            -0.0729999989271164,
+            -0.17201927304267883,
+            -1.1893209084234968e-08
+          ],
+          [
+            0.5749559998512268,
+            0.17202073335647583,
+            4.572000026702881
+          ]
+        ],
+        "closed_mesh_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_orientation_errors": 0,
+        "zero_geometry": 0,
+        "positive_UV_triangles": 204,
+        "native_UV_overlap_pairs": 0,
+        "lens_triangles": 2,
+        "nonemissive_housing_probes": 1414,
+        "housing_emission_leak_probes": 0,
+        "lens_emission_probes": 14,
+        "lens_total_probes": 14,
+        "surface_readback_max_error": 7.462165159261014e-07,
+        "normal_readback_max_angle_deg": 0.0007235871427781667,
+        "sha256": "1edbd3489060914c69c137a93c9099d229bf6de3f348cce3e7249e21f1365a37"
+      },
+      "_LOD2": {
+        "triangles": 132,
+        "vertices": 80,
+        "bounds_m": [
+          [
+            -0.0729999989271164,
+            -0.17201927304267883,
+            -1.1893209084234968e-08
+          ],
+          [
+            0.5749559998512268,
+            0.17202073335647583,
+            4.572000026702881
+          ]
+        ],
+        "closed_mesh_boundary_edges": 0,
+        "overconnected_edges": 0,
+        "directed_edge_orientation_errors": 0,
+        "zero_geometry": 0,
+        "positive_UV_triangles": 132,
+        "native_UV_overlap_pairs": 0,
+        "lens_triangles": 2,
+        "nonemissive_housing_probes": 910,
+        "housing_emission_leak_probes": 0,
+        "lens_emission_probes": 14,
+        "lens_total_probes": 14,
+        "surface_readback_max_error": 7.455289363841877e-07,
+        "normal_readback_max_angle_deg": 0.0009407365272630365,
+        "sha256": "d5b533c9188955912ccd25b972f43eca0ebd471bc1edf06846156f265d5a2802"
+      }
+    }
+  }
+}
