@@ -1,0 +1,445 @@
+{
+  "scope": "Exact restored current named checkpoint asset candidate; all original split body/Gls archive member SHA match source receipt, native current Win output SHA match same-source previously tested native candidate. Selected files only, no raw archive published. Source type and any prior UV-body derivative explicitly linked. Physical model checks only, not editor/game/runtime/release; props/grass/lighting applicability separate.",
+  "repo": "Penn-CS2-Assets",
+  "family": "HillCollegeHouse",
+  "source_exact_archive": "Hill-College-House-Door-And-Bridge-offline-source.zip",
+  "source_exact_archive_sha256": "54f73dc0a213be349a47ea44cfd3dd47025b74b82e1ef95bacf283f636fbc883",
+  "source_member_receipts": {
+    "NA_HillCollegeHouse_10x6.fbx": {
+      "archive_member": "NA_HillCollegeHouse_10x6.fbx",
+      "source_exact_sha256": "993cf18827193959b0b6a8a37c25dcc92184c646af2c84753d6dc51209468dae",
+      "type": "main",
+      "source_receipt_triangles": 36146
+    },
+    "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD1.fbx",
+      "source_exact_sha256": "29162fe25320b1ffa7da675206b55acbcd0fcc65f616b51af2019a5ab4f769d9",
+      "type": "lod1",
+      "source_receipt_triangles": 23018
+    },
+    "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD2.fbx",
+      "source_exact_sha256": "a57b6a13cd4ef42f4599f509a158173c8c9e7dfbfa278614283ad0c820e9ee6a",
+      "type": "lod2",
+      "source_receipt_triangles": 108
+    },
+    "NA_HillCollegeHouse_10x6_Win.fbx": {
+      "archive_member": "NA_HillCollegeHouse_10x6_Win.fbx",
+      "source_exact_sha256": "f5048bf3d595b66692aa891fb95a2711922e4ed50ad42c3589b07eb2534ec3b6",
+      "type": "win_main",
+      "source_receipt_triangles": 540,
+      "native_candidate_sha256": "86feaf3273d55bda2d50dce70fe66642edca0125bd525ace0d85022ee83b9383"
+    },
+    "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD1_Win.fbx",
+      "source_exact_sha256": "d6a69c34a4c06f2bbacdaa53101fde25c0c2b9c771362de2dcb5aab774cacdb3",
+      "type": "win_lod1",
+      "source_receipt_triangles": 540,
+      "native_candidate_sha256": "99f71590789c54dcd42734d173cdb3b8231a625ee8294cc9c89c50ebe260e4f5"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+      "type": "derived_native_far_win",
+      "native_candidate_sha256": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7"
+    }
+  },
+  "original_current_native_source_sha256": {
+    "near_win": "f5048bf3d595b66692aa891fb95a2711922e4ed50ad42c3589b07eb2534ec3b6",
+    "mid_win": "d6a69c34a4c06f2bbacdaa53101fde25c0c2b9c771362de2dcb5aab774cacdb3",
+    "far_body": "a57b6a13cd4ef42f4599f509a158173c8c9e7dfbfa278614283ad0c820e9ee6a"
+  },
+  "native_prior_scope": "exact current verified offline checkpoint; variant kept distinct from current official main",
+  "native_source_group_count": 270,
+  "native_source_supported_groups": 270,
+  "far_actual_reopened_backing_probes": 3780,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.017995834350585938,
+    0.018005218505975553
+  ],
+  "body_triangles": [
+    36146,
+    23018,
+    108
+  ],
+  "native_win_triangles": [
+    540,
+    540,
+    540
+  ],
+  "components": {
+    "NA_HillCollegeHouse_10x6.fbx": {
+      "triangles": 36146,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "6c1cacf5fc04545c0a913b9abeb6b755ac5fe78e35fc9a348cffefbb2ed43d90",
+      "output_sha256": "4a379930adee6290334fb73ee0d0b4992bd2207ba241aa3f31fa34665cfb75bf",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_BaseColor.png",
+          "bytes": 101
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Emissive.png",
+          "bytes": 100
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Normal.png",
+          "bytes": 98
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_BaseColor.png",
+          "bytes": 101
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Emissive.png",
+          "bytes": 100
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Normal.png",
+          "bytes": 98
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_HillCollegeHouse_10x6_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "fc1c7dd5ee50d6c16249318f4c6e445d667bffee6d5a17b2e435f58fa94b7219"
+        },
+        {
+          "name": "NA_HillCollegeHouse_10x6_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01"
+        },
+        {
+          "name": "NA_HillCollegeHouse_10x6_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+        }
+      ],
+      "hill_uv_only_source_lineage_verified": true
+    },
+    "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+      "triangles": 23018,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "54bab5f1e26ebc6eab4db53bf3d562acf0ed0a26e3151be4be0d8a8257165fff",
+      "output_sha256": "823311403c27e632bf28aeafa5212101e88b598dfdbf867dd62c574a9e091147",
+      "metadata_paths_changed": [
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_BaseColor.png",
+          "bytes": 101
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Emissive.png",
+          "bytes": 100
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Normal.png",
+          "bytes": 98
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_BaseColor.png",
+          "bytes": 101
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Emissive.png",
+          "bytes": 100
+        },
+        {
+          "relative_filename": "NA_HillCollegeHouse_10x6_Normal.png",
+          "bytes": 98
+        }
+      ],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_HillCollegeHouse_10x6_BaseColor.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "fc1c7dd5ee50d6c16249318f4c6e445d667bffee6d5a17b2e435f58fa94b7219"
+        },
+        {
+          "name": "NA_HillCollegeHouse_10x6_Emissive.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01"
+        },
+        {
+          "name": "NA_HillCollegeHouse_10x6_Normal.png",
+          "size": [
+            4096,
+            4096
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+        }
+      ],
+      "hill_uv_only_source_lineage_verified": true
+    },
+    "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+      "triangles": 108,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "a57b6a13cd4ef42f4599f509a158173c8c9e7dfbfa278614283ad0c820e9ee6a",
+      "output_sha256": "a57b6a13cd4ef42f4599f509a158173c8c9e7dfbfa278614283ad0c820e9ee6a",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "107e712d2b28aa65a4a216b7e2d7eb1e30f5aa6e6d60d3d2b951249ef7db424c"
+        },
+        {
+          "name": "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "4e8bd77ace6dac29753f76f847546cb4a207adc1cace4d64df2db5a00a91b6fb"
+        },
+        {
+          "name": "NA_HillCollegeHouse_10x6_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "bfbca9d3513258d71caedec714815ca03c34aa1849eb940291e1ee509d6f3566"
+        }
+      ]
+    },
+    "NA_HillCollegeHouse_10x6_Win.fbx": {
+      "triangles": 540,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "86feaf3273d55bda2d50dce70fe66642edca0125bd525ace0d85022ee83b9383",
+      "output_sha256": "86feaf3273d55bda2d50dce70fe66642edca0125bd525ace0d85022ee83b9383",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 540,
+        "groups": 270,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+      "triangles": 540,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "99f71590789c54dcd42734d173cdb3b8231a625ee8294cc9c89c50ebe260e4f5",
+      "output_sha256": "99f71590789c54dcd42734d173cdb3b8231a625ee8294cc9c89c50ebe260e4f5",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 540,
+        "groups": 270,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+      "triangles": 540,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+      "output_sha256": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 540,
+        "groups": 270,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_HillCollegeHouse_10x6_BaseColor.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_BaseColor.png",
+      "sha256": "fc1c7dd5ee50d6c16249318f4c6e445d667bffee6d5a17b2e435f58fa94b7219",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_HillCollegeHouse_10x6_Normal.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_Normal.png",
+      "sha256": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "NA_HillCollegeHouse_10x6_MaskMap.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_MaskMap.png",
+      "sha256": "12987d75f7fb9781ad4f0f510913a0080c780d4691cf1587af9b0b32474ab7cc",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_HillCollegeHouse_10x6_ControlMask.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_ControlMask.png",
+      "sha256": "a26c16dfae7bfcefc1fce0be317730197d897b116d0f12defa7db3b75f449942",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_HillCollegeHouse_10x6_Emissive.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_Emissive.png",
+      "sha256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "mode": "RGBA"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+      "sha256": "107e712d2b28aa65a4a216b7e2d7eb1e30f5aa6e6d60d3d2b951249ef7db424c",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_Normal.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD2_Normal.png",
+      "sha256": "bfbca9d3513258d71caedec714815ca03c34aa1849eb940291e1ee509d6f3566",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png",
+      "sha256": "a5f96e1b58d0a1a14e31564dd6465f4bac6267e61c11fdbc8646882f14c1a877",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png",
+      "sha256": "e06ebda9b17463e4bb3b54499dc0d069056ede99a70bb5407afbde5fb2f20ffc",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": {
+      "archive_member": "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+      "sha256": "4e8bd77ace6dac29753f76f847546cb4a207adc1cace4d64df2db5a00a91b6fb",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "hill_exact_body_derivative": {
+    "archive_sha256": "957765412bba5a0af18e8e4de16c44073b6a643518b2b0fe1302731457b6da9a",
+    "near_mid_repair": {
+      "NA_HillCollegeHouse_10x6.fbx": {
+        "source_original_sha256": "993cf18827193959b0b6a8a37c25dcc92184c646af2c84753d6dc51209468dae",
+        "repaired_sha256": "6c1cacf5fc04545c0a913b9abeb6b755ac5fe78e35fc9a348cffefbb2ed43d90",
+        "receipt": {
+          "source_sha256": "993cf18827193959b0b6a8a37c25dcc92184c646af2c84753d6dc51209468dae",
+          "triangles": 36146,
+          "original_zero_uv": 26096,
+          "constant_uv_candidates": 26096,
+          "repaired_uv_faces": 26096,
+          "remaining_zero_uv": 0,
+          "repaired_max_sample_byte_difference": 0.03494672663509846,
+          "sample_map_roles": [
+            "BaseColor",
+            "Normal",
+            "MaskMap",
+            "ControlMask",
+            "Emissive"
+          ],
+          "untouched_uv_faces": 10050,
+          "scope": "body-only candidate; native window/Gls and other tiers unchanged. Tiny texel-local UV reparameterization, source appearance sampled, no runtime test."
+        }
+      },
+      "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+        "source_original_sha256": "29162fe25320b1ffa7da675206b55acbcd0fcc65f616b51af2019a5ab4f769d9",
+        "repaired_sha256": "54bab5f1e26ebc6eab4db53bf3d562acf0ed0a26e3151be4be0d8a8257165fff",
+        "receipt": {
+          "source_sha256": "29162fe25320b1ffa7da675206b55acbcd0fcc65f616b51af2019a5ab4f769d9",
+          "triangles": 23018,
+          "original_zero_uv": 12992,
+          "constant_uv_candidates": 12992,
+          "repaired_uv_faces": 12992,
+          "remaining_zero_uv": 0,
+          "repaired_max_sample_byte_difference": 0.03494672663509846,
+          "sample_map_roles": [
+            "BaseColor",
+            "Normal",
+            "MaskMap",
+            "ControlMask",
+            "Emissive"
+          ],
+          "untouched_uv_faces": 10026,
+          "scope": "body-only candidate; native window/Gls and other tiers unchanged. Tiny texel-local UV reparameterization, source appearance sampled, no runtime test."
+        }
+      }
+    }
+  }
+}
