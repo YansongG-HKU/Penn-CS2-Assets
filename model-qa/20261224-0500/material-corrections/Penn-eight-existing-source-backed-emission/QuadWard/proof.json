@@ -1,0 +1,24 @@
+{
+  "family": "QuadWard",
+  "candidate": "NA_QuadWardTrial_4x4-far-dormer-candidate",
+  "scope": "One source-backed far Emissive PNG replacement only. Native Win/Body geometry and source other maps unchanged. Main and LOD1 actual body map texture is same exact fully black ordinary RGB; no independent ordinary near/mid emissive channel. All LOD2 ordinary emission must match source native-Win strategy; black removes stale baked source window emission including shared charts without altering geometry/UV or alpha. No assertion that Win runtime works. Visible source glass/entry and far pane omissions separate.",
+  "near_mid_body_source_sha256": [
+    "ed6a5c570418ffcfc4999418fd7786ac8c1cd19dedae08b3c292e06f680ad99e",
+    "b1280cdfb5a6ae5bb1c6543d0145de3ef52d305c253f1469ed9d5fc8aba44d8b"
+  ],
+  "near_mid_exact_emissive_SHA256": "f62100b7c338cc24d27c66df17322938af01a838785d3fd488798d1f2a39e8c4",
+  "near_mid_rgb_nonzero_pixels": 0,
+  "far_body_source_sha256": "f497d7fc201d4d4d3ff4921ead9da9c3460f82af80c96b58470c63fa3fb4647b",
+  "far_win_source_sha256": "1db85faaa6b2b4dc4f1dbc536f5a41aaf27c079a7a66f213b4547246e2491a51",
+  "source_far_emissive_SHA256": "16b1c0837496e55bf2e10e7a0e7dfcb31e6bf6321e167a8c07ce9d6065116707",
+  "corrected_far_emissive_SHA256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+  "far_changed_nonzero_pixels": 42566,
+  "unchanged_already_black_pixels": 1006010,
+  "alpha_unchanged": true,
+  "pre_existing_actual_physical_hit_samples": 1764,
+  "pre_existing_actual_physical_hit_misses": 0,
+  "pre_existing_duplicate_emissive_samples": 1089,
+  "all_previously_nonzero_physical_ray_texel_samples_now_black": true,
+  "full_corrected_RGB_nonzero_pixels": 0,
+  "output_name": "NA_QuadWardTrial_4x4_LOD2_Emissive.png"
+}

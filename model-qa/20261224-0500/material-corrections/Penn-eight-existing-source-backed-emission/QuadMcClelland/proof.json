@@ -1,0 +1,24 @@
+{
+  "family": "QuadMcClelland",
+  "candidate": "NA_QuadMcClelland_6x3-far-dormer-partition-candidate",
+  "scope": "One source-backed far Emissive PNG replacement only. Native Win/Body geometry and source other maps unchanged. Main and LOD1 actual body map texture is same exact fully black ordinary RGB; no independent ordinary near/mid emissive channel. All LOD2 ordinary emission must match source native-Win strategy; black removes stale baked source window emission including shared charts without altering geometry/UV or alpha. No assertion that Win runtime works. Visible source glass/entry and far pane omissions separate.",
+  "near_mid_body_source_sha256": [
+    "27c5382174e7ee3f959fdc8964ad5135a9c7fdfc54326ce0989a4574cbf76d8f",
+    "0a98f2c4239f5f7a4f225650ca6d3f2cbc65c1ac07eb3697e7930a48c5b4e0c6"
+  ],
+  "near_mid_exact_emissive_SHA256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+  "near_mid_rgb_nonzero_pixels": 0,
+  "far_body_source_sha256": "aff706c80e90946691051e74575f9e5e6e3a33fed9b5a51ba312578e4fb86a5b",
+  "far_win_source_sha256": "7e9e85b40c0ca3b781d00ffe020ebd30954a8f29fd0d3a195575e7ae8a3e8afa",
+  "source_far_emissive_SHA256": "acc480f75b271503f43853024811b98591e609b72bf287a7c7a3f361c076554d",
+  "corrected_far_emissive_SHA256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+  "far_changed_nonzero_pixels": 55735,
+  "unchanged_already_black_pixels": 992841,
+  "alpha_unchanged": true,
+  "pre_existing_actual_physical_hit_samples": 2275,
+  "pre_existing_actual_physical_hit_misses": 0,
+  "pre_existing_duplicate_emissive_samples": 1798,
+  "all_previously_nonzero_physical_ray_texel_samples_now_black": true,
+  "full_corrected_RGB_nonzero_pixels": 0,
+  "output_name": "NA_QuadMcClelland_6x3_LOD2_Emissive.png"
+}

@@ -1,0 +1,24 @@
+{
+  "family": "QuadWarwick",
+  "candidate": "NA_QuadWarwick_4x3-native-Win-sliver-reviewed-model",
+  "scope": "One source-backed far Emissive PNG replacement only. Native Win/Body geometry and source other maps unchanged. Main and LOD1 actual body map texture is same exact fully black ordinary RGB; no independent ordinary near/mid emissive channel. All LOD2 ordinary emission must match source native-Win strategy; black removes stale baked source window emission including shared charts without altering geometry/UV or alpha. No assertion that Win runtime works. Visible source glass/entry and far pane omissions separate.",
+  "near_mid_body_source_sha256": [
+    "bee08a51e25f1fda3d7e63e25dc8019585981f5dcca458307e95c538c0f2d019",
+    "a62836c95a1e2a84bfa320f5027d0336a6124ea082683691a443b62237d92d96"
+  ],
+  "near_mid_exact_emissive_SHA256": "d6b4a1fcb34149eaf293865b24ae0ee48af16db1bc8f246b8f1473fa1e1a8103",
+  "near_mid_rgb_nonzero_pixels": 0,
+  "far_body_source_sha256": "c2cba8caf7c0045cf0f4f37c2354dc457f5fb3d6e77344a8c78ec6f30e1f6577",
+  "far_win_source_sha256": "99a0802ebc2830bad6bf92cc75793a33708eb778ba8e65350e49f2767ab7745a",
+  "source_far_emissive_SHA256": "5e2ff4d41bea25ec389d36a3086bb2046fc1ab8af55804423f4794b3d3c03152",
+  "corrected_far_emissive_SHA256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+  "far_changed_nonzero_pixels": 63426,
+  "unchanged_already_black_pixels": 985150,
+  "alpha_unchanged": true,
+  "pre_existing_actual_physical_hit_samples": 1491,
+  "pre_existing_actual_physical_hit_misses": 0,
+  "pre_existing_duplicate_emissive_samples": 994,
+  "all_previously_nonzero_physical_ray_texel_samples_now_black": true,
+  "full_corrected_RGB_nonzero_pixels": 0,
+  "output_name": "NA_QuadWarwick_4x3_LOD2_Emissive.png"
+}

@@ -1,0 +1,24 @@
+{
+  "family": "WistarInstitute",
+  "candidate": "Wistar-exact-three-tier-window-reconciled",
+  "scope": "One source-backed far Emissive PNG replacement only. Native Win/Body geometry and source other maps unchanged. Main and LOD1 actual body map texture is same exact fully black ordinary RGB; no independent ordinary near/mid emissive channel. All LOD2 ordinary emission must match source native-Win strategy; black removes stale baked source window emission including shared charts without altering geometry/UV or alpha. No assertion that Win runtime works. Visible source glass/entry and far pane omissions separate.",
+  "near_mid_body_source_sha256": [
+    "854f92183f0440005b5d5ceca6f17d363c460c207d6ab81d6ccc958a9fc509c6",
+    "3ce92346fa3071179003759f3653848ac29f53013be39e71cc4b81e04149deca"
+  ],
+  "near_mid_exact_emissive_SHA256": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+  "near_mid_rgb_nonzero_pixels": 0,
+  "far_body_source_sha256": "629dcd1e4335e080017e787be71ce0f3bdd717eed0d9610b33372d6a309d7fcf",
+  "far_win_source_sha256": "cf8cb4128a471c39d5a2a8397ecc0351c5025f87e49202c25884ce39d43eea78",
+  "source_far_emissive_SHA256": "ae7068a5625cf2e672bc11336aa19b603e0c132670659c4d7de6dfd8789a7fb9",
+  "corrected_far_emissive_SHA256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+  "far_changed_nonzero_pixels": 6171,
+  "unchanged_already_black_pixels": 1042405,
+  "alpha_unchanged": true,
+  "pre_existing_actual_physical_hit_samples": 25674,
+  "pre_existing_actual_physical_hit_misses": 37,
+  "pre_existing_duplicate_emissive_samples": 984,
+  "all_previously_nonzero_physical_ray_texel_samples_now_black": true,
+  "full_corrected_RGB_nonzero_pixels": 0,
+  "output_name": "NA_WistarInstituteSiteFitTrial_16x10_LOD2_Emissive.png"
+}

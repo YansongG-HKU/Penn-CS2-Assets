@@ -1,0 +1,24 @@
+{
+  "family": "QuadMemorialTower",
+  "candidate": "NA_QuadMemorialTowerTrial_3x3-far-dormer-partition-candidate",
+  "scope": "One source-backed far Emissive PNG replacement only. Native Win/Body geometry and source other maps unchanged. Main and LOD1 actual body map texture is same exact fully black ordinary RGB; no independent ordinary near/mid emissive channel. All LOD2 ordinary emission must match source native-Win strategy; black removes stale baked source window emission including shared charts without altering geometry/UV or alpha. No assertion that Win runtime works. Visible source glass/entry and far pane omissions separate.",
+  "near_mid_body_source_sha256": [
+    "b92d60202ab2b0f2f0914919651e5400ffb0f52d6b67bf43769415b0b85ea8d3",
+    "12770d2814b72f34896f12be153d28ee99e1a7a4d525731f6657db88df8f8b96"
+  ],
+  "near_mid_exact_emissive_SHA256": "d6b4a1fcb34149eaf293865b24ae0ee48af16db1bc8f246b8f1473fa1e1a8103",
+  "near_mid_rgb_nonzero_pixels": 0,
+  "far_body_source_sha256": "8e9aca3fdb4178be54a2bda5e19f4ed9283d37db518e1f3f7f357d2167375bd2",
+  "far_win_source_sha256": "82da7ec0cc04a1b7c63c5b1277577457635ca28e0595130ea84d90a7ec9880be",
+  "source_far_emissive_SHA256": "fe4ddba495e3958a47f3f45b2ca146f4b05dbf216f507d955cf335732351f559",
+  "corrected_far_emissive_SHA256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+  "far_changed_nonzero_pixels": 15717,
+  "unchanged_already_black_pixels": 1032859,
+  "alpha_unchanged": true,
+  "pre_existing_actual_physical_hit_samples": 798,
+  "pre_existing_actual_physical_hit_misses": 0,
+  "pre_existing_duplicate_emissive_samples": 556,
+  "all_previously_nonzero_physical_ray_texel_samples_now_black": true,
+  "full_corrected_RGB_nonzero_pixels": 0,
+  "output_name": "NA_QuadMemorialTowerTrial_3x3_LOD2_Emissive.png"
+}

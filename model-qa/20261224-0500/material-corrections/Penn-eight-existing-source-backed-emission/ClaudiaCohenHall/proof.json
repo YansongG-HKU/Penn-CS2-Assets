@@ -1,0 +1,24 @@
+{
+  "family": "ClaudiaCohenHall",
+  "candidate": "Penn-ClaudiaCohenHall-reference-facade-model-only/model/building",
+  "scope": "One source-backed far Emissive PNG replacement only. Native Win/Body geometry and source other maps unchanged. Main and LOD1 actual body map texture is same exact fully black ordinary RGB; no independent ordinary near/mid emissive channel. All LOD2 ordinary emission must match source native-Win strategy; black removes stale baked source window emission including shared charts without altering geometry/UV or alpha. No assertion that Win runtime works. Visible source glass/entry and far pane omissions separate.",
+  "near_mid_body_source_sha256": [
+    "37a5aaa137fc586344779e1d4c46eead773414ff528daf065e8736e015daf1dd",
+    "7e4a8e998704612e040d2652b0fc460afa4f40fd3b3f98cf0fda2e4dfe743756"
+  ],
+  "near_mid_exact_emissive_SHA256": "c3d4c4e5ae9cd743836815198f592c7090562137bcf7cdc0d950034984f8fb01",
+  "near_mid_rgb_nonzero_pixels": 0,
+  "far_body_source_sha256": "1468d9d98947e47275651149de1167725483ab79e18c38575198258bfa2b30fa",
+  "far_win_source_sha256": "da4234ee44b3e99d6c6c0b037217d552c169469e3490c167fadfbacfa71212da",
+  "source_far_emissive_SHA256": "857cdc00cba87f4391ae4ef05d2250d21d155d62a0c79fd8caf61c29ef62bdab",
+  "corrected_far_emissive_SHA256": "b283d31a91b37991c1c8c1b3ee4e48cc9addca17df7e4098a2a5ea3f9f7e818d",
+  "far_changed_nonzero_pixels": 173220,
+  "unchanged_already_black_pixels": 4021084,
+  "alpha_unchanged": true,
+  "pre_existing_actual_physical_hit_samples": 2023,
+  "pre_existing_actual_physical_hit_misses": 0,
+  "pre_existing_duplicate_emissive_samples": 0,
+  "all_previously_nonzero_physical_ray_texel_samples_now_black": true,
+  "full_corrected_RGB_nonzero_pixels": 0,
+  "output_name": "NA_ClaudiaCohenHall_7x5_LOD2_Emissive.png"
+}
