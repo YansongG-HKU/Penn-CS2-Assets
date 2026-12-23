@@ -1,0 +1,3 @@
+# Canonical 54-triangle far roof-cap model candidate
+
+Offline model-only candidate for the canonical pinned source, distinct from later trial-76. Three body FBX (97776/63048/54 tris), three native Win FBX (1444/1444/1444 tris), and all ten texture maps are staged. Main/LOD1 body and textures reuse the exact existing Git LFS object pointers from pinned public source commit `3a7097a0ef154f454e0ce67da0b26c37c26bfed4`, verified against the recovered bytes; use Git LFS to materialize them. Canonical far geometry and native windows are exact ordinary binary FBX. Native room UVs and 10108 actual far backing-ray checks passed; not a game/Editor/publish approval. No source variant replacement.
