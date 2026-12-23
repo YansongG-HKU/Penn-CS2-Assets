@@ -1,0 +1,1 @@
+Seven existing assets source verified limited invalid normal repair + neutral LOD2 fallback for untraceable invalid pixels (substantial on Claudia/McClelland/Memorial/Warwick; not exact rebake). 1–16 mip verification. Memorial near/mid and far mask correction; no full model claim. SHA256 89cd97deefa97e56b74814be2ec111a759a1ec0ecb1ec0d9e54e4567a672736e.
