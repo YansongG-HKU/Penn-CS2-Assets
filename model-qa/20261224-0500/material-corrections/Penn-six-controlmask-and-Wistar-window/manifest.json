@@ -1,0 +1,79 @@
+[
+  {
+    "family": "AnnenbergCenter",
+    "source_variant_id": "NA_AnnenbergCenterTrial_10x9-far-tower-recess-candidate",
+    "source_body_sha256": "c0408941635c29b14600cdd2b26f404c010721e8d5a916d8a195ec353fc2b731",
+    "source_window_sha256": "ae40bef6879c32a9320b9c93f40be19016925b033a650e7896a8cc5f4d264f33",
+    "source_controlmask_sha256": "be71984fa42f390c6830082738a9741e40c71fba18cdccaffa519d77b3a1d336",
+    "file": "AnnenbergCenter/NA_AnnenbergCenterTrial_10x9_LOD2_ControlMask.png",
+    "sha256": "91ed67603499dae53af5d2753e16458298009c877ce0a4a379ef32117aa3cbd7",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/AnnenbergCenter/NA_AnnenbergCenterTrial_10x9_LOD2_ControlMask.png",
+    "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes."
+  },
+  {
+    "family": "ClaudiaCohenHall",
+    "source_variant_id": "Penn-ClaudiaCohenHall-reference-facade-model-only/model/building",
+    "source_body_sha256": "1468d9d98947e47275651149de1167725483ab79e18c38575198258bfa2b30fa",
+    "source_window_sha256": "da4234ee44b3e99d6c6c0b037217d552c169469e3490c167fadfbacfa71212da",
+    "source_controlmask_sha256": "f57e1157c68f4bc6b47c346efdc936ed4b05a8c1d4d907817005966fa4550700",
+    "file": "ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD2_ControlMask.png",
+    "sha256": "baffdc7248acaa572455c606457ce99af720115be3076822e625096fdbfcce0b",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/ClaudiaCohenHall/NA_ClaudiaCohenHall_7x5_LOD2_ControlMask.png",
+    "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes."
+  },
+  {
+    "family": "FisherFineArts",
+    "source_variant_id": "NA_FisherFineArtsTrial_8x6-apse-physical-window-candidate",
+    "source_body_sha256": "98e8163abb6acdef99b114c64ac9d793364424e53109a4f34e183e779dadc1e5",
+    "source_window_sha256": "c35241b3dd002406584a1abb1f8ebea3b9c919939b24233c972eb10e75bc382b",
+    "source_controlmask_sha256": "1d9fc25928d07f27e9592c3c277072c7983269dcd7094a6832e0e258eca973ba",
+    "file": "FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD2_ControlMask.png",
+    "sha256": "49b131104b44e984ad33998f07e1adc8543cac52c331bbca7f540fb0f98d0ed9",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/FisherFineArts/NA_FisherFineArtsTrial_8x6_LOD2_ControlMask.png",
+    "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes."
+  },
+  {
+    "family": "QuadMcClelland",
+    "source_variant_id": "NA_QuadMcClelland_6x3-far-dormer-partition-candidate",
+    "source_body_sha256": "aff706c80e90946691051e74575f9e5e6e3a33fed9b5a51ba312578e4fb86a5b",
+    "source_window_sha256": "7e9e85b40c0ca3b781d00ffe020ebd30954a8f29fd0d3a195575e7ae8a3e8afa",
+    "source_controlmask_sha256": "09961c02814602e880ea7968b0575f76291411cd12eaab9305a3619fad8ca7c7",
+    "file": "QuadMcClelland/NA_QuadMcClelland_6x3_LOD2_ControlMask.png",
+    "sha256": "9c9c95a2e9892bb6e2b0733ca5dd9e24cc8640acbd23a8877162863c95bdf915",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/QuadMcClelland/NA_QuadMcClelland_6x3_LOD2_ControlMask.png",
+    "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes."
+  },
+  {
+    "family": "QuadWard",
+    "source_variant_id": "NA_QuadWardTrial_4x4-far-dormer-candidate",
+    "source_body_sha256": "f497d7fc201d4d4d3ff4921ead9da9c3460f82af80c96b58470c63fa3fb4647b",
+    "source_window_sha256": "1db85faaa6b2b4dc4f1dbc536f5a41aaf27c079a7a66f213b4547246e2491a51",
+    "source_controlmask_sha256": "91d00329761ad994d68b77002ae0b60aa2c64a80eb5597b8baa51c2ebfcd97e9",
+    "file": "QuadWard/NA_QuadWardTrial_4x4_LOD2_ControlMask.png",
+    "sha256": "5c4c530a305e0bd6e33e955d01251f86d73dc02cd5ab4cea43201c70676b8365",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/QuadWard/NA_QuadWardTrial_4x4_LOD2_ControlMask.png",
+    "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes."
+  },
+  {
+    "family": "QuadWarwick",
+    "source_variant_id": "NA_QuadWarwick_4x3-native-Win-sliver-reviewed-model",
+    "source_body_sha256": "c2cba8caf7c0045cf0f4f37c2354dc457f5fb3d6e77344a8c78ec6f30e1f6577",
+    "source_window_sha256": "99a0802ebc2830bad6bf92cc75793a33708eb778ba8e65350e49f2767ab7745a",
+    "source_controlmask_sha256": "8fb07cb3711443746ae9444df9f5acacafcada79a42b022e376cfbb51147f5f6",
+    "file": "QuadWarwick/NA_QuadWarwick_4x3_LOD2_ControlMask.png",
+    "sha256": "33b4a472407db9f66ed5cb73bb8ad599d0730c8707101ef91d695f5b2247edbd",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/QuadWarwick/NA_QuadWarwick_4x3_LOD2_ControlMask.png",
+    "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes."
+  },
+  {
+    "family": "WistarInstitute",
+    "source_variant_id": "Wistar-exact-three-tier-window-reconciled",
+    "source_body_sha256": "629dcd1e4335e080017e787be71ce0f3bdd717eed0d9610b33372d6a309d7fcf",
+    "source_window_sha256": "cf8cb4128a471c39d5a2a8397ecc0351c5025f87e49202c25884ce39d43eea78",
+    "source_controlmask_sha256": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+    "file": "WistarInstitute/NA_WistarInstituteSiteFitTrial_16x10_LOD2_Win.fbx",
+    "sha256": "4ab4851475839e7bc80b073c859c12cfdb877044bbb2923f8c182182aea93195",
+    "proposed_isolated_review_path": "material-corrections/Penn-six-ControlMask-and-Wistar-window/WistarInstitute/NA_WistarInstituteSiteFitTrial_16x10_LOD2_Win.fbx",
+    "scope": "Remove only float32 near-collinear clipped zero-width sliver triangles, not any architectural window geometry. Body/normal/other maps untouched; no Editor/game claim."
+  }
+]

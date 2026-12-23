@@ -1,0 +1,3 @@
+# Six source-backed distant ControlMask repairs and Wistar micro-sliver Win correction
+
+Scope: exact existing candidate variants only; model-only. Do not overlay historical baseline variants. Six material maps have no remaining RGB channel overlaps; source geometry and all other pixels preserved. Wistar farther native window correction removes only 11 sub-10-micron numerical slivers and has passed FBX Blender reread and all 25,634 physical probes. Other Wistar building files unchanged. Source and output hashes in manifest. MemorialTower unresolved and excluded. No Editor/game/release validation.

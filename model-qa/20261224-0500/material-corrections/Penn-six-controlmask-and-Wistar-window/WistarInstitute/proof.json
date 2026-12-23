@@ -1,0 +1,467 @@
+{
+  "source_variant": "Wistar-exact-three-tier-window-reconciled",
+  "source_body_SHA256": "629dcd1e4335e080017e787be71ce0f3bdd717eed0d9610b33372d6a309d7fcf",
+  "source_win_SHA256": "cf8cb4128a471c39d5a2a8397ecc0351c5025f87e49202c25884ce39d43eea78",
+  "output_win_SHA256": "4ab4851475839e7bc80b073c859c12cfdb877044bbb2923f8c182182aea93195",
+  "source_triangles": 3673,
+  "actual_after_triangles": 3662,
+  "actual_binary_triangles": 3662,
+  "removed_sub_10micron_clipping_faces": [
+    {
+      "face": 335,
+      "area_m2": 7.55955692848275e-07,
+      "min_altitude_m": 1.2465758192746965e-06,
+      "UV_area": 1.4784795610012225e-10,
+      "physical_issues": [
+        [
+          "no support",
+          0
+        ],
+        [
+          "no support",
+          1
+        ],
+        [
+          "no support",
+          2
+        ],
+        [
+          "no support",
+          3
+        ],
+        [
+          "no support",
+          4
+        ],
+        [
+          "no support",
+          5
+        ],
+        [
+          "no support",
+          6
+        ]
+      ]
+    },
+    {
+      "face": 459,
+      "area_m2": 8.594656719651539e-07,
+      "min_altitude_m": 1.064105876815476e-06,
+      "UV_area": 2.608393501191131e-10,
+      "physical_issues": [
+        [
+          "no support",
+          0
+        ],
+        [
+          "no support",
+          1
+        ],
+        [
+          "no support",
+          2
+        ],
+        [
+          "no support",
+          3
+        ],
+        [
+          "no support",
+          4
+        ],
+        [
+          "no support",
+          5
+        ],
+        [
+          "no support",
+          6
+        ]
+      ]
+    },
+    {
+      "face": 1118,
+      "area_m2": 8.782477433841187e-07,
+      "min_altitude_m": 4.875083015335236e-07,
+      "UV_area": 2.5945956494410893e-10,
+      "physical_issues": [
+        [
+          "no support",
+          0
+        ],
+        [
+          "no support",
+          1
+        ],
+        [
+          "no support",
+          2
+        ],
+        [
+          "no support",
+          3
+        ],
+        [
+          "no support",
+          4
+        ],
+        [
+          "no support",
+          5
+        ],
+        [
+          "no support",
+          6
+        ]
+      ]
+    },
+    {
+      "face": 1148,
+      "area_m2": 2.647785678555302e-07,
+      "min_altitude_m": 8.046674880086487e-07,
+      "UV_area": 1.404494298640202e-10,
+      "physical_issues": [
+        [
+          "no support",
+          0
+        ],
+        [
+          "no support",
+          1
+        ],
+        [
+          "no support",
+          2
+        ],
+        [
+          "no support",
+          3
+        ],
+        [
+          "no support",
+          4
+        ],
+        [
+          "no support",
+          5
+        ],
+        [
+          "no support",
+          6
+        ]
+      ]
+    },
+    {
+      "face": 1196,
+      "area_m2": 9.47363766030777e-07,
+      "min_altitude_m": 9.340241435924695e-07,
+      "UV_area": 2.2196354346540326e-10,
+      "physical_issues": [
+        [
+          "wrong direction",
+          0,
+          0.48088964118861643
+        ],
+        [
+          "wrong direction",
+          1,
+          0.48088964118861643
+        ],
+        [
+          "wrong direction",
+          2,
+          0.48088964118861643
+        ],
+        [
+          "wrong direction",
+          3,
+          0.48088964118861643
+        ],
+        [
+          "wrong direction",
+          4,
+          0.48088964118861643
+        ],
+        [
+          "wrong direction",
+          5,
+          0.48088964118861643
+        ],
+        [
+          "wrong direction",
+          6,
+          0.48088964118861643
+        ]
+      ]
+    },
+    {
+      "face": 1731,
+      "area_m2": 4.6669629227835685e-07,
+      "min_altitude_m": 5.778175403594672e-07,
+      "UV_area": 1.2182255204606918e-10,
+      "physical_issues": [
+        [
+          "wrong direction",
+          0,
+          0.017086378781056122
+        ],
+        [
+          "wrong direction",
+          1,
+          0.017086378781056122
+        ],
+        [
+          "wrong direction",
+          2,
+          0.017086378781056122
+        ],
+        [
+          "wrong direction",
+          3,
+          0.017086378781056122
+        ],
+        [
+          "wrong direction",
+          4,
+          0.017086378781056122
+        ],
+        [
+          "wrong direction",
+          5,
+          0.017086378781056122
+        ],
+        [
+          "wrong direction",
+          6,
+          0.017086378781056122
+        ]
+      ]
+    },
+    {
+      "face": 1891,
+      "area_m2": 1.3350464735169483e-06,
+      "min_altitude_m": 1.6071143821833353e-06,
+      "UV_area": 9.09661235226622e-11,
+      "physical_issues": [
+        [
+          "no support",
+          0
+        ],
+        [
+          "no support",
+          1
+        ],
+        [
+          "no support",
+          2
+        ],
+        [
+          "no support",
+          3
+        ],
+        [
+          "no support",
+          4
+        ],
+        [
+          "no support",
+          5
+        ],
+        [
+          "no support",
+          6
+        ]
+      ]
+    },
+    {
+      "face": 2143,
+      "area_m2": 2.5473160471571764e-07,
+      "min_altitude_m": 3.152820906744008e-07,
+      "UV_area": 2.2239809993607196e-10,
+      "physical_issues": [
+        [
+          "wrong direction",
+          0,
+          -0.9641230186917306
+        ],
+        [
+          "wrong direction",
+          1,
+          -0.9641230186917306
+        ],
+        [
+          "wrong direction",
+          2,
+          -0.9641230186917306
+        ],
+        [
+          "wrong direction",
+          3,
+          -0.9641230186917306
+        ],
+        [
+          "wrong direction",
+          4,
+          -0.9641230186917306
+        ],
+        [
+          "wrong direction",
+          5,
+          -0.9641230186917306
+        ],
+        [
+          "wrong direction",
+          6,
+          -0.9641230186917306
+        ]
+      ]
+    },
+    {
+      "face": 2844,
+      "area_m2": 2.6189752255560093e-07,
+      "min_altitude_m": 1.9129946511335685e-06,
+      "UV_area": 7.336264928881064e-11,
+      "physical_issues": [
+        [
+          "no support",
+          0
+        ],
+        [
+          "no support",
+          1
+        ],
+        [
+          "no support",
+          2
+        ],
+        [
+          "no support",
+          3
+        ],
+        [
+          "no support",
+          4
+        ],
+        [
+          "no support",
+          5
+        ],
+        [
+          "no support",
+          6
+        ]
+      ]
+    },
+    {
+      "face": 2892,
+      "area_m2": 2.3728688324763965e-06,
+      "min_altitude_m": 2.9334259025239016e-06,
+      "UV_area": 3.8846970085160137e-10,
+      "physical_issues": [
+        [
+          "wrong direction",
+          0,
+          0.48422422004916305
+        ],
+        [
+          "wrong direction",
+          1,
+          0.48422422004916305
+        ],
+        [
+          "wrong direction",
+          2,
+          0.48422422004916305
+        ],
+        [
+          "wrong direction",
+          3,
+          0.48422422004916305
+        ],
+        [
+          "wrong direction",
+          4,
+          0.48422422004916305
+        ],
+        [
+          "wrong direction",
+          5,
+          0.48422422004916305
+        ],
+        [
+          "wrong direction",
+          6,
+          0.48422422004916305
+        ]
+      ]
+    },
+    {
+      "face": 3346,
+      "area_m2": 1.0273460877203442e-06,
+      "min_altitude_m": 1.7827830905418853e-06,
+      "UV_area": 2.2634472074400946e-10,
+      "physical_issues": [
+        [
+          "wrong direction",
+          0,
+          0.39492223923778824
+        ],
+        [
+          "wrong direction",
+          1,
+          0.39492223923778824
+        ],
+        [
+          "wrong direction",
+          2,
+          0.39492223923778824
+        ],
+        [
+          "wrong direction",
+          3,
+          0.39492223923778824
+        ],
+        [
+          "wrong direction",
+          4,
+          0.39492223923778824
+        ],
+        [
+          "wrong direction",
+          5,
+          0.39492223923778824
+        ],
+        [
+          "wrong direction",
+          6,
+          0.39492223923778824
+        ]
+      ]
+    }
+  ],
+  "total_removed_area_m2": 9.42439825534722e-06,
+  "total_removed_UV_area": 2.1539236908819925e-09,
+  "all_other_original_world_vertices_UV_retained_cyclic_readback_error": 7.62939453125e-06,
+  "actual_material_slots": 0,
+  "UV_positive": 3662,
+  "original_non_overlap_subset_preserved": true,
+  "before": {
+    "tested": 25711,
+    "missing": 42,
+    "wrong_direction": 35,
+    "depth_range": [
+      0.017989091539615972,
+      0.05205535888671875
+    ]
+  },
+  "after": {
+    "tested": 25634,
+    "missing": 0,
+    "wrong_direction": 0,
+    "depth_range": [
+      0.017983905279172013,
+      0.03311924146054511
+    ]
+  },
+  "scope": "Remove only float32 near-collinear clipped zero-width sliver triangles, not any architectural window geometry. Body/normal/other maps untouched; no Editor/game claim."
+}

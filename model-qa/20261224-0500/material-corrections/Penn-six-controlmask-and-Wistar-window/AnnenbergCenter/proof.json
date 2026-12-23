@@ -1,0 +1,19 @@
+{
+  "scope": "Only invalid nonexclusive body ControlMask pixels changed; exclusive RGB selected from actual current LOD1 source body ray hit and its source map, unowned padding from nearby true source-confirmed colors or black. Alpha and all other texture pixels exact. No native Win/geometry changes.",
+  "stats": {
+    "all_overlap_pixels": 764,
+    "actual_body_owned": 0,
+    "multiple_body_owners": 0,
+    "actual_source_confirmed": 0,
+    "actual_source_conflict": 0,
+    "no_actual_source_hit": 0,
+    "unused_pixel_guard": 764,
+    "same_chart_neighbor_fallback": 0,
+    "clear_unowned_no_evidence": 764
+  },
+  "source_mask_sha256": "be71984fa42f390c6830082738a9741e40c71fba18cdccaffa519d77b3a1d336",
+  "output_mask_sha256": "91ed67603499dae53af5d2753e16458298009c877ce0a4a379ef32117aa3cbd7",
+  "actual_other_pixels_exact": true,
+  "alpha_channel_unchanged": true,
+  "nonexclusive_remaining": 0
+}
