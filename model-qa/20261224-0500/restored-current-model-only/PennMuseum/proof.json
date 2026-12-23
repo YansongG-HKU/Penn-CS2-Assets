@@ -1,0 +1,345 @@
+{
+  "scope": "Exact restored current named checkpoint asset candidate; all original split body/Gls archive member SHA match source receipt, native current Win output SHA match same-source previously tested native candidate. Selected files only, no raw archive published. Source type and any prior UV-body derivative explicitly linked. Physical model checks only, not editor/game/runtime/release; props/grass/lighting applicability separate.",
+  "repo": "Penn-CS2-Assets",
+  "family": "PennMuseum",
+  "source_exact_archive": "PennMuseum-Native-Dome-Lighting-Offline.zip",
+  "source_exact_archive_sha256": "00dd53c3e4d3534d2d2533b90c97ae0f5dc4859fcbb55037bde65ed60391345f",
+  "source_member_receipts": {
+    "NA_PennMuseum_21x15.fbx": {
+      "archive_member": "PennMuseum/fbx/split/NA_PennMuseum_21x15.fbx",
+      "source_exact_sha256": "8d984025b9edb6684081af7e8de5575fe2a301f4d665e3461b5d7434fdac31b8",
+      "type": "main",
+      "source_receipt_triangles": 5408
+    },
+    "NA_PennMuseum_21x15_LOD1.fbx": {
+      "archive_member": "PennMuseum/fbx/split/NA_PennMuseum_21x15_LOD1.fbx",
+      "source_exact_sha256": "f04e4b340911b1ec8318bdaee089ae6ffa29985f9324117c7339a78318c60503",
+      "type": "lod1",
+      "source_receipt_triangles": 4376
+    },
+    "NA_PennMuseum_21x15_LOD2.fbx": {
+      "archive_member": "PennMuseum/fbx/split/NA_PennMuseum_21x15_LOD2.fbx",
+      "source_exact_sha256": "beeb35a879be6de9189ec045cc1de5c6d5c4cf6689df7483c01b9bb21180ba05",
+      "type": "lod2",
+      "source_receipt_triangles": 656
+    },
+    "NA_PennMuseum_21x15_Win.fbx": {
+      "archive_member": "PennMuseum/fbx/split/NA_PennMuseum_21x15_Win.fbx",
+      "source_exact_sha256": "f9615893f8fdf771690534f708b9fb903c5709758b4c9d607a15c77ff057436c",
+      "type": "win_main",
+      "source_receipt_triangles": 176,
+      "native_candidate_sha256": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6"
+    },
+    "NA_PennMuseum_21x15_LOD1_Win.fbx": {
+      "archive_member": "PennMuseum/fbx/split/NA_PennMuseum_21x15_LOD1_Win.fbx",
+      "source_exact_sha256": "886e3b9d091e61a1fbaeda827c1fe7d64135348311b8f6be7cfda1b771bea5fb",
+      "type": "win_lod1",
+      "source_receipt_triangles": 176,
+      "native_candidate_sha256": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86"
+    },
+    "NA_PennMuseum_21x15_LOD2_Win.fbx": {
+      "type": "derived_native_far_win",
+      "native_candidate_sha256": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d"
+    }
+  },
+  "original_current_native_source_sha256": {
+    "near_win": "f9615893f8fdf771690534f708b9fb903c5709758b4c9d607a15c77ff057436c",
+    "mid_win": "886e3b9d091e61a1fbaeda827c1fe7d64135348311b8f6be7cfda1b771bea5fb",
+    "far_body": "beeb35a879be6de9189ec045cc1de5c6d5c4cf6689df7483c01b9bb21180ba05"
+  },
+  "native_prior_scope": "exact current verified offline checkpoint; variant kept distinct from current official main",
+  "native_source_group_count": 32,
+  "native_source_supported_groups": 32,
+  "far_actual_reopened_backing_probes": 1232,
+  "far_actual_reopened_unsupported": 0,
+  "far_actual_reopened_outside_depth": 0,
+  "far_actual_reopened_backing_depth_m": [
+    0.01800155639647727,
+    0.01800521850486281
+  ],
+  "body_triangles": [
+    5408,
+    4376,
+    656
+  ],
+  "native_win_triangles": [
+    176,
+    176,
+    176
+  ],
+  "components": {
+    "NA_PennMuseum_21x15.fbx": {
+      "triangles": 5408,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "8d984025b9edb6684081af7e8de5575fe2a301f4d665e3461b5d7434fdac31b8",
+      "output_sha256": "8d984025b9edb6684081af7e8de5575fe2a301f4d665e3461b5d7434fdac31b8",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_PennMuseum_21x15_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "3ed09de0560d3b388e42c60c41931929f29e7d8ee82e53f82dce72614b4c8a74"
+        },
+        {
+          "name": "NA_PennMuseum_21x15_Emissive.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "3e2c2594ddad330692cb70226551f5715992ca01707201531578031775579f4b"
+        },
+        {
+          "name": "NA_PennMuseum_21x15_Normal.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "908159b2ad46d5d8e166a359bde1fac2f5241293018dfa1de5026737fa717c02"
+        }
+      ]
+    },
+    "NA_PennMuseum_21x15_LOD1.fbx": {
+      "triangles": 4376,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "f04e4b340911b1ec8318bdaee089ae6ffa29985f9324117c7339a78318c60503",
+      "output_sha256": "f04e4b340911b1ec8318bdaee089ae6ffa29985f9324117c7339a78318c60503",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_PennMuseum_21x15_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "3ed09de0560d3b388e42c60c41931929f29e7d8ee82e53f82dce72614b4c8a74"
+        },
+        {
+          "name": "NA_PennMuseum_21x15_Emissive.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "3e2c2594ddad330692cb70226551f5715992ca01707201531578031775579f4b"
+        },
+        {
+          "name": "NA_PennMuseum_21x15_Normal.png",
+          "size": [
+            2048,
+            2048
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "908159b2ad46d5d8e166a359bde1fac2f5241293018dfa1de5026737fa717c02"
+        }
+      ]
+    },
+    "NA_PennMuseum_21x15_LOD2.fbx": {
+      "triangles": 656,
+      "material_slots": 1,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "beeb35a879be6de9189ec045cc1de5c6d5c4cf6689df7483c01b9bb21180ba05",
+      "output_sha256": "beeb35a879be6de9189ec045cc1de5c6d5c4cf6689df7483c01b9bb21180ba05",
+      "metadata_paths_changed": [],
+      "actual_bound_image_files": [
+        {
+          "name": "NA_PennMuseum_21x15_LOD2_BaseColor.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "adf809949e4a26e0c72ac07f7bc68c6cd55d78dbb56b0f41d4786433138c5960"
+        },
+        {
+          "name": "NA_PennMuseum_21x15_LOD2_Emissive.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "e2f75b602826036377e622cbd3312497494685e1a85b2ebc64dff5789dd42828"
+        },
+        {
+          "name": "NA_PennMuseum_21x15_LOD2_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "resolved": true,
+          "path_is_local_atlas": true,
+          "sha256": "9c58a72fdfad67a553b76df1b6f3a79c929f1421f19a44babf1b4cb487e801d3"
+        }
+      ]
+    },
+    "NA_PennMuseum_21x15_Win.fbx": {
+      "triangles": 176,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+      "output_sha256": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 176,
+        "groups": 32,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_PennMuseum_21x15_LOD1_Win.fbx": {
+      "triangles": 176,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+      "output_sha256": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 176,
+        "groups": 32,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    },
+    "NA_PennMuseum_21x15_LOD2_Win.fbx": {
+      "triangles": 176,
+      "material_slots": 0,
+      "metadata_sanitized_geometry_UV_normals_exact": true,
+      "source_sha256": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+      "output_sha256": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+      "metadata_paths_changed": [],
+      "native_uv_check": {
+        "triangles": 176,
+        "groups": 32,
+        "zero_or_negative_uv_area": 0,
+        "cross_room": 0,
+        "out_of_range": 0,
+        "geometry_degenerate": 0,
+        "positive_cross_group_overlap_count": 0,
+        "positive_within_group_overlap_count": 0,
+        "overlap_examples": [],
+        "within_examples": []
+      }
+    }
+  },
+  "textures": {
+    "NA_PennMuseum_21x15_BaseColor.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_BaseColor.png",
+      "sha256": "3ed09de0560d3b388e42c60c41931929f29e7d8ee82e53f82dce72614b4c8a74",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "NA_PennMuseum_21x15_Normal.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_Normal.png",
+      "sha256": "908159b2ad46d5d8e166a359bde1fac2f5241293018dfa1de5026737fa717c02",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "NA_PennMuseum_21x15_MaskMap.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_MaskMap.png",
+      "sha256": "54f6819a6ca86e4d4d42ac73ab259394cb924b246afbf1555504e7a5cfea7b3b",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PennMuseum_21x15_ControlMask.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_ControlMask.png",
+      "sha256": "1255f639d3f7fd3d733e92902a8f73f4121b46de02830ca5bee282333a78ae24",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PennMuseum_21x15_Emissive.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_Emissive.png",
+      "sha256": "3e2c2594ddad330692cb70226551f5715992ca01707201531578031775579f4b",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PennMuseum_21x15_LOD2_BaseColor.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_LOD2_BaseColor.png",
+      "sha256": "adf809949e4a26e0c72ac07f7bc68c6cd55d78dbb56b0f41d4786433138c5960",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_PennMuseum_21x15_LOD2_Normal.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_LOD2_Normal.png",
+      "sha256": "9c58a72fdfad67a553b76df1b6f3a79c929f1421f19a44babf1b4cb487e801d3",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    "NA_PennMuseum_21x15_LOD2_MaskMap.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_LOD2_MaskMap.png",
+      "sha256": "a2b318a156afa642806e6e25d6a91b764fb492f361995afdca0f299d4e17aaa6",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PennMuseum_21x15_LOD2_ControlMask.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_LOD2_ControlMask.png",
+      "sha256": "7dcd55aada2b9b9d514eb4996c48fc96e0b6bcb0261cd20f066ec83a20a21df1",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    "NA_PennMuseum_21x15_LOD2_Emissive.png": {
+      "archive_member": "PennMuseum/textures/NA_PennMuseum_21x15_LOD2_Emissive.png",
+      "sha256": "e2f75b602826036377e622cbd3312497494685e1a85b2ebc64dff5789dd42828",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "hill_exact_body_derivative": null
+}
