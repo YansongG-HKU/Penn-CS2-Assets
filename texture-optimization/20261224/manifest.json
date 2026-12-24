@@ -1,0 +1,90 @@
+[
+  {
+    "scope": "Penn-CS2-Assets-Quad",
+    "assets": 18,
+    "fbx": 108,
+    "png_before": 180,
+    "png_after": 163,
+    "source_MB": 131.583901,
+    "optimized_MB": 127.698759,
+    "saved_MB": 3.885142,
+    "saved_pct": 2.9525967618181492,
+    "delta_MB": 1.248081,
+    "delta_sha256": "5d3e55491238f67f7f6aa68176eb518ec98f95dbf562a96edcc229f7cddcbdc8",
+    "candidate_zip_MB": 123.800022,
+    "candidate_sha256": "16f0b97b1d5eed0447425b83d080b9c6adcdb62d838ef8b15440668879fac59b",
+    "candidate": "Penn-18Quad-lossless-model-candidate.zip",
+    "delta": "Penn-CS2-Assets-Quad-verified-optimization-delta.zip",
+    "delta_rehydration_members_verified": 290,
+    "parts": [
+      {
+        "file": "Penn-CS2-Assets-Quad-verified-optimization-delta.zip.part01",
+        "bytes": 400000,
+        "sha256": "435abedbcb1f0f165df8c90fd2855de53286646834ea535a57ea63d6db45c8b6",
+        "git_blob_sha": "71209037d03fb39b7555f423e9394a709fb476da"
+      },
+      {
+        "file": "Penn-CS2-Assets-Quad-verified-optimization-delta.zip.part02",
+        "bytes": 400000,
+        "sha256": "8dbe6544afde9794721dca8f98e10875f7682cb42fb5d34cd5c3a377793b925f",
+        "git_blob_sha": "740ac098122608fc294165ed1f02be001b9cc583"
+      },
+      {
+        "file": "Penn-CS2-Assets-Quad-verified-optimization-delta.zip.part03",
+        "bytes": 400000,
+        "sha256": "5e6b0bfb060c5ac47276de32afc8de32e3b86a37317219bd231bc5748d427bba",
+        "git_blob_sha": "c6c8afb933dd428935ed7dacb501849a84f9ec00"
+      },
+      {
+        "file": "Penn-CS2-Assets-Quad-verified-optimization-delta.zip.part04",
+        "bytes": 48081,
+        "sha256": "70d1f95916d55b7ccd805ba5eddd0a04cddb2e444806872392a25bc322b268b1",
+        "git_blob_sha": "b8ce04c2870c3e6de6ad79515b2ede7206f80b0f"
+      }
+    ]
+  },
+  {
+    "scope": "Penn-CS2-Assets-Direct",
+    "assets": 4,
+    "fbx": 26,
+    "png_before": 40,
+    "png_after": 38,
+    "source_MB": 74.906174,
+    "optimized_MB": 71.626249,
+    "saved_MB": 3.279925,
+    "saved_pct": 4.378711159376525,
+    "delta_MB": 1.210781,
+    "delta_sha256": "aa8056caabf6323317be23a75890da776e093ec34085b882c4c71e748daf7f63",
+    "candidate_zip_MB": 69.348248,
+    "candidate_sha256": "75db89539b4667639490501d9bca2c815bde8399258f0e5e4bd1995968838267",
+    "candidate": "Penn-CS2-Assets-direct-lossless-model-candidate.zip",
+    "delta": "Penn-CS2-Assets-Direct-verified-optimization-delta.zip",
+    "delta_rehydration_members_verified": 69,
+    "parts": [
+      {
+        "file": "Penn-CS2-Assets-Direct-verified-optimization-delta.zip.part01",
+        "bytes": 400000,
+        "sha256": "5438028f21dacf97e66f1b61f6a5f9166e774ad707b6af14726372ea3da0d994",
+        "git_blob_sha": "53461bf3e8e9331ac24c442c643b8f0c4dfd420c"
+      },
+      {
+        "file": "Penn-CS2-Assets-Direct-verified-optimization-delta.zip.part02",
+        "bytes": 400000,
+        "sha256": "3bf4f15b1622baedc8111b5b3e7495724b1e08943b94d1a17e881a7f76c3b575",
+        "git_blob_sha": "22690dd0aedbae5b8539f74be1a8fd36ab5f34ad"
+      },
+      {
+        "file": "Penn-CS2-Assets-Direct-verified-optimization-delta.zip.part03",
+        "bytes": 400000,
+        "sha256": "2d6bedcdf63782a87f1203a77f03bebb256943dfdace276d7a32348b8d4f05b1",
+        "git_blob_sha": "9ef03c7374034a62d03452073202eec1ce61ac0f"
+      },
+      {
+        "file": "Penn-CS2-Assets-Direct-verified-optimization-delta.zip.part04",
+        "bytes": 10781,
+        "sha256": "40f8be06cc7f1c5cd3f08482e039b7042421ea3861becf487b04d3d229c1c6d3",
+        "git_blob_sha": "85f70410867397f7604766eb0d92463edbd4d132"
+      }
+    ]
+  }
+]
