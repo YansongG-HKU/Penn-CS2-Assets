@@ -1,0 +1,33 @@
+{
+  "scope": "Penn-CS2-Assets-wave5",
+  "repo": "Penn-CS2-Assets",
+  "assets": 4,
+  "fbx": 18,
+  "source_MB": 15.953558,
+  "optimized_MB": 15.48718,
+  "saved_MB": 0.466378,
+  "png_count_before": 40,
+  "png_count_after": 34,
+  "delta": "Penn-CS2-Assets-wave5-verified-delta.zip",
+  "delta_sha256": "80ec1f3a4cccbfba09de241167615f4d62f22bc051ba994ede7f44e4491f1bc6",
+  "candidate_sha256": "237da66d0fb5d2c18d75b3defd355f6f6f205f4ba5c6a55664707f673c68a00a",
+  "verified_members": 58,
+  "parts": [
+    {
+      "repo": "Penn-CS2-Assets",
+      "name": "Penn-CS2-Assets-wave5-verified-delta.zip.part01",
+      "path": "outputs/cs2-shared-texture-pilot/wave5-delta-parts/Penn-CS2-Assets/Penn-CS2-Assets-wave5-verified-delta.zip.part01",
+      "bytes": 400000,
+      "git_blob_sha": "350d5f982457fa23de3f52d429e58987cf735297",
+      "sha256": "f270db74f13841a4c41b793769dffbf5df95b88512e685b58c3a89c8e32e47a0"
+    },
+    {
+      "repo": "Penn-CS2-Assets",
+      "name": "Penn-CS2-Assets-wave5-verified-delta.zip.part02",
+      "path": "outputs/cs2-shared-texture-pilot/wave5-delta-parts/Penn-CS2-Assets/Penn-CS2-Assets-wave5-verified-delta.zip.part02",
+      "bytes": 77720,
+      "git_blob_sha": "c516880634d0a6a695b0e92c12b6fb47189e267f",
+      "sha256": "b054fb243777934b9315d3b3f8a632c1f0a30f0da8d9398ff9800e598de722b6"
+    }
+  ]
+}
