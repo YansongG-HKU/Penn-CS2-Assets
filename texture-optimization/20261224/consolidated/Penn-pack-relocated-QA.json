@@ -1,0 +1,20 @@
+{
+  "source": "outputs/cs2-shared-texture-pilot/Penn-pack-source.zip",
+  "candidate": "outputs/cs2-shared-texture-pilot/Penn-pack-lossless.zip",
+  "fbx_sha_exact": 299,
+  "texture_and_alias_equivalence_checks": 836,
+  "idat_only_pixel_checks": 492,
+  "cross_folder_refs_checked": 165,
+  "unique_png_decodes": 484,
+  "role_checks": {
+    "BaseColor": 155,
+    "ControlMask": 161,
+    "Emissive": 204,
+    "MaskMap": 155,
+    "Normal": 161
+  },
+  "case_collisions": 0,
+  "path_escapes": 0,
+  "original_alias_conflicts": [],
+  "scope": "isolated relocated filesystem model-only; actual game importer/runtime NOT tested"
+}
