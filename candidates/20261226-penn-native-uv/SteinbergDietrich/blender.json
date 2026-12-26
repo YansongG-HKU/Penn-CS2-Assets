@@ -1,0 +1,551 @@
+{
+  "blender": "4.3.2",
+  "tier": [
+    {
+      "typed_fbx_sha256": "beb522a63827fe5e267a54c4ce30068ef44bd48264724af9bc0fc675d7eaa6c2",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_SteinbergDietrich_16x10_BaseColor.png",
+        "NA_SteinbergDietrich_16x10_Emissive.png",
+        "NA_SteinbergDietrich_16x10_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(1344, 1039)": 17758,
+        "(2822, 3550)": 4,
+        "(3029, 1767)": 56,
+        "(3875, 3890)": 4,
+        "(3875, 3909)": 4,
+        "(3875, 3928)": 4,
+        "(3875, 3948)": 4
+      },
+      "collapsed_binormal_corners_before": 17328,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_SteinbergDietrich_16x10_Base",
+          "materials": 1,
+          "vertices": 15360,
+          "triangles": 24036,
+          "bounds_m": [
+            [
+              -64.0,
+              -40.0,
+              -0.05
+            ],
+            [
+              64.0,
+              40.0,
+              22.0
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "13edd34ebd406f244f737d99859e56c7745f25221a5d914afa5a29c3ba683e5b",
+          "split_normal_sha256": "e76b994dff2d141b8609498f79a1947ad19d50b981ce29bb0027c3a1895a03f0",
+          "degenerate_uv": 17834,
+          "geometry_zero_area": 0,
+          "uv_sha256": "77abb30f2ea30b1ca9ed74130afaca7e8a22ea5bf1655bed4efa02db5e84f0f0",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_SteinbergDietrich_16x10_Base",
+          "materials": 1,
+          "vertices": 15360,
+          "triangles": 24036,
+          "bounds_m": [
+            [
+              -64.0,
+              -40.0,
+              -0.05
+            ],
+            [
+              64.0,
+              40.0,
+              22.0
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "13edd34ebd406f244f737d99859e56c7745f25221a5d914afa5a29c3ba683e5b",
+          "split_normal_sha256": "e76b994dff2d141b8609498f79a1947ad19d50b981ce29bb0027c3a1895a03f0",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "4f70f8342d9ea559eaf154f779c35de915bba1612deb4bc840029a4b4baae429",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_SteinbergDietrich_16x10_Win",
+          "materials": 0,
+          "vertices": 656,
+          "triangles": 330,
+          "bounds_m": [
+            [
+              -53.8,
+              -36.16,
+              1.19999
+            ],
+            [
+              53.8,
+              32.16001,
+              16.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "1103bc6753709697ffce827edaab201bf32adc64a30f7aa50f47e9c992f7639b",
+          "split_normal_sha256": "0ec6882114bc2264346aba3f9f44f9cb06a3d64e080c07816c5c674ac64c3418",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "f7d41f6d710c29d08bfba521f281e54f88326915ede5a36d878a50447ab40ada",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_SteinbergDietrich_16x10_Win",
+          "materials": 0,
+          "vertices": 656,
+          "triangles": 330,
+          "bounds_m": [
+            [
+              -53.8,
+              -36.16,
+              1.19999
+            ],
+            [
+              53.8,
+              32.16001,
+              16.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "1103bc6753709697ffce827edaab201bf32adc64a30f7aa50f47e9c992f7639b",
+          "split_normal_sha256": "0ec6882114bc2264346aba3f9f44f9cb06a3d64e080c07816c5c674ac64c3418",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "f7d41f6d710c29d08bfba521f281e54f88326915ede5a36d878a50447ab40ada",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-63,-39": 0.0,
+        "63,39": -0.0,
+        "-63,39": -0.0,
+        "63,-39": 0.0,
+        "0,0": 22.0,
+        "-32.0,0": 22.0,
+        "32.0,0": 22.0,
+        "0,20.0": 22.0,
+        "0,-20.0": 21.0
+      },
+      "lower_ray_hits": 63,
+      "lower_hits_at_lot_top": 63,
+      "lower_z_range_m": [
+        0.0,
+        0.0
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 2310,
+      "pane_backing_m_range": [
+        0.009995,
+        0.160007
+      ]
+    },
+    {
+      "typed_fbx_sha256": "f18816838b10adbf5c815463e3472191d086a35903a1f2e6616bc6b34293486f",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_SteinbergDietrich_16x10_BaseColor.png",
+        "NA_SteinbergDietrich_16x10_Emissive.png",
+        "NA_SteinbergDietrich_16x10_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(1344, 1039)": 7822,
+        "(2822, 3550)": 4,
+        "(3029, 1767)": 8,
+        "(3875, 3890)": 4,
+        "(3875, 3909)": 4,
+        "(3875, 3928)": 4,
+        "(3875, 3948)": 4
+      },
+      "collapsed_binormal_corners_before": 7656,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD1_Base",
+          "materials": 1,
+          "vertices": 8688,
+          "triangles": 14028,
+          "bounds_m": [
+            [
+              -64.0,
+              -40.0,
+              -0.05
+            ],
+            [
+              64.0,
+              40.0,
+              22.0
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "0eac6c08fffb6ba0679e368fa6354f8117a420e35d60f49bed3c50971f748ec3",
+          "split_normal_sha256": "a9b5e993e9e500db8f6aa63a1eaa876c83b2b5f67c7b49cce3760ee77c32ce27",
+          "degenerate_uv": 7850,
+          "geometry_zero_area": 0,
+          "uv_sha256": "23753e75a0dcdb365680d8b72230eefd2f68984a3c09333e86d3b859cbbc0935",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD1_Base",
+          "materials": 1,
+          "vertices": 8688,
+          "triangles": 14028,
+          "bounds_m": [
+            [
+              -64.0,
+              -40.0,
+              -0.05
+            ],
+            [
+              64.0,
+              40.0,
+              22.0
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "0eac6c08fffb6ba0679e368fa6354f8117a420e35d60f49bed3c50971f748ec3",
+          "split_normal_sha256": "a9b5e993e9e500db8f6aa63a1eaa876c83b2b5f67c7b49cce3760ee77c32ce27",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "173ed531320d13b980057472ebd1b4e53d6c6fec4edcf8c79f52f09bd3dacd6d",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD1_Win",
+          "materials": 0,
+          "vertices": 656,
+          "triangles": 330,
+          "bounds_m": [
+            [
+              -53.8,
+              -36.16,
+              1.19999
+            ],
+            [
+              53.8,
+              32.16001,
+              16.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "1103bc6753709697ffce827edaab201bf32adc64a30f7aa50f47e9c992f7639b",
+          "split_normal_sha256": "0ec6882114bc2264346aba3f9f44f9cb06a3d64e080c07816c5c674ac64c3418",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "f7d41f6d710c29d08bfba521f281e54f88326915ede5a36d878a50447ab40ada",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD1_Win",
+          "materials": 0,
+          "vertices": 656,
+          "triangles": 330,
+          "bounds_m": [
+            [
+              -53.8,
+              -36.16,
+              1.19999
+            ],
+            [
+              53.8,
+              32.16001,
+              16.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "1103bc6753709697ffce827edaab201bf32adc64a30f7aa50f47e9c992f7639b",
+          "split_normal_sha256": "0ec6882114bc2264346aba3f9f44f9cb06a3d64e080c07816c5c674ac64c3418",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "f7d41f6d710c29d08bfba521f281e54f88326915ede5a36d878a50447ab40ada",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-63,-39": 0.0,
+        "63,39": -0.0,
+        "-63,39": -0.0,
+        "63,-39": 0.0,
+        "0,0": 22.0,
+        "-32.0,0": 22.0,
+        "32.0,0": 22.0,
+        "0,20.0": 22.0,
+        "0,-20.0": 21.0
+      },
+      "lower_ray_hits": 63,
+      "lower_hits_at_lot_top": 63,
+      "lower_z_range_m": [
+        0.0,
+        0.0
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 2310,
+      "pane_backing_m_range": [
+        0.017995,
+        0.160007
+      ]
+    },
+    {
+      "typed_fbx_sha256": "faba73c708c6da5916baae3e7fa7f29afe5a07bc9246f64d365367a0dd59ca13",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+        "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+        "NA_SteinbergDietrich_16x10_LOD2_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "body": {
+        "before": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD2",
+          "materials": 1,
+          "vertices": 646,
+          "triangles": 1248,
+          "bounds_m": [
+            [
+              -64.0,
+              -40.0,
+              -0.05001
+            ],
+            [
+              64.0,
+              40.0,
+              22.00001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "4460431ed57efe775fa590283c531e55dc366ebadb37c7a53ed0ae272bdd5d72",
+          "split_normal_sha256": "50c5d91a141ca22c4f76a852e24aa6f79558eeb450d0bb5e922da33cbcb8bbe2",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "00c382d599626047bb392a7959c5cffaf743cd9395ec8e88b023efdd70a17e8c",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD2",
+          "materials": 1,
+          "vertices": 646,
+          "triangles": 1248,
+          "bounds_m": [
+            [
+              -64.0,
+              -40.0,
+              -0.05001
+            ],
+            [
+              64.0,
+              40.0,
+              22.00001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "4460431ed57efe775fa590283c531e55dc366ebadb37c7a53ed0ae272bdd5d72",
+          "split_normal_sha256": "50c5d91a141ca22c4f76a852e24aa6f79558eeb450d0bb5e922da33cbcb8bbe2",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "00c382d599626047bb392a7959c5cffaf743cd9395ec8e88b023efdd70a17e8c",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD2_Win",
+          "materials": 0,
+          "vertices": 656,
+          "triangles": 330,
+          "bounds_m": [
+            [
+              -53.8,
+              -36.01801,
+              1.19999
+            ],
+            [
+              53.8,
+              32.01801,
+              16.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "187ffb59a3c1f52722666bbf765b3cacf4884bdc05ec0dbb53728bc317c66220",
+          "split_normal_sha256": "d423abffdaa4621bf02f754c6012e97bb98e42a101c0783ce1528427995667c6",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "f7d41f6d710c29d08bfba521f281e54f88326915ede5a36d878a50447ab40ada",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_SteinbergDietrich_16x10_LOD2_Win",
+          "materials": 0,
+          "vertices": 656,
+          "triangles": 330,
+          "bounds_m": [
+            [
+              -53.8,
+              -36.01801,
+              1.19999
+            ],
+            [
+              53.8,
+              32.01801,
+              16.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "187ffb59a3c1f52722666bbf765b3cacf4884bdc05ec0dbb53728bc317c66220",
+          "split_normal_sha256": "d423abffdaa4621bf02f754c6012e97bb98e42a101c0783ce1528427995667c6",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "f7d41f6d710c29d08bfba521f281e54f88326915ede5a36d878a50447ab40ada",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-63,-39": 1e-05,
+        "63,39": -1e-05,
+        "-63,39": -1e-05,
+        "63,-39": 1e-05,
+        "0,0": 22.0,
+        "-32.0,0": 22.0,
+        "32.0,0": 22.0,
+        "0,20.0": 22.0,
+        "0,-20.0": 21.00001
+      },
+      "lower_ray_hits": 59,
+      "lower_hits_at_lot_top": 59,
+      "lower_z_range_m": [
+        -1e-05,
+        1e-05
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 2310,
+      "pane_backing_m_range": [
+        0.017997,
+        0.018007
+      ]
+    }
+  ]
+}

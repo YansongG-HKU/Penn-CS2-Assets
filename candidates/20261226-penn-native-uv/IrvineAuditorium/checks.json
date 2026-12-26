@@ -1,0 +1,271 @@
+{
+  "settings_aliases": 5,
+  "png": {
+    "NA_IrvineAuditorium_7x7_BaseColor.png": {
+      "mode": "RGB",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "0fcc7b85dc71d7c50c2cf54d06cf4f61abf42dc135f748c897370002fc696fc1"
+    },
+    "NA_IrvineAuditorium_7x7_Normal.png": {
+      "mode": "RGB",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "ce13fb4003ec2958ee00f9fcd158c4a2ab16ac0cee9fc4539a48262f80ae5945"
+    },
+    "NA_IrvineAuditorium_7x7_MaskMap.png": {
+      "mode": "RGBA",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "5cbfe4dc816381e022e83204e61b0da5e6e86fd3e36feae8294d36874d576338"
+    },
+    "NA_IrvineAuditorium_7x7_Emissive.png": {
+      "mode": "RGBA",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "4d7cd28460b9a0b3d471afda89be93c5fed1f52f7fbc74011e5528d16087e73d"
+    },
+    "NA_IrvineAuditorium_7x7_ControlMask.png": {
+      "mode": "RGBA",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "97568972f23091a8d19d57edb4193dc0e7a21213d23c059cfda0cf1336169cbe"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2_BaseColor.png": {
+      "mode": "RGB",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "456516a57ff400dc848d373cca5b5ecab1995442c6d096954c651319b9703814"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2_Normal.png": {
+      "mode": "RGB",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "2d728608d65a24053ae33be79d38270cdbdd545b41b4fd4a35f3f5a506f48079"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2_MaskMap.png": {
+      "mode": "RGBA",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "9e8955dc2fa2d4b120821226a28be64abb3f7bb2ed795d33767507107fc59608"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2_Emissive.png": {
+      "mode": "RGBA",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "ac1db827da30d16c62b14d16daa1236e202297bca08d61d0a131f5dd74f85a33"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2_ControlMask.png": {
+      "mode": "RGBA",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "184e3603dd0f68f57dbc7f811b68061a54db0f539d829d00e0b398098b9e42bf"
+    }
+  },
+  "tiers": [
+    {
+      "repaired_uv_faces": 10744,
+      "role_max_abs_bilinear_delta8": {
+        "BaseColor": 0.529433,
+        "Normal": 1.428223,
+        "MaskMap": 0.0,
+        "Emissive": 0.0,
+        "ControlMask": 0.0
+      },
+      "main": {
+        "visible_body_samples": 19718,
+        "visible_collapsed_uv_before_after": [
+          441,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.056154,
+        "mean_abs_base_rgb8_change_without_overlay": 0.001256
+      },
+      "detail": {
+        "visible_body_samples": 140814,
+        "visible_collapsed_uv_before_after": [
+          5572,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.056154,
+        "mean_abs_base_rgb8_change_without_overlay": 0.002222
+      },
+      "backing_samples": 3626,
+      "backing_nonzero_rgb": 0,
+      "nearest_nonzero_rgb": 0
+    },
+    {
+      "repaired_uv_faces": 6916,
+      "role_max_abs_bilinear_delta8": {
+        "BaseColor": 0.529433,
+        "Normal": 1.428223,
+        "MaskMap": 0.0,
+        "Emissive": 0.0,
+        "ControlMask": 0.0
+      },
+      "main": {
+        "visible_body_samples": 19646,
+        "visible_collapsed_uv_before_after": [
+          360,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.056154,
+        "mean_abs_base_rgb8_change_without_overlay": 0.001029
+      },
+      "detail": {
+        "visible_body_samples": 139661,
+        "visible_collapsed_uv_before_after": [
+          4419,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.056154,
+        "mean_abs_base_rgb8_change_without_overlay": 0.001777
+      },
+      "backing_samples": 3626,
+      "backing_nonzero_rgb": 0,
+      "nearest_nonzero_rgb": 0
+    },
+    {
+      "repaired_uv_faces": 26,
+      "role_max_abs_bilinear_delta8": {
+        "BaseColor": 1.44104,
+        "Normal": 0.916254,
+        "MaskMap": 0.960693,
+        "Emissive": 0.0,
+        "ControlMask": 0.480347
+      },
+      "main": {
+        "visible_body_samples": 19160,
+        "visible_collapsed_uv_before_after": [
+          0,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.0,
+        "mean_abs_base_rgb8_change_without_overlay": 0.0
+      },
+      "backing_samples": 3626,
+      "backing_nonzero_rgb": 0,
+      "nearest_nonzero_rgb": 0
+    }
+  ],
+  "lod0_to_1": [
+    {
+      "azimuth_deg": 0,
+      "silhouette_iou": 1.0,
+      "shared_rays": 5593,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 45,
+      "silhouette_iou": 1.0,
+      "shared_rays": 6231,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 90,
+      "silhouette_iou": 1.0,
+      "shared_rays": 5637,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 135,
+      "silhouette_iou": 1.0,
+      "shared_rays": 6369,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 180,
+      "silhouette_iou": 1.0,
+      "shared_rays": 5683,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 225,
+      "silhouette_iou": 1.0,
+      "shared_rays": 6167,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 270,
+      "silhouette_iou": 1.0,
+      "shared_rays": 5723,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 315,
+      "silhouette_iou": 1.0,
+      "shared_rays": 6437,
+      "depth_change_gt1m": 0
+    }
+  ],
+  "lod1_to_2": [
+    {
+      "azimuth_deg": 0,
+      "silhouette_iou": 0.961738,
+      "shared_rays": 5379,
+      "depth_change_gt1m": 554
+    },
+    {
+      "azimuth_deg": 45,
+      "silhouette_iou": 0.971915,
+      "shared_rays": 6056,
+      "depth_change_gt1m": 564
+    },
+    {
+      "azimuth_deg": 90,
+      "silhouette_iou": 0.954231,
+      "shared_rays": 5379,
+      "depth_change_gt1m": 554
+    },
+    {
+      "azimuth_deg": 135,
+      "silhouette_iou": 0.983357,
+      "shared_rays": 6263,
+      "depth_change_gt1m": 553
+    },
+    {
+      "azimuth_deg": 180,
+      "silhouette_iou": 0.96164,
+      "shared_rays": 5465,
+      "depth_change_gt1m": 558
+    },
+    {
+      "azimuth_deg": 225,
+      "silhouette_iou": 0.98265,
+      "shared_rays": 6060,
+      "depth_change_gt1m": 560
+    },
+    {
+      "azimuth_deg": 270,
+      "silhouette_iou": 0.954919,
+      "shared_rays": 5465,
+      "depth_change_gt1m": 558
+    },
+    {
+      "azimuth_deg": 315,
+      "silhouette_iou": 0.972969,
+      "shared_rays": 6263,
+      "depth_change_gt1m": 557
+    }
+  ]
+}

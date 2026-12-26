@@ -1,0 +1,541 @@
+{
+  "blender": "4.3.2",
+  "tier": [
+    {
+      "typed_fbx_sha256": "181f7550ce597e666daf31c74a37b329edc87e801f78b5350eb898b669b9c2ed",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_HoustonHall_11x5_BaseColor.png",
+        "NA_HoustonHall_11x5_Emissive.png",
+        "NA_HoustonHall_11x5_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(2620, 2968)": 9442,
+        "(2055, 934)": 56
+      },
+      "collapsed_binormal_corners_before": 9528,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_HoustonHall_11x5_Base",
+          "materials": 1,
+          "vertices": 8840,
+          "triangles": 13908,
+          "bounds_m": [
+            [
+              -44.0,
+              -20.0,
+              -0.05
+            ],
+            [
+              44.0,
+              20.0,
+              21.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "07a8bc646677bc11f389699570e53fde3989e446bf92bb888c2d52d3221ab2cb",
+          "split_normal_sha256": "a972dc5e3ea0f684c4928cc14b14c0019f676c183ece73ff22f919917c3c66eb",
+          "degenerate_uv": 9498,
+          "geometry_zero_area": 0,
+          "uv_sha256": "ee84bb68a9c30c9a921a8a758bdf1c10588affdd4300ecd4709bab962f77a86b",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_HoustonHall_11x5_Base",
+          "materials": 1,
+          "vertices": 8840,
+          "triangles": 13908,
+          "bounds_m": [
+            [
+              -44.0,
+              -20.0,
+              -0.05
+            ],
+            [
+              44.0,
+              20.0,
+              21.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "07a8bc646677bc11f389699570e53fde3989e446bf92bb888c2d52d3221ab2cb",
+          "split_normal_sha256": "a972dc5e3ea0f684c4928cc14b14c0019f676c183ece73ff22f919917c3c66eb",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "c216b89313d76c56cc51da1708b56bf27321c86881852ee2c6f1c0817f32e844",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_HoustonHall_11x5_Win",
+          "materials": 0,
+          "vertices": 408,
+          "triangles": 204,
+          "bounds_m": [
+            [
+              -42.16,
+              -15.28,
+              1.6
+            ],
+            [
+              42.16,
+              16.28,
+              18.2
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "80a7929e198de2d44a1cbe21baa74389ec77693789816bbad75fa0197093f169",
+          "split_normal_sha256": "f3a67b73aba1aaad955527bb23d35c1612ae8b2686d993074cc9d850bf9efa90",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "b1f8fefe5d99612c57b38e2e245ced2b6a0adf37d3a9a579488de5281156895c",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_HoustonHall_11x5_Win",
+          "materials": 0,
+          "vertices": 408,
+          "triangles": 204,
+          "bounds_m": [
+            [
+              -42.16,
+              -15.28,
+              1.6
+            ],
+            [
+              42.16,
+              16.28,
+              18.2
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "80a7929e198de2d44a1cbe21baa74389ec77693789816bbad75fa0197093f169",
+          "split_normal_sha256": "f3a67b73aba1aaad955527bb23d35c1612ae8b2686d993074cc9d850bf9efa90",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "b1f8fefe5d99612c57b38e2e245ced2b6a0adf37d3a9a579488de5281156895c",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-43,-19": 0.0,
+        "43,19": -0.0,
+        "-43,19": -0.0,
+        "43,-19": 0.0,
+        "-34,3": 21.4,
+        "34,3": 21.4,
+        "-20,1.9": 19.8,
+        "20,1.9": 19.8,
+        "0,2": 17.4
+      },
+      "lower_ray_hits": 53,
+      "lower_hits_at_lot_top": 49,
+      "lower_z_range_m": [
+        0.0,
+        0.8
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 1428,
+      "pane_backing_m_range": [
+        0.009997,
+        0.160002
+      ]
+    },
+    {
+      "typed_fbx_sha256": "74d9c41c39a2fe2a5019dae5bd77e51af58ea77888fc9625f9c97b7b4658fa99",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_HoustonHall_11x5_BaseColor.png",
+        "NA_HoustonHall_11x5_Emissive.png",
+        "NA_HoustonHall_11x5_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(2620, 2968)": 4894,
+        "(2055, 934)": 8
+      },
+      "collapsed_binormal_corners_before": 4908,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_HoustonHall_11x5_LOD1_Base",
+          "materials": 1,
+          "vertices": 5760,
+          "triangles": 9288,
+          "bounds_m": [
+            [
+              -44.0,
+              -20.0,
+              -0.05
+            ],
+            [
+              44.0,
+              20.0,
+              21.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "57995b93e376dbd4649eb84fa40c0f7b7970a1849fc36a54dc38d32165ddc9a3",
+          "split_normal_sha256": "e75cfdaeadacb9fd27e0d5e9b4e742ae78b481927b62c95f6367fa8a3d404afc",
+          "degenerate_uv": 4902,
+          "geometry_zero_area": 0,
+          "uv_sha256": "7abcecc088d32aad37d8b495c9fc9c6eb3edc0850c3a5bd5646fc43f3a878c56",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_HoustonHall_11x5_LOD1_Base",
+          "materials": 1,
+          "vertices": 5760,
+          "triangles": 9288,
+          "bounds_m": [
+            [
+              -44.0,
+              -20.0,
+              -0.05
+            ],
+            [
+              44.0,
+              20.0,
+              21.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "57995b93e376dbd4649eb84fa40c0f7b7970a1849fc36a54dc38d32165ddc9a3",
+          "split_normal_sha256": "e75cfdaeadacb9fd27e0d5e9b4e742ae78b481927b62c95f6367fa8a3d404afc",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "7b0956dfdd2f6724563f11c5b21890eb99145ee5f4a31a398a90fc823eaa4953",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_HoustonHall_11x5_LOD1_Win",
+          "materials": 0,
+          "vertices": 408,
+          "triangles": 204,
+          "bounds_m": [
+            [
+              -42.16,
+              -15.28,
+              1.6
+            ],
+            [
+              42.16,
+              16.28,
+              18.2
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "80a7929e198de2d44a1cbe21baa74389ec77693789816bbad75fa0197093f169",
+          "split_normal_sha256": "f3a67b73aba1aaad955527bb23d35c1612ae8b2686d993074cc9d850bf9efa90",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "b1f8fefe5d99612c57b38e2e245ced2b6a0adf37d3a9a579488de5281156895c",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_HoustonHall_11x5_LOD1_Win",
+          "materials": 0,
+          "vertices": 408,
+          "triangles": 204,
+          "bounds_m": [
+            [
+              -42.16,
+              -15.28,
+              1.6
+            ],
+            [
+              42.16,
+              16.28,
+              18.2
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "80a7929e198de2d44a1cbe21baa74389ec77693789816bbad75fa0197093f169",
+          "split_normal_sha256": "f3a67b73aba1aaad955527bb23d35c1612ae8b2686d993074cc9d850bf9efa90",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "b1f8fefe5d99612c57b38e2e245ced2b6a0adf37d3a9a579488de5281156895c",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-43,-19": 0.0,
+        "43,19": -0.0,
+        "-43,19": -0.0,
+        "43,-19": 0.0,
+        "-34,3": 21.4,
+        "34,3": 21.4,
+        "-20,1.9": 19.8,
+        "20,1.9": 19.8,
+        "0,2": 17.4
+      },
+      "lower_ray_hits": 53,
+      "lower_hits_at_lot_top": 49,
+      "lower_z_range_m": [
+        0.0,
+        0.8
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 1428,
+      "pane_backing_m_range": [
+        0.009997,
+        0.160002
+      ]
+    },
+    {
+      "typed_fbx_sha256": "9d2bddbeb7281778b473a52a049e5cd8541d65845e3cbc38d274b364fe40d440",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_HoustonHall_11x5_LOD2_BaseColor.png",
+        "NA_HoustonHall_11x5_LOD2_Emissive.png",
+        "NA_HoustonHall_11x5_LOD2_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "body": {
+        "before": {
+          "mesh": "NA_HoustonHall_11x5_LOD2",
+          "materials": 1,
+          "vertices": 126,
+          "triangles": 244,
+          "bounds_m": [
+            [
+              -44.0,
+              -20.0,
+              -0.05001
+            ],
+            [
+              44.0,
+              20.0,
+              21.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "96f8b698b0f6a5271af0406b79124b3fbb622dc095924487a20cad2d6f2f4c29",
+          "split_normal_sha256": "128f8b4919a4863ad2d667530468f65a6a7e8e5cd81d39050f5af50e74ccd372",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "cdb6977a8c6b34f4bce72f330e18ddf3fc5ea0bf3fd7d31bfc1185d0ff5a5d11",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_HoustonHall_11x5_LOD2",
+          "materials": 1,
+          "vertices": 126,
+          "triangles": 244,
+          "bounds_m": [
+            [
+              -44.0,
+              -20.0,
+              -0.05001
+            ],
+            [
+              44.0,
+              20.0,
+              21.50001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "96f8b698b0f6a5271af0406b79124b3fbb622dc095924487a20cad2d6f2f4c29",
+          "split_normal_sha256": "128f8b4919a4863ad2d667530468f65a6a7e8e5cd81d39050f5af50e74ccd372",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "cdb6977a8c6b34f4bce72f330e18ddf3fc5ea0bf3fd7d31bfc1185d0ff5a5d11",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_HoustonHall_11x5_LOD2_Win",
+          "materials": 0,
+          "vertices": 408,
+          "triangles": 204,
+          "bounds_m": [
+            [
+              -42.018,
+              -14.018,
+              1.6
+            ],
+            [
+              42.018,
+              15.01801,
+              18.20001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "53753c8b25304f10a85d984786880f0dd22a98edb22d39f81aa1a0571c11cbb6",
+          "split_normal_sha256": "8a0cdd30a29366ddded68b8b2d798842a2c319a8396b7d6299cc25eb76d17f75",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "3b3f9b1e7a860bc1fae4ef0e1ef33cd5da57bcad26a3bc02c4bdf1f979e11650",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_HoustonHall_11x5_LOD2_Win",
+          "materials": 0,
+          "vertices": 408,
+          "triangles": 204,
+          "bounds_m": [
+            [
+              -42.018,
+              -14.018,
+              1.6
+            ],
+            [
+              42.018,
+              15.01801,
+              18.20001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "53753c8b25304f10a85d984786880f0dd22a98edb22d39f81aa1a0571c11cbb6",
+          "split_normal_sha256": "8a0cdd30a29366ddded68b8b2d798842a2c319a8396b7d6299cc25eb76d17f75",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "3b3f9b1e7a860bc1fae4ef0e1ef33cd5da57bcad26a3bc02c4bdf1f979e11650",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-43,-19": 1e-05,
+        "43,19": -1e-05,
+        "-43,19": -1e-05,
+        "43,-19": 1e-05,
+        "-34,3": 21.0,
+        "34,3": 21.0,
+        "-20,1.9": 19.8,
+        "20,1.9": 19.8,
+        "0,2": 17.39999
+      },
+      "lower_ray_hits": 40,
+      "lower_hits_at_lot_top": 40,
+      "lower_z_range_m": [
+        0.0,
+        0.0
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 1428,
+      "pane_backing_m_range": [
+        0.017999,
+        0.018002
+      ]
+    }
+  ]
+}
