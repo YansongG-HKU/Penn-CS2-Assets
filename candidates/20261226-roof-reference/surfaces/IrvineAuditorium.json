@@ -1,0 +1,53 @@
+{
+ "NA_IrvineAuditorium_7x7_LOD2.fbx": {
+  "before": 1040,
+  "after": 1064,
+  "removed": 0,
+  "added": 24,
+  "before_topology": {
+   "open_edges": 134,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 134,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "4edaf87b7b8d0dbe83f7e7e4bc33a824302981142765384ff2afefca91e3c8c8",
+  "after_sha": "5c3903d6226bd7fab7745f617c5008e1f1b1551f6b05965099fb3abb9d89b63a",
+  "delta_bytes": 480
+ },
+ "atlas": {
+  "slot_size": 128,
+  "gutter_exclusion": 128,
+  "texture_size": 2048,
+  "slots": 8,
+  "roles": {
+   "BaseColor": {
+    "changed_pixels": 131072,
+    "delta_bytes": 40510
+   },
+   "ControlMask": {
+    "changed_pixels": 131072,
+    "delta_bytes": 1336
+   },
+   "MaskMap": {
+    "changed_pixels": 131072,
+    "delta_bytes": 1352
+   },
+   "Normal": {
+    "changed_pixels": 72743,
+    "delta_bytes": 25806
+   },
+   "Emissive": {
+    "changed_pixels": 131072,
+    "delta_bytes": 1334
+   }
+  }
+ }
+}

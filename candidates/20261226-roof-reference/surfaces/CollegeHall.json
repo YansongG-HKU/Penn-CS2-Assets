@@ -1,0 +1,71 @@
+{
+ "NA_CollegeHall_11x7.fbx": {
+  "before": 101365,
+  "after": 101349,
+  "removed": 16,
+  "added": 0,
+  "before_topology": {
+   "open_edges": 3131,
+   "multiple_owners": 20100,
+   "wrong_pair": 4,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 3131,
+   "multiple_owners": 20080,
+   "wrong_pair": 4,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "88aaab293837aa9e0d26dff6a2e835bb17145c38e426369057a912b95c3c4254",
+  "after_sha": "4e7d5ed96d5b8bade58bc9eda914d08272f19a35bd3f72492963a9b0689491bb",
+  "delta_bytes": -390048
+ },
+ "NA_CollegeHall_11x7_LOD1.fbx": {
+  "before": 71505,
+  "after": 71489,
+  "removed": 16,
+  "added": 0,
+  "before_topology": {
+   "open_edges": 2107,
+   "multiple_owners": 19564,
+   "wrong_pair": 4,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 2107,
+   "multiple_owners": 19544,
+   "wrong_pair": 4,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "d7b4e4b9251e928c8397172c0247f19a96423e0712e563cceb18060230f6b389",
+  "after_sha": "80a7dbb82133577d6311c424896025e5d0547f5d753f2453d19e92dbea2b8f49",
+  "delta_bytes": -301088
+ },
+ "NA_CollegeHall_11x7_LOD2.fbx": {
+  "before": 350,
+  "after": 344,
+  "removed": 66,
+  "added": 60,
+  "before_topology": {
+   "open_edges": 0,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 0,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "24654956cac003219563e22cc784f03746d309ec238bca95ecbdfb01a2cc0718",
+  "after_sha": "835dec2f1abb1da87b9a900003bac4272a9f2b3f0c52d7351ebdcf679aa50e84",
+  "delta_bytes": -2480
+ }
+}

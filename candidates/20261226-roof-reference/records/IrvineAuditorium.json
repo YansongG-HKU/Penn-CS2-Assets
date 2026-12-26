@@ -1,0 +1,1068 @@
+{
+ "record": {
+  "asset": "Penn/IrvineAuditorium",
+  "fbx": 6,
+  "png": 10,
+  "body0": 19196,
+  "body1": 14504,
+  "body2": 1064,
+  "all0": 19714,
+  "all1": 15022,
+  "all2": 1582,
+  "changed_files": 6,
+  "source_zip_bytes": 23822903,
+  "zip_bytes": 20829187,
+  "unpacked_bytes": 21234807,
+  "zip_sha256": "fb264f2d223f2e4d1ba839672ec27837070ea20a47a8cbf30833160917710c6f",
+  "reversed_faces_before": 0,
+  "reversed_faces_after": 0,
+  "normal_pixels_B_lt127_before": 71340,
+  "normal_pixels_B_lt127_after": 0,
+  "zmin0": -0.05,
+  "zmin1": -0.05001,
+  "zmin2": -0.05004,
+  "zmax0": 56.5,
+  "zmax1": 56.5,
+  "zmax2": 56.5,
+  "plan_gt1_before_m2": 422.88,
+  "plan_gt1_after_m2": 0.88,
+  "iou_min01": 0.99999,
+  "iou_min12": 0.981134,
+  "iou_mean12": 0.99498,
+  "far_side": 1024,
+  "fp16_zero_simulated": 97,
+  "editor": "NOT_RUN"
+ },
+ "original_zip": {
+  "zip_bytes": 23822903,
+  "zip_sha256": "f7f69be0b1ae3f0c4af09e2380538f149a05214530756be9028a30fe55cd43c5",
+  "bytes": 24276893
+ },
+ "fbx": {
+  "NA_IrvineAuditorium_7x7.fbx": {
+   "sha": "da72085202a7d76472afe9756885bed8627015864c243cdd1fc00413120b3859",
+   "bytes": 1014076,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [
+    "NA_IrvineAuditorium_7x7_BaseColor.png",
+    "NA_IrvineAuditorium_7x7_Emissive.png",
+    "NA_IrvineAuditorium_7x7_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_IrvineAuditorium_7x7_Base",
+     19196,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 19196,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 34,
+   "point": 0,
+   "bounds": [
+    [
+     -28.0,
+     -28.0,
+     -0.050002
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   "pos_sha": "16e6d089e27c77be02baf4038556001a2340b4dcf58b01c14f422f5a115dbd9c",
+   "normal_sha": "b9c8347b7caad64d552ac8e88f76b05f3b89528789863c01b75ca955dbdc0c75",
+   "uv_sha": "31beafb44dcd74503c41e84c289c8bfcd5d1c4282c59ba64426b6876f70da5b3"
+  },
+  "NA_IrvineAuditorium_7x7_LOD1.fbx": {
+   "sha": "32b903cdc20ebb6b77b102b2bb5ecbe62ee877610eed49198cd9853aa86822b6",
+   "bytes": 897068,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_IrvineAuditorium_7x7_BaseColor.png",
+    "NA_IrvineAuditorium_7x7_Emissive.png",
+    "NA_IrvineAuditorium_7x7_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_IrvineAuditorium_7x7_LOD1",
+     14504,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 14504,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 33,
+   "point": 0,
+   "bounds": [
+    [
+     -28.0,
+     -28.0,
+     -0.050007
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   "pos_sha": "545de009068d72609549620f7a939875ff9453e565bc306a88dabb9da10892e9",
+   "normal_sha": "a3c53b42257d09bab068fed3036ffecd3d8563fe7e516be922cb14a4b9eb3695",
+   "uv_sha": "9ad2c2270ca4459a8ab0474b1ba1f19cc1381f6d2fd2b1890f3cb90123c744c4"
+  },
+  "NA_IrvineAuditorium_7x7_LOD1_Win.fbx": {
+   "sha": "a82b207280d37d48e207de1af40d4d3019273b53c3bf1d99b0d4b035d1adfb50",
+   "bytes": 27708,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_IrvineAuditorium_7x7_LOD1_Win",
+     518,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 518,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -25.160002,
+     -25.160002,
+     1.799994
+    ],
+    [
+     25.16,
+     25.16,
+     32.400005
+    ]
+   ],
+   "pos_sha": "b1107a014e02305d97644171fe472f19bb97e1f459e289e14ca0f2ec10b631aa",
+   "normal_sha": "9adc188bc511cc8f257a99f0fb55be3ba4a19eef98cd1c5e01f34bb28c684d5c",
+   "uv_sha": "f801dc7fde2b4ea2fe3aff8d426e59fbbe185b3ae1528de944aae39901d4ca0e"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2.fbx": {
+   "sha": "5c3903d6226bd7fab7745f617c5008e1f1b1551f6b05965099fb3abb9d89b63a",
+   "bytes": 87948,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_IrvineAuditorium_7x7_LOD2_BaseColor.png",
+    "NA_IrvineAuditorium_7x7_LOD2_Emissive.png",
+    "NA_IrvineAuditorium_7x7_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_IrvineAuditorium_7x7_LOD2",
+     1064,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 1064,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 30,
+   "point": 0,
+   "bounds": [
+    [
+     -28.0,
+     -28.0,
+     -0.050036
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   "pos_sha": "f98cdf33975948af40d99faf6be4e80d6468559e9924713f386d7b3158e3a7e9",
+   "normal_sha": "4aba62bd04ce41b44d301edc1887d7e2d0287f09ca65c1083528852ff0ab6c5a",
+   "uv_sha": "ccd52fb2fd05143bf9b9eb9135ae1b6cde2cbf0836dc13a2cc11c184e1ba5501"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_Win.fbx": {
+   "sha": "d6bbf25998d9fd418f885dc2019c4788d73182cb6e7d2d990a5d84d4d49ceeae",
+   "bytes": 27532,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_IrvineAuditorium_7x7_LOD2_Win",
+     518,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 518,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -25.018002,
+     -25.017998,
+     1.79999
+    ],
+    [
+     25.018002,
+     25.018011,
+     32.400009
+    ]
+   ],
+   "pos_sha": "b517ea6b04f5a39444248cb5881b198d54d5e08b2d5d659d04274f426cbdd3bd",
+   "normal_sha": "198d4ee819a5de74e7309d0b28ca0691692cdbf97ebf24ec3d6e46a1e3c12aac",
+   "uv_sha": "6ec7a593090ae0aa779c7fa2911607e635860baa7f033005dfce098be4f6c1c2"
+  },
+  "NA_IrvineAuditorium_7x7_Win.fbx": {
+   "sha": "6d4cf929cf65982341ab5be3265d650f9f2468e4f18535559b706eac52f5a821",
+   "bytes": 27708,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_IrvineAuditorium_7x7_Win",
+     518,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 518,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -25.160002,
+     -25.160002,
+     1.799994
+    ],
+    [
+     25.16,
+     25.16,
+     32.400005
+    ]
+   ],
+   "pos_sha": "b1107a014e02305d97644171fe472f19bb97e1f459e289e14ca0f2ec10b631aa",
+   "normal_sha": "9adc188bc511cc8f257a99f0fb55be3ba4a19eef98cd1c5e01f34bb28c684d5c",
+   "uv_sha": "f801dc7fde2b4ea2fe3aff8d426e59fbbe185b3ae1528de944aae39901d4ca0e"
+  }
+ },
+ "png": {
+  "NA_IrvineAuditorium_7x7_BaseColor.png": {
+   "mode": "RGB",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "7dfee89c1e73b75373507c00e736d170319a33a672bdb096f7aacfd4f3de9ae9"
+  },
+  "NA_IrvineAuditorium_7x7_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "274dad0e675893cd03a962eff739c691732197a35d6fb4f1ac9cc64e5e6d9d60"
+  },
+  "NA_IrvineAuditorium_7x7_Emissive.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_BaseColor.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "69f5ae4ccc9ec67bf090f9e3ab3c43dcfc87c785a41d6ce0c73b259844831377"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "cf188f67798ec476b71993c626c84deace2590f1bc2c2031a68a578f5f863416"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_Emissive.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "e701bc5bf6be2e6ae319e886e779915511557ae8150b1e3e29dd918eba512c1c"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "292d7cf40ecc88645a21bce6e42747da367a8379d5c5e9507b37ead6af2775e0"
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_Normal.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "ec0b405aad25a82508a34c722343e813c5d9d0a0c1596a3e8734555c7c2f838f"
+  },
+  "NA_IrvineAuditorium_7x7_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "ce2edbb84d5dd1932e90484f0425703e37f5e2cd553dc4122eaa174a1f033cec"
+  },
+  "NA_IrvineAuditorium_7x7_Normal.png": {
+   "mode": "RGB",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "ff8716df015d04e2ff1d18e97d045213aba8a25c4acd59c76ec49717499c4563"
+  }
+ },
+ "shading": {
+  "NA_IrvineAuditorium_7x7.fbx": {
+   "before": {
+    "min_cosine": 0.954023,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 19196
+   },
+   "after": {
+    "min_cosine": 0.954023,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 19196
+   }
+  },
+  "NA_IrvineAuditorium_7x7_LOD1.fbx": {
+   "before": {
+    "min_cosine": 0.954023,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 14504
+   },
+   "after": {
+    "min_cosine": 0.954023,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 14504
+   }
+  },
+  "NA_IrvineAuditorium_7x7_LOD1_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 518
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 518
+   }
+  },
+  "NA_IrvineAuditorium_7x7_LOD2.fbx": {
+   "before": {
+    "min_cosine": 0.577325,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 1040
+   },
+   "after": {
+    "min_cosine": 0.577325,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 1064
+   }
+  },
+  "NA_IrvineAuditorium_7x7_LOD2_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 518
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 518
+   }
+  },
+  "NA_IrvineAuditorium_7x7_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 518
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 518
+   }
+  }
+ },
+ "normals": {
+  "NA_IrvineAuditorium_7x7_LOD2_Normal.png": {
+   "before": {
+    "size": 2048,
+    "minimum_blue": 0,
+    "negative_possible": 97705,
+    "covered_neg": 71340,
+    "covered_total": 994382,
+    "covered_blue0": 59412,
+    "near_axis": 58456,
+    "neutral_black": 0,
+    "within_004": 71340,
+    "examples": [
+     [
+      71,
+      228,
+      72
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      128,
+      128,
+      0
+     ]
+    ],
+    "source_sha": "d016c9bedb9ab6c0180fad7a486aa41c7caff5cd0dbdc59287270c48442d0785"
+   },
+   "after": {
+    "size": 1024,
+    "minimum_blue": 139,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "ec0b405aad25a82508a34c722343e813c5d9d0a0c1596a3e8734555c7c2f838f"
+   }
+  },
+  "NA_IrvineAuditorium_7x7_Normal.png": {
+   "before": {
+    "size": 4096,
+    "minimum_blue": 244,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "ff8716df015d04e2ff1d18e97d045213aba8a25c4acd59c76ec49717499c4563"
+   },
+   "after": {
+    "size": 4096,
+    "minimum_blue": 244,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "ff8716df015d04e2ff1d18e97d045213aba8a25c4acd59c76ec49717499c4563"
+   }
+  }
+ },
+ "prior": {
+  "plan_step_m": 0.074074,
+  "bounds_m": [
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05001
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05004
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -0.05,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2578.623,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2578.623,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   },
+   {
+    "bottom_m": -0.05004,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2503.704,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 2578.62,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 2503.7,
+    "roof_iou_above_2m": 0.970946,
+    "roof_abs_p90_m": 1.9329,
+    "delta_gt_1m_m2": 422.88,
+    "only_first_m2": 74.92,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 2503.7,
+    "roof_iou_above_2m": 0.970946,
+    "roof_abs_p90_m": 1.9328,
+    "delta_gt_1m_m2": 422.88,
+    "only_first_m2": 74.92,
+    "only_second_m2": 0.0
+   }
+  ],
+  "silhouette_min": [
+   0.99999,
+   0.950251
+  ],
+  "silhouette_mean": [
+   0.999999,
+   0.975234
+  ]
+ },
+ "body": {
+  "plan_step_m": 0.074074,
+  "bounds_m": [
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05001
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05004
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -0.05,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2578.623,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2578.623,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   },
+   {
+    "bottom_m": -0.05004,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2542.968,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 2578.62,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 2542.97,
+    "roof_iou_above_2m": 0.986173,
+    "roof_abs_p90_m": 0.1,
+    "delta_gt_1m_m2": 0.88,
+    "only_first_m2": 35.65,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 2542.97,
+    "roof_iou_above_2m": 0.986173,
+    "roof_abs_p90_m": 0.1,
+    "delta_gt_1m_m2": 0.88,
+    "only_first_m2": 35.65,
+    "only_second_m2": 0.0
+   }
+  ],
+  "silhouette_min": [
+   0.99999,
+   0.981134
+  ],
+  "silhouette_mean": [
+   0.999999,
+   0.99498
+  ]
+ },
+ "complete": {
+  "bounds_m": [
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05001
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ],
+   [
+    [
+     -28.0,
+     -28.0,
+     -0.05004
+    ],
+    [
+     28.0,
+     28.0,
+     56.5
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.1131,
+    "iou": [
+     1.0,
+     0.981134
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.158392,
+    "iou": [
+     1.0,
+     0.999326
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2828
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.1131,
+    "iou": [
+     1.0,
+     0.981271
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.142
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.158392,
+    "iou": [
+     1.0,
+     0.999414
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2828
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.1131,
+    "iou": [
+     1.0,
+     0.981134
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.142
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.158392,
+    "iou": [
+     1.0,
+     0.999326
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2828
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.1131,
+    "iou": [
+     1.0,
+     0.981271
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.142
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.158392,
+    "iou": [
+     1.0,
+     0.999414
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.2828
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.125707,
+    "iou": [
+     1.0,
+     0.998741
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1887
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.158392,
+    "iou": [
+     0.99999,
+     0.99928
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1888
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.125707,
+    "iou": [
+     1.0,
+     0.998741
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1887
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.158392,
+    "iou": [
+     1.0,
+     0.9994
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1888
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.125707,
+    "iou": [
+     1.0,
+     0.998763
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1887
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.158392,
+    "iou": [
+     1.0,
+     0.999275
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1888
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.125707,
+    "iou": [
+     1.0,
+     0.998763
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1887
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.158392,
+    "iou": [
+     0.99999,
+     0.99941
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1888
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.112,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1
+    ]
+   }
+  ],
+  "plan_step_m": 0.074074,
+  "ground": [
+   {
+    "bottom_m": -0.05,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2578.623,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2578.623,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   },
+   {
+    "bottom_m": -0.05004,
+    "top_m": 56.5,
+    "roof_above_2m_m2": 2542.968,
+    "observed_bottom_at_or_below_5cm_m2": 3136.0,
+    "observed_bottom_below_minus_5cm_m2": 1568.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 2578.62,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 2542.97,
+    "roof_iou_above_2m": 0.986173,
+    "roof_abs_p90_m": 0.1,
+    "delta_gt_1m_m2": 0.88,
+    "only_first_m2": 35.65,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 2542.97,
+    "roof_iou_above_2m": 0.986173,
+    "roof_abs_p90_m": 0.1,
+    "delta_gt_1m_m2": 0.88,
+    "only_first_m2": 35.65,
+    "only_second_m2": 0.0
+   }
+  ]
+ }
+}
