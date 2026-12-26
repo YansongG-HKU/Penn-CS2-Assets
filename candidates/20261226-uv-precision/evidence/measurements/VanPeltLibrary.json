@@ -1,0 +1,327 @@
+{
+ "files": {
+  "NA_VanPeltLibrary_18x6.fbx": {
+   "edited": 5892,
+   "before": 5892,
+   "after": 0,
+   "near_zero_before": 5892,
+   "near_zero_after": 0,
+   "before_bytes": 1716444,
+   "after_bytes": 1734684
+  },
+  "NA_VanPeltLibrary_18x6_LOD1.fbx": {
+   "edited": 5820,
+   "before": 5820,
+   "after": 0,
+   "near_zero_before": 5820,
+   "near_zero_after": 0,
+   "before_bytes": 1218620,
+   "after_bytes": 1222620
+  }
+ },
+ "samples": {
+  "BaseColor": {
+   "samples": 117120,
+   "max_abs_255": [
+    0.499197,
+    0.499976,
+    0.499522
+   ],
+   "mean_abs_255": 0.18396,
+   "gt_one": 0,
+   "encoded_bilinear_alt_max_255": 1.6131591796875284,
+   "encoded_bilinear_alt_mean_255": 0.20486376877544102
+  },
+  "ControlMask": {
+   "samples": 117120,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "MaskMap": {
+   "samples": 117120,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  },
+  "Normal": {
+   "samples": 117120,
+   "max_abs_255": [
+    0.499066,
+    0.496121,
+    0.0
+   ],
+   "mean_abs_255": 0.045566,
+   "gt_one": 0
+  },
+  "Emissive": {
+   "samples": 117120,
+   "max_abs_255": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mean_abs_255": 0.0,
+   "gt_one": 0
+  }
+ },
+ "charts": {
+  "slot_px": 64,
+  "exclusion_px": 64,
+  "point_tris": 11712,
+  "source_points": 1456,
+  "palette_slots": 632,
+  "gradient_slots": 0,
+  "files": {
+   "NA_VanPeltLibrary_18x6.fbx": {
+    "loops": 17676,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 2.220446049250313e-16,
+    "edited": 5892,
+    "before_zero": 5892
+   },
+   "NA_VanPeltLibrary_18x6_LOD1.fbx": {
+    "loops": 17460,
+    "min_area": 3.0517578125e-05,
+    "has_explicit_basis": true,
+    "max_basis_error": 2.220446049250313e-16,
+    "edited": 5820,
+    "before_zero": 5820
+   }
+  },
+  "textures": {
+   "BaseColor": {
+    "changed_pixels": 2568192,
+    "delta_bytes": 44105
+   },
+   "ControlMask": {
+    "changed_pixels": 20480,
+    "delta_bytes": 155
+   },
+   "MaskMap": {
+    "changed_pixels": 303104,
+    "delta_bytes": 135
+   },
+   "Normal": {
+    "changed_pixels": 1888256,
+    "delta_bytes": 8943
+   },
+   "Emissive": {
+    "changed_pixels": 0,
+    "delta_bytes": 0
+   }
+  }
+ },
+ "cycles": {
+  "mean_abs": 0.00033162434895833335,
+  "max_abs": 17,
+  "pixels_greater_5": 2,
+  "image_pixels": 327680
+ },
+ "fbx": {
+  "NA_VanPeltLibrary_18x6.fbx": {
+   "original": {
+    "sha": "a5bd82ba31c66cc6b4eb0e1bb4cfb29807a037f83b6f50d7cf5964c04e8f137b",
+    "bytes": 1716444,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_VanPeltLibrary_18x6_BaseColor.png",
+     "NA_VanPeltLibrary_18x6_Emissive.png",
+     "NA_VanPeltLibrary_18x6_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_VanPeltLibrary_18x6_Base",
+      97776,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 97776,
+    "zero": 0,
+    "bad_uv": 5892,
+    "uv_1e12": 5892,
+    "uv_half_zero": 13424,
+    "point": 5892,
+    "bounds": [
+     [
+      -72.0,
+      -24.0,
+      -0.050002
+     ],
+     [
+      72.0,
+      24.0,
+      28.400003
+     ]
+    ],
+    "pos_sha": "959bfd64de733d6951c902598a6d2b6ecae6cf03e5d379101b7264d39f75201d",
+    "normal_sha": "babac8a33b4a1fc4faf2db9402dcb9e2d16a1c6010349dbb65ec23fba039f365",
+    "uv_sha": "669a7f2c410c2e755529913035bf6d84aa2ca7818175f23379ca5194aeeb75cb"
+   },
+   "after": {
+    "sha": "c8fc140da4d92aa50101f64da08b6473821f7a7c621235828a45c2f95052e782",
+    "bytes": 1734684,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_VanPeltLibrary_18x6_BaseColor.png",
+     "NA_VanPeltLibrary_18x6_Emissive.png",
+     "NA_VanPeltLibrary_18x6_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_VanPeltLibrary_18x6_Base",
+      97776,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 97776,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 7532,
+    "point": 0,
+    "bounds": [
+     [
+      -72.0,
+      -24.0,
+      -0.050002
+     ],
+     [
+      72.0,
+      24.0,
+      28.400003
+     ]
+    ],
+    "pos_sha": "959bfd64de733d6951c902598a6d2b6ecae6cf03e5d379101b7264d39f75201d",
+    "normal_sha": "babac8a33b4a1fc4faf2db9402dcb9e2d16a1c6010349dbb65ec23fba039f365",
+    "uv_sha": "34970f635f36f290055bfc581f9aeeed452b44c49d876ec3b54e7c713b0028d6"
+   }
+  },
+  "NA_VanPeltLibrary_18x6_LOD1.fbx": {
+   "original": {
+    "sha": "b87108562ab9befcd3888d721b5f79869c59c42ba9f398603a9516b37ca5db94",
+    "bytes": 1218620,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_VanPeltLibrary_18x6_BaseColor.png",
+     "NA_VanPeltLibrary_18x6_Emissive.png",
+     "NA_VanPeltLibrary_18x6_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_VanPeltLibrary_18x6_LOD1_Base",
+      63048,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 63048,
+    "zero": 0,
+    "bad_uv": 5820,
+    "uv_1e12": 5820,
+    "uv_half_zero": 13352,
+    "point": 5820,
+    "bounds": [
+     [
+      -72.0,
+      -24.0,
+      -0.050002
+     ],
+     [
+      72.0,
+      24.0,
+      28.400003
+     ]
+    ],
+    "pos_sha": "d1a5db6b59c46190046a69948369a3059c057f8794e8ddf12740fecdbca087c6",
+    "normal_sha": "6beffbc036a2d5d6c8189ebe8f7d913f9ea27812a62ab26e67a4b85ef8ddef16",
+    "uv_sha": "8cf5be760f892727eee827bcffd32060645a56fdb162825863c18136b057e7b6"
+   },
+   "after": {
+    "sha": "bfae2cd0ef5c45647da4a89933ddc43993123aab782b78d759c5a9ed3c49ed52",
+    "bytes": 1222620,
+    "version": 7400,
+    "units_cm": 100.0,
+    "images": [
+     "NA_VanPeltLibrary_18x6_BaseColor.png",
+     "NA_VanPeltLibrary_18x6_Emissive.png",
+     "NA_VanPeltLibrary_18x6_Normal.png"
+    ],
+    "objects": [
+     [
+      "NA_VanPeltLibrary_18x6_LOD1_Base",
+      63048,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 63048,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 7532,
+    "point": 0,
+    "bounds": [
+     [
+      -72.0,
+      -24.0,
+      -0.050002
+     ],
+     [
+      72.0,
+      24.0,
+      28.400003
+     ]
+    ],
+    "pos_sha": "d1a5db6b59c46190046a69948369a3059c057f8794e8ddf12740fecdbca087c6",
+    "normal_sha": "6beffbc036a2d5d6c8189ebe8f7d913f9ea27812a62ab26e67a4b85ef8ddef16",
+    "uv_sha": "3a7491acd88ab47df3db3bfd70034fecc2d77f7d69074c6789f978a97a2d2521"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 5710757,
+   "zip_sha256": "c8e9caf3976aaf20bdf610f69e270bc992e047f95fb3f7b9857701f083fc2524",
+   "bytes": 6856872
+  },
+  "after": {
+   "zip_bytes": 5784797,
+   "zip_sha256": "9a5853753fe44f6ba5105727bb9778162fc2f9ec9e83c4512fefd1fe2a3a42a3",
+   "bytes": 6932450
+  }
+ }
+}
