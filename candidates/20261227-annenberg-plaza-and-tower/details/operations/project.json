@@ -1,0 +1,259 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 3.8171,
+  "charts": 243,
+  "gutter_px": 6,
+  "occupied_height": 1024,
+  "texels_min": 6,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 6,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "moved": 0,
+  "minimum_texels": 6,
+  "live": 570511
+ },
+ "nearest": 11175,
+ "projection": {
+  "base": {
+   "samples": 43878,
+   "fallback": 36,
+   "m_p50_90_99": [
+    3e-06,
+    6e-06,
+    0.299999
+   ]
+  },
+  "belt": {
+   "samples": 81616,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    0.350003,
+    0.350005
+   ]
+  },
+  "canopy": {
+   "samples": 8676,
+   "fallback": 561,
+   "m_p50_90_99": [
+    2e-06,
+    3e-06,
+    0.200003
+   ]
+  },
+  "crown": {
+   "samples": 16019,
+   "fallback": 4632,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    0.19148
+   ]
+  },
+  "curb": {
+   "samples": 5784,
+   "fallback": 0,
+   "m_p50_90_99": [
+    6e-06,
+    0.049995,
+    0.049995
+   ]
+  },
+  "deck": {
+   "samples": 53252,
+   "fallback": 16,
+   "m_p50_90_99": [
+    4e-06,
+    0.399998,
+    0.400002
+   ]
+  },
+  "frame": {
+   "samples": 6936,
+   "fallback": 96,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    0.0425
+   ]
+  },
+  "jamb": {
+   "samples": 2876,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.0,
+    1e-06,
+    2e-06
+   ]
+  },
+  "lawn": {
+   "samples": 3216,
+   "fallback": 0,
+   "m_p50_90_99": [
+    5e-06,
+    6e-06,
+    6e-06
+   ]
+  },
+  "ramp": {
+   "samples": 3004,
+   "fallback": 5,
+   "m_p50_90_99": [
+    3e-06,
+    4e-06,
+    4e-06
+   ]
+  },
+  "seat": {
+   "samples": 1298,
+   "fallback": 2,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    2e-06
+   ]
+  },
+  "site": {
+   "samples": 42722,
+   "fallback": 6853,
+   "m_p50_90_99": [
+    4e-06,
+    7e-06,
+    5.796429
+   ]
+  },
+  "soffit": {
+   "samples": 598,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    2e-06,
+    0.012
+   ]
+  },
+  "tower": {
+   "samples": 109901,
+   "fallback": 11532,
+   "m_p50_90_99": [
+    1e-06,
+    4e-06,
+    0.285706
+   ]
+  },
+  "tread": {
+   "samples": 3715,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    2e-06,
+    3e-06
+   ]
+  },
+  "wing": {
+   "samples": 187020,
+   "fallback": 9883,
+   "m_p50_90_99": [
+    2e-06,
+    0.150002,
+    0.300004
+   ]
+  }
+ },
+ "body": {
+  "before": 462,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 38,
+   "multiple_owners": 7,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 169,
+   "multiple_owners": 1,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "7aadd22f39d17156755d5c5189d310d14a845ffcd8d00fd3dfa6ccb7716578d8",
+  "after_sha": "9e6876f36609b21b5307b0897fddfeec319210875d8e0d86d058c5dbd862638d",
+  "delta_bytes": -1984
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "00e48bc64e2c97b5e190328fb5d2b5671f78136beeed503110afa9d9f5d9156e",
+   "bytes": 713502,
+   "delta": -535115
+  },
+  "ControlMask": {
+   "sha": "d56e4cc677dcea06b6b14520f7b93b536ef9999e22a9fe8296b87deebdeebae4",
+   "bytes": 20266,
+   "delta": -13818
+  },
+  "MaskMap": {
+   "sha": "0e4b9d1b82490b79a875986704667c3dd2845905c7b96ab323604dc22bd191cf",
+   "bytes": 21914,
+   "delta": -58423
+  },
+  "Normal": {
+   "sha": "13b8b78c98e141000fcf0ce53d59facc53c102c10ed7e73fa1de2c757c053884",
+   "bytes": 197844,
+   "delta": -239558
+  },
+  "Emissive": {
+   "sha": "2a7003f032bd04d5151edad86fdcd7a7fbe40f276fb604ea540c313d8403cae9",
+   "bytes": 12842,
+   "delta": 7152
+  }
+ },
+ "win": {
+  "before": 403,
+  "after": 402,
+  "before_topology": {
+   "open_edges": 807,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 802,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "a8b16e26dc13ef164e238c8eb6e15ce7704151aa6506d3ff0a2863bcd7319df9",
+  "after_sha": "a2127149703e052290f1b0852a1463fbaff0b210dfb4acfab15f5f6876da00b9",
+  "delta_bytes": 1744
+ }
+}

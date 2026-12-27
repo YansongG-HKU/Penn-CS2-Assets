@@ -1,0 +1,135 @@
+{
+ "zlib": "1.3.2",
+ "assets": {
+  "Penn/AnnenbergCenter": {
+   "base": "NA_AnnenbergCenterTrial_10x9",
+   "original": {
+    "NA_AnnenbergCenterTrial_10x9.fbx": "1c95648f171b5e613a8390f2221dd80e3c82603c649d6134bab35a1706450abb",
+    "NA_AnnenbergCenterTrial_10x9_BaseColor.png": "a39eeccaf982928ea6e9642d296a69892b33a34f91f3b121064ec6f892f47153",
+    "NA_AnnenbergCenterTrial_10x9_ControlMask.png": "a9539223500397c484953e2d12ab60579a05906ae61d7ac8163185999ceb3947",
+    "NA_AnnenbergCenterTrial_10x9_Emissive.png": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d",
+    "NA_AnnenbergCenterTrial_10x9_Gls.fbx": "40316720bcb742110e75fb7796e3c0612bac34359a115c4bcc97a4f2cb3f2c70",
+    "NA_AnnenbergCenterTrial_10x9_LOD1.fbx": "ef0d3d8311d5bec40e2c998909503eee5ac209902fc13bf817d5fbdceadb67eb",
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Gls.fbx": "125beae9da7ae3aad7080008f9cec893475e6cfa9206707374aa8ea93e991f03",
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Win.fbx": "af2fbd84aaadf93dd4b26e8e4595e2f87ddc42a73e7a0d0fe86d1dce472facb0",
+    "NA_AnnenbergCenterTrial_10x9_LOD2.fbx": "7aadd22f39d17156755d5c5189d310d14a845ffcd8d00fd3dfa6ccb7716578d8",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_BaseColor.png": "edd5891096006ee6b7712a984411c57271eaa062b156b1a073d2df0ef3b7e533",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_ControlMask.png": "fb737411d83c4e15dbb23d2ea5903d21f67c8f9c9a2325f0d03752f93bbf2e38",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Gls.fbx": "c5947ed17951bc7b1b347debbc928756419f38b9d363d5daa754a0b324340257",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_MaskMap.png": "21930648b6f4f0d1c1c63959fd2c18ca6f20fe3fbd2e9722dfd1c64472500988",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Normal.png": "3ba96fa906ffc95b960e68a41fedc914bb30a4ed9dbbdb93c4a10e033823de91",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Win.fbx": "a8b16e26dc13ef164e238c8eb6e15ce7704151aa6506d3ff0a2863bcd7319df9",
+    "NA_AnnenbergCenterTrial_10x9_MaskMap.png": "a9e0e54712302f6f036eef5d2b684ae941dcc131f8dd914993ce3897fdef0672",
+    "NA_AnnenbergCenterTrial_10x9_Normal.png": "5f3b7a726fbd0c53ad029e52b1088b29766e1b777c22ca4d41e99e39122aa239",
+    "NA_AnnenbergCenterTrial_10x9_Win.fbx": "2ef0e7846baf7213762d1cdf67b82cece6e5acc54c268204e667878a0fb40cf3",
+    "settings.json": "9b848e1621003ae3feb748ec373e99a81c967e4dc01bc452e69d9ff5f504a88c"
+   },
+   "final": {
+    "NA_AnnenbergCenterTrial_10x9.fbx": "fe4e153578581ef95d1ca4c9f85376267d2d943f88861a7bef3f92cacfd3ddb7",
+    "NA_AnnenbergCenterTrial_10x9_BaseColor.png": "bd4e49710239ec395f561c3dc995a786e1951ec33059ecebf19839dcd0a1dd80",
+    "NA_AnnenbergCenterTrial_10x9_ControlMask.png": "b55046295d6289960b67222dc61778e8492db833350bc601c03913e0909c0dcd",
+    "NA_AnnenbergCenterTrial_10x9_Emissive.png": "2cf453ec517f482eadc6e3a8fcbeea49a9aee55203ec9094890550abb5b465be",
+    "NA_AnnenbergCenterTrial_10x9_Gls.fbx": "40316720bcb742110e75fb7796e3c0612bac34359a115c4bcc97a4f2cb3f2c70",
+    "NA_AnnenbergCenterTrial_10x9_LOD1.fbx": "84407773c4e82383327796d6ce163b1fe1d5e774cf4ebcf0a521a1968b5669e2",
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Gls.fbx": "125beae9da7ae3aad7080008f9cec893475e6cfa9206707374aa8ea93e991f03",
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Win.fbx": "67205693dda691d8e660eeab9106da45b91654445d7089a2b082ec6f7dfce8a8",
+    "NA_AnnenbergCenterTrial_10x9_LOD2.fbx": "9e6876f36609b21b5307b0897fddfeec319210875d8e0d86d058c5dbd862638d",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_BaseColor.png": "00e48bc64e2c97b5e190328fb5d2b5671f78136beeed503110afa9d9f5d9156e",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_ControlMask.png": "d56e4cc677dcea06b6b14520f7b93b536ef9999e22a9fe8296b87deebdeebae4",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Emissive.png": "2a7003f032bd04d5151edad86fdcd7a7fbe40f276fb604ea540c313d8403cae9",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Gls.fbx": "c5947ed17951bc7b1b347debbc928756419f38b9d363d5daa754a0b324340257",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_MaskMap.png": "0e4b9d1b82490b79a875986704667c3dd2845905c7b96ab323604dc22bd191cf",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Normal.png": "13b8b78c98e141000fcf0ce53d59facc53c102c10ed7e73fa1de2c757c053884",
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Win.fbx": "a2127149703e052290f1b0852a1463fbaff0b210dfb4acfab15f5f6876da00b9",
+    "NA_AnnenbergCenterTrial_10x9_MaskMap.png": "b803b9c6b3548fb063ef0a5da2f6e66359d84c22d90bd056f3388cacdadfa80f",
+    "NA_AnnenbergCenterTrial_10x9_Normal.png": "325819b97bd5cdd2a2d04aadb598dc30a2eb61dfcf8e5956267470bc997b0408",
+    "NA_AnnenbergCenterTrial_10x9_Win.fbx": "d92788920aa3fee7ff328804e73ab59de764be70889ab0f2c657f7983a7c74dd",
+    "settings.json": "9b848e1621003ae3feb748ec373e99a81c967e4dc01bc452e69d9ff5f504a88c"
+   },
+   "patches": {
+    "NA_AnnenbergCenterTrial_10x9.fbx": {
+     "delta_sha256": "ef84075452b17bb0ea5f836636fad16fb90bffa004964253e5ed675cfa7aca75",
+     "delta_bytes": 721000,
+     "bytes": 1009292
+    },
+    "NA_AnnenbergCenterTrial_10x9_BaseColor.png": {
+     "delta_sha256": "995b549d0ce298edce00382c2a3cb7c975b9f6fbac6c354ed78c3b43b5304ca0",
+     "delta_bytes": 58044,
+     "bytes": 5452931
+    },
+    "NA_AnnenbergCenterTrial_10x9_ControlMask.png": {
+     "delta_sha256": "37205c42055c6e3394383112acb6f211992b8c04e6c23b83ea8759be688aad15",
+     "delta_bytes": 2626,
+     "bytes": 77456
+    },
+    "NA_AnnenbergCenterTrial_10x9_Emissive.png": {
+     "delta_sha256": "0ebce6b051c972c61d3a787ec45d1a1197f23c4962c52ae3a35f225f890f7cd4",
+     "delta_bytes": 2075,
+     "bytes": 75800
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD1.fbx": {
+     "delta_sha256": "f913a17c872b69375ab9a675eb6d819f64ba5f937c93f79594291874d857a408",
+     "delta_bytes": 512483,
+     "bytes": 723388
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Win.fbx": {
+     "delta_sha256": "3c531f4780379679e8570103a7f0e600016f1ff2d60848d0ea13a73f93319d6f",
+     "delta_bytes": 10264,
+     "bytes": 24924
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2.fbx": {
+     "delta_sha256": "fc86114be394ad4cae22a68cae8c2f2787cb1854fafee46d6944cba9636d3b2a",
+     "delta_bytes": 22863,
+     "bytes": 40124
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_BaseColor.png": {
+     "delta_sha256": "7592189242d8d42cf576c836f187c005cb236b8e2105c3b24f96e46c86fbd915",
+     "delta_bytes": 695887,
+     "bytes": 713502
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_ControlMask.png": {
+     "delta_sha256": "ce7fb127e8d6652bcdbf0b296825b72b0fdc9165a6099d57f8b84e1db687e3bc",
+     "delta_bytes": 16623,
+     "bytes": 20266
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Emissive.png": {
+     "delta_sha256": "42deb92d07e38e3b10c00f36e6b4e3ddddf2f5d6e9281051e911ad91f5dbf1aa",
+     "delta_bytes": 8250,
+     "bytes": 12842
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_MaskMap.png": {
+     "delta_sha256": "8c015bf2c718e30388dd2120c1346dcedc3369dc5b017513cb0d5b23cf4175b9",
+     "delta_bytes": 17386,
+     "bytes": 21914
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Normal.png": {
+     "delta_sha256": "52b22cbcecd7dc854d3bdde56d477519dc2ce0084688566bdd6a01127642eb59",
+     "delta_bytes": 197838,
+     "bytes": 197844
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Win.fbx": {
+     "delta_sha256": "3c5dda0ae1ad274c0b4ef3a2a84961beebd00d0b8cf07819c5274afe87836bb1",
+     "delta_bytes": 14294,
+     "bytes": 26844
+    },
+    "NA_AnnenbergCenterTrial_10x9_MaskMap.png": {
+     "delta_sha256": "f6c782926d23b4135fe4a3523095bd4ea0a75b0248342150af391a4a269c69a0",
+     "delta_bytes": 2746,
+     "bytes": 78162
+    },
+    "NA_AnnenbergCenterTrial_10x9_Normal.png": {
+     "delta_sha256": "a9c5ddc01ccefa2a3a15073af5f0f48e05716c2843f6e4a6311117ba073f7064",
+     "delta_bytes": 9683,
+     "bytes": 2352789
+    },
+    "NA_AnnenbergCenterTrial_10x9_Win.fbx": {
+     "delta_sha256": "d17190e9f4bf43314d9a33dd7a65253893ae4c45f850b6665d4225c8ea294fec",
+     "delta_bytes": 10258,
+     "bytes": 24908
+    }
+   },
+   "removed": []
+  }
+ }
+}
