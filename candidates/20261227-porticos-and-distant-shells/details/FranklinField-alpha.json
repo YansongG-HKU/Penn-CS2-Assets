@@ -1,0 +1,95 @@
+{
+ "asset": "Penn/FranklinField",
+ "clip_threshold": 0.5,
+ "slots": {
+  "expected_caps": {
+   "n": 128,
+   "top": 128,
+   "front": 128,
+   "back": 128,
+   "solid_wall_at_25m": 128,
+   "solid_under_top": 128,
+   "source_under_top": 128,
+   "new_under_top_misses": 0,
+   "top_runs": 1,
+   "front_runs": 1,
+   "back_runs": 1
+  },
+  "expected_gaps": {
+   "n": 127,
+   "top": 0,
+   "front": 0,
+   "back": 0,
+   "solid_wall_at_25m": 127,
+   "solid_under_top": 127,
+   "source_under_top": 127,
+   "new_under_top_misses": 0,
+   "top_runs": 0,
+   "front_runs": 0,
+   "back_runs": 0
+  },
+  "profile_4cm": {
+   "n": 12515,
+   "top": 3244,
+   "front": 3286,
+   "back": 3286,
+   "solid_wall_at_25m": 12515,
+   "solid_under_top": 12512,
+   "source_under_top": 12512,
+   "new_under_top_misses": 0,
+   "top_runs": 128,
+   "front_runs": 128,
+   "back_runs": 128
+  }
+ },
+ "vertical": {
+  "samples": 1761296,
+  "step_m": 0.14,
+  "top": {
+   "before": {
+    "common_m2": 13456.87,
+    "p90_m": 0.78689,
+    "p95_m": 0.84768,
+    "gt_5cm_m2": 10548.0536,
+    "gt_1m_m2": 47.2948,
+    "mean_m": 0.36588,
+    "mid_only_gt2_m2": 24.8528,
+    "far_only_gt2_m2": 6.468,
+    "peak_m": 26.12001
+   },
+   "after": {
+    "common_m2": 13453.244,
+    "p90_m": 0.7501,
+    "p95_m": 0.81888,
+    "gt_5cm_m2": 10317.2244,
+    "gt_1m_m2": 29.9292,
+    "mean_m": 0.33935,
+    "mid_only_gt2_m2": 28.4788,
+    "far_only_gt2_m2": 9.7804,
+    "peak_m": 26.12001
+   }
+  },
+  "bottom": {
+   "before": {
+    "common_m2": 30137.1952,
+    "p90_m": 0.0,
+    "p95_m": 0.06303,
+    "gt_5cm_m2": 1716.0976,
+    "gt_1m_m2": 29.3608,
+    "mean_m": 0.01562,
+    "missing_m2": 26.4012,
+    "additional_m2": 1.0388
+   },
+   "after": {
+    "common_m2": 30150.3664,
+    "p90_m": 0.03,
+    "p95_m": 0.04409,
+    "gt_5cm_m2": 1390.3456,
+    "gt_1m_m2": 24.2452,
+    "mean_m": 0.02769,
+    "missing_m2": 13.23,
+    "additional_m2": 21.4228
+   }
+  }
+ }
+}

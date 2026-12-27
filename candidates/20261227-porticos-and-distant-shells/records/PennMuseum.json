@@ -1,0 +1,2425 @@
+{
+ "sha": {
+  "base": "NA_PennMuseum_21x15",
+  "original": {
+   "NA_PennMuseum_21x15.fbx": "dfb6ec9c1ae913bf7012f739c6c9a593444e8517ea99a6a07ce1b497d664436d",
+   "NA_PennMuseum_21x15_BaseColor.png": "3ed09de0560d3b388e42c60c41931929f29e7d8ee82e53f82dce72614b4c8a74",
+   "NA_PennMuseum_21x15_ControlMask.png": "8f5be4ed0f076ef9b6668e988bc94834a904f86766743f3951a35cca9381194a",
+   "NA_PennMuseum_21x15_Emissive.png": "351a1ac01dc9b0b89e25eb37a3c9796834ebb44750ccd0d12b4c4df136ec0af6",
+   "NA_PennMuseum_21x15_LOD1.fbx": "64b56323b6a6bbceeafd2b0a85f0887964c3f734c9f1ef32d44a9769305916db",
+   "NA_PennMuseum_21x15_LOD1_Win.fbx": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+   "NA_PennMuseum_21x15_LOD2.fbx": "4fed6343b7540c1cc270e743ef41be462616695503d2b81f43aaf7e94a116616",
+   "NA_PennMuseum_21x15_LOD2_BaseColor.png": "adf809949e4a26e0c72ac07f7bc68c6cd55d78dbb56b0f41d4786433138c5960",
+   "NA_PennMuseum_21x15_LOD2_ControlMask.png": "a15cf21e069b16bff1e817d8be0b86d01582389b809e6cabb80a57f63f9468e3",
+   "NA_PennMuseum_21x15_LOD2_Emissive.png": "42309b7f6e46daea8edc973950d9d0e0bff74f4acb94c5848c0e76e44a501cbf",
+   "NA_PennMuseum_21x15_LOD2_MaskMap.png": "a79e3c7f46c3a2db238c9b5896d151041b46a773aa48d7c89684c6f084c4ba47",
+   "NA_PennMuseum_21x15_LOD2_Normal.png": "d33416a30a3cfebbba2cebdd2ce6e1529e763633587e96465fc2947bab62fb6e",
+   "NA_PennMuseum_21x15_LOD2_Win.fbx": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+   "NA_PennMuseum_21x15_MaskMap.png": "9bf7f3af88542650b6432a550ad15245978029a8d496705aa78988b2e5e6195c",
+   "NA_PennMuseum_21x15_Normal.png": "908159b2ad46d5d8e166a359bde1fac2f5241293018dfa1de5026737fa717c02",
+   "NA_PennMuseum_21x15_Win.fbx": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+   "settings.json": "6365937d24753adac744d131a83d9c76562d6195b8e9c63f67b58e8fdc61a953"
+  },
+  "final": {
+   "NA_PennMuseum_21x15.fbx": "dfb6ec9c1ae913bf7012f739c6c9a593444e8517ea99a6a07ce1b497d664436d",
+   "NA_PennMuseum_21x15_BaseColor.png": "3ed09de0560d3b388e42c60c41931929f29e7d8ee82e53f82dce72614b4c8a74",
+   "NA_PennMuseum_21x15_ControlMask.png": "8f5be4ed0f076ef9b6668e988bc94834a904f86766743f3951a35cca9381194a",
+   "NA_PennMuseum_21x15_Emissive.png": "351a1ac01dc9b0b89e25eb37a3c9796834ebb44750ccd0d12b4c4df136ec0af6",
+   "NA_PennMuseum_21x15_LOD1.fbx": "64b56323b6a6bbceeafd2b0a85f0887964c3f734c9f1ef32d44a9769305916db",
+   "NA_PennMuseum_21x15_LOD1_Win.fbx": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+   "NA_PennMuseum_21x15_LOD2.fbx": "f24b5780e4106ce3dd842f09acacda734b0c9e0af16d938d43b53856a5ba64a4",
+   "NA_PennMuseum_21x15_LOD2_BaseColor.png": "8ec3d0560ec3850b7257c595537a6eab663b49700aabb53cec45aed1e46e9d73",
+   "NA_PennMuseum_21x15_LOD2_ControlMask.png": "03bd7aea51f3b8762795a3038c2bbcc3e71acfc41051fccb16db0139d6c7c063",
+   "NA_PennMuseum_21x15_LOD2_Emissive.png": "0ee1e10fdfa7276eb9277fc154e8fb0eea4bc6200e729ea894035fafd078b90f",
+   "NA_PennMuseum_21x15_LOD2_MaskMap.png": "7d9df67eadc50c29d5dbd7fa16faddb1dbb71ebba86273715216231746e8c470",
+   "NA_PennMuseum_21x15_LOD2_Normal.png": "afd9d98cfe53debf599ccf98323e630b59fdeccd8d091cd1e0e96848d24f8f3c",
+   "NA_PennMuseum_21x15_LOD2_Win.fbx": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+   "NA_PennMuseum_21x15_MaskMap.png": "9bf7f3af88542650b6432a550ad15245978029a8d496705aa78988b2e5e6195c",
+   "NA_PennMuseum_21x15_Normal.png": "908159b2ad46d5d8e166a359bde1fac2f5241293018dfa1de5026737fa717c02",
+   "NA_PennMuseum_21x15_Win.fbx": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+   "settings.json": "6365937d24753adac744d131a83d9c76562d6195b8e9c63f67b58e8fdc61a953"
+  },
+  "patches": {
+   "NA_PennMuseum_21x15_LOD2.fbx": {
+    "delta_sha256": "dd85958d7768407c35755e3f185b0ed8ed5e1d482476b7d5b00f71b7c6e71f70",
+    "delta_bytes": 33441,
+    "bytes": 43548
+   },
+   "NA_PennMuseum_21x15_LOD2_BaseColor.png": {
+    "delta_sha256": "943057eca9d2ba2f9a5bdad923ee86693daef81d1f18ddcffdf1e5d7bf4ee670",
+    "delta_bytes": 1683663,
+    "bytes": 1017333
+   },
+   "NA_PennMuseum_21x15_LOD2_ControlMask.png": {
+    "delta_sha256": "721b1bb5401efae1aaaa7ae9d89822e748cab262269d3b71fee8be34b7125609",
+    "delta_bytes": 178369,
+    "bytes": 138916
+   },
+   "NA_PennMuseum_21x15_LOD2_Emissive.png": {
+    "delta_sha256": "263f9444adf0c25bac07bcc43dd4a2b1dd2bfe490356f64d65c5e4c33dc9d33b",
+    "delta_bytes": 12654,
+    "bytes": 16599
+   },
+   "NA_PennMuseum_21x15_LOD2_MaskMap.png": {
+    "delta_sha256": "1b4e28c8aee4bcec9da06efd513b070f390b14a9b130989da71ed785a91c8d68",
+    "delta_bytes": 214702,
+    "bytes": 158374
+   },
+   "NA_PennMuseum_21x15_LOD2_Normal.png": {
+    "delta_sha256": "36b7ec9cf3ac871bbd8e877f5a3335b70e3984a366dba6ee4bdfca3fb3a0b03c",
+    "delta_bytes": 618135,
+    "bytes": 305687
+   }
+  },
+  "removed": []
+ },
+ "old_zip": {
+  "zip_bytes": 8859819,
+  "zip_sha256": "38daca6f63549449da8217fdcd1682240b909df183a8aaa45fb95bcaece19756",
+  "bytes": 9018489
+ },
+ "zip": {
+  "zip_bytes": 8496252,
+  "zip_sha256": "12351eba0e8fcf81e2037081b7665d89e052759e9121f4f5bcf9d4f6006f2a0f",
+  "bytes": 8650360
+ },
+ "readback": {
+  "NA_PennMuseum_21x15.fbx": {
+   "sha": "dfb6ec9c1ae913bf7012f739c6c9a593444e8517ea99a6a07ce1b497d664436d",
+   "bytes": 146268,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PennMuseum_21x15_BaseColor.png",
+    "NA_PennMuseum_21x15_Emissive.png",
+    "NA_PennMuseum_21x15_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_Base",
+     5408,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 5408,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 2017,
+   "point": 0,
+   "bounds": [
+    [
+     -84.0,
+     -60.0,
+     -0.050014
+    ],
+    [
+     84.0,
+     60.0,
+     30.999994
+    ]
+   ],
+   "pos_sha": "ef85c3e695355e8f96d160851955e46e61fed2c897e36c885f612bf1881ab98b",
+   "normal_sha": "35f5d99703473139632db4ae6bc4e387d18fe21216f06ec365cfa5409aec4cf2",
+   "uv_sha": "5881493b3d8780b947a57eb65ab76a2cbf145b0dbd90fbf5746e8aacdf689d71"
+  },
+  "NA_PennMuseum_21x15_LOD1.fbx": {
+   "sha": "64b56323b6a6bbceeafd2b0a85f0887964c3f734c9f1ef32d44a9769305916db",
+   "bytes": 130204,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PennMuseum_21x15_BaseColor.png",
+    "NA_PennMuseum_21x15_Emissive.png",
+    "NA_PennMuseum_21x15_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD1_Base",
+     4376,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 4376,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 1009,
+   "point": 0,
+   "bounds": [
+    [
+     -84.0,
+     -60.0,
+     -0.050014
+    ],
+    [
+     84.0,
+     60.0,
+     30.999994
+    ]
+   ],
+   "pos_sha": "acb8edf96ca9d5041509c050dbb2e834b48ec310021e504007b960a91b9cc6f0",
+   "normal_sha": "2bcb09d98bcea7ea6c8360aef54c834d32e3169567181486b2216a326793a4b4",
+   "uv_sha": "f976ca89b2275a978c0d18a68610a9010577ff89ee997b5f4216211f4fe52cd4"
+  },
+  "NA_PennMuseum_21x15_LOD1_Win.fbx": {
+   "sha": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+   "bytes": 16492,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD1_Win",
+     176,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 176,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -61.400002,
+     -40.160004,
+     2.000016
+    ],
+    [
+     61.400002,
+     -40.059994,
+     10.800016
+    ]
+   ],
+   "pos_sha": "a05e227a1fa6407c838059f97d070d18e99b0e454a10c76329aa428e546fecd4",
+   "normal_sha": "a5e1ef04c6512067a3f1a2afaa3aed8c06147f13b36087c09b0640a72b83467d",
+   "uv_sha": "fe814f90854b9f0638d9f0b104aebd80ab16dbcf227ddc401f228f1402a905b0"
+  },
+  "NA_PennMuseum_21x15_LOD2.fbx": {
+   "sha": "f24b5780e4106ce3dd842f09acacda734b0c9e0af16d938d43b53856a5ba64a4",
+   "bytes": 43548,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PennMuseum_21x15_LOD2_BaseColor.png",
+    "NA_PennMuseum_21x15_LOD2_Emissive.png",
+    "NA_PennMuseum_21x15_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD2_Base",
+     500,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 500,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -84.0,
+     -60.0,
+     -0.050024
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ],
+   "pos_sha": "4625ee2a4096a198fc13720c98b57c0f569dd6da06cd511e34e860122c87d8f8",
+   "normal_sha": "54a600293b33535bbff5d1ca1517f321e2f91e94e5717f36be12e27534c8b14a",
+   "uv_sha": "f1ac2cf1781c771050adc703c903c454ccf928b061f5de2b4a4f6ae890ceca44"
+  },
+  "NA_PennMuseum_21x15_LOD2_Win.fbx": {
+   "sha": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+   "bytes": 16412,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD2_Win",
+     176,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 176,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -61.400002,
+     -40.018005,
+     2.000016
+    ],
+    [
+     61.400002,
+     -40.017998,
+     10.800016
+    ]
+   ],
+   "pos_sha": "ddeef9cc1bbc7051f95c269cf4aa2314a48e8dc60ee4d46a341b6e142e8698e0",
+   "normal_sha": "9e82f4d59c030ae35604406415d9697057ae53f43359d5d0569f18eafbea4de7",
+   "uv_sha": "ff43096b7390d7dc230e2019c4e0a711b7a40fc2bd1bd2136a50b399783734c1"
+  },
+  "NA_PennMuseum_21x15_Win.fbx": {
+   "sha": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+   "bytes": 16476,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_Win",
+     176,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 176,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -61.400002,
+     -40.160004,
+     2.000016
+    ],
+    [
+     61.400002,
+     -40.059994,
+     10.800016
+    ]
+   ],
+   "pos_sha": "a05e227a1fa6407c838059f97d070d18e99b0e454a10c76329aa428e546fecd4",
+   "normal_sha": "a5e1ef04c6512067a3f1a2afaa3aed8c06147f13b36087c09b0640a72b83467d",
+   "uv_sha": "fe814f90854b9f0638d9f0b104aebd80ab16dbcf227ddc401f228f1402a905b0"
+  }
+ },
+ "old_readback": {
+  "NA_PennMuseum_21x15.fbx": {
+   "sha": "dfb6ec9c1ae913bf7012f739c6c9a593444e8517ea99a6a07ce1b497d664436d",
+   "bytes": 146268,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PennMuseum_21x15_BaseColor.png",
+    "NA_PennMuseum_21x15_Emissive.png",
+    "NA_PennMuseum_21x15_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_Base",
+     5408,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 5408,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 2017,
+   "point": 0,
+   "bounds": [
+    [
+     -84.0,
+     -60.0,
+     -0.050014
+    ],
+    [
+     84.0,
+     60.0,
+     30.999994
+    ]
+   ],
+   "pos_sha": "ef85c3e695355e8f96d160851955e46e61fed2c897e36c885f612bf1881ab98b",
+   "normal_sha": "35f5d99703473139632db4ae6bc4e387d18fe21216f06ec365cfa5409aec4cf2",
+   "uv_sha": "5881493b3d8780b947a57eb65ab76a2cbf145b0dbd90fbf5746e8aacdf689d71"
+  },
+  "NA_PennMuseum_21x15_LOD1.fbx": {
+   "sha": "64b56323b6a6bbceeafd2b0a85f0887964c3f734c9f1ef32d44a9769305916db",
+   "bytes": 130204,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PennMuseum_21x15_BaseColor.png",
+    "NA_PennMuseum_21x15_Emissive.png",
+    "NA_PennMuseum_21x15_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD1_Base",
+     4376,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 4376,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 1009,
+   "point": 0,
+   "bounds": [
+    [
+     -84.0,
+     -60.0,
+     -0.050014
+    ],
+    [
+     84.0,
+     60.0,
+     30.999994
+    ]
+   ],
+   "pos_sha": "acb8edf96ca9d5041509c050dbb2e834b48ec310021e504007b960a91b9cc6f0",
+   "normal_sha": "2bcb09d98bcea7ea6c8360aef54c834d32e3169567181486b2216a326793a4b4",
+   "uv_sha": "f976ca89b2275a978c0d18a68610a9010577ff89ee997b5f4216211f4fe52cd4"
+  },
+  "NA_PennMuseum_21x15_LOD1_Win.fbx": {
+   "sha": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+   "bytes": 16492,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD1_Win",
+     176,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 176,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -61.400002,
+     -40.160004,
+     2.000016
+    ],
+    [
+     61.400002,
+     -40.059994,
+     10.800016
+    ]
+   ],
+   "pos_sha": "a05e227a1fa6407c838059f97d070d18e99b0e454a10c76329aa428e546fecd4",
+   "normal_sha": "a5e1ef04c6512067a3f1a2afaa3aed8c06147f13b36087c09b0640a72b83467d",
+   "uv_sha": "fe814f90854b9f0638d9f0b104aebd80ab16dbcf227ddc401f228f1402a905b0"
+  },
+  "NA_PennMuseum_21x15_LOD2.fbx": {
+   "sha": "4fed6343b7540c1cc270e743ef41be462616695503d2b81f43aaf7e94a116616",
+   "bytes": 42972,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "NA_PennMuseum_21x15_LOD2_BaseColor.png",
+    "NA_PennMuseum_21x15_LOD2_Emissive.png",
+    "NA_PennMuseum_21x15_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD2_Base",
+     656,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 656,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 23,
+   "point": 0,
+   "bounds": [
+    [
+     -84.0,
+     -60.0,
+     -0.050014
+    ],
+    [
+     84.0,
+     60.0,
+     30.999994
+    ]
+   ],
+   "pos_sha": "52a8f26a550491e432772bdb26f403bcc60aef7b8141064d3117ce50143b6043",
+   "normal_sha": "e779c9877cecc7152a85aa433293c4437939f0765f74d3a8ef2d08b2c78968f2",
+   "uv_sha": "0550524d95a86889a53699dd1dff154a21cf29530e65a77b625c698b68bf3e00"
+  },
+  "NA_PennMuseum_21x15_LOD2_Win.fbx": {
+   "sha": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+   "bytes": 16412,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_LOD2_Win",
+     176,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 176,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -61.400002,
+     -40.018005,
+     2.000016
+    ],
+    [
+     61.400002,
+     -40.017998,
+     10.800016
+    ]
+   ],
+   "pos_sha": "ddeef9cc1bbc7051f95c269cf4aa2314a48e8dc60ee4d46a341b6e142e8698e0",
+   "normal_sha": "9e82f4d59c030ae35604406415d9697057ae53f43359d5d0569f18eafbea4de7",
+   "uv_sha": "ff43096b7390d7dc230e2019c4e0a711b7a40fc2bd1bd2136a50b399783734c1"
+  },
+  "NA_PennMuseum_21x15_Win.fbx": {
+   "sha": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+   "bytes": 16476,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_PennMuseum_21x15_Win",
+     176,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 176,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -61.400002,
+     -40.160004,
+     2.000016
+    ],
+    [
+     61.400002,
+     -40.059994,
+     10.800016
+    ]
+   ],
+   "pos_sha": "a05e227a1fa6407c838059f97d070d18e99b0e454a10c76329aa428e546fecd4",
+   "normal_sha": "a5e1ef04c6512067a3f1a2afaa3aed8c06147f13b36087c09b0640a72b83467d",
+   "uv_sha": "fe814f90854b9f0638d9f0b104aebd80ab16dbcf227ddc401f228f1402a905b0"
+  }
+ },
+ "shading": {
+  "NA_PennMuseum_21x15.fbx": {
+   "min_cosine": 0.970887,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 5408
+  },
+  "NA_PennMuseum_21x15_LOD1.fbx": {
+   "min_cosine": 0.970887,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 4376
+  },
+  "NA_PennMuseum_21x15_LOD1_Win.fbx": {
+   "min_cosine": 1.0,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 176
+  },
+  "NA_PennMuseum_21x15_LOD2.fbx": {
+   "min_cosine": 0.577272,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 500
+  },
+  "NA_PennMuseum_21x15_LOD2_Win.fbx": {
+   "min_cosine": 1.0,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 176
+  },
+  "NA_PennMuseum_21x15_Win.fbx": {
+   "min_cosine": 1.0,
+   "reversed_corners": 0,
+   "grazing_corners": 0,
+   "reversed_all": 0,
+   "reversed_face_area_m2": 0.0,
+   "reversed_faces": 0,
+   "count": 176
+  }
+ },
+ "maps": {
+  "Penn/PennMuseum/NA_PennMuseum_21x15_Normal.png": {
+   "size": 2048,
+   "minimum_blue": 247,
+   "negative_possible": 0,
+   "covered_neg": 0,
+   "source_sha": "908159b2ad46d5d8e166a359bde1fac2f5241293018dfa1de5026737fa717c02"
+  },
+  "Penn/PennMuseum/NA_PennMuseum_21x15_LOD2_Normal.png": {
+   "size": 1024,
+   "minimum_blue": 165,
+   "negative_possible": 0,
+   "covered_neg": 0,
+   "source_sha": "afd9d98cfe53debf599ccf98323e630b59fdeccd8d091cd1e0e96848d24f8f3c"
+  }
+ },
+ "shader": {
+  "window_faces": [
+   176,
+   176,
+   176
+  ],
+  "bindings": {},
+  "pairs": {
+   "1": {
+    "triangles": [
+     176,
+     176
+    ],
+    "same_topology": true,
+    "identical_triangle_uv": true,
+    "same_uv_set": true,
+    "same_corner_uv": true,
+    "unique_uv": [
+     240,
+     240
+    ],
+    "corner_distance_m": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "corners_gt_2cm": [
+     0,
+     0
+    ],
+    "max_ordered_point_distance_m": 0.0,
+    "max_ordered_uv_change": 0.0
+   },
+   "2": {
+    "triangles": [
+     176,
+     176
+    ],
+    "same_topology": false,
+    "identical_triangle_uv": false,
+    "same_uv_set": true,
+    "same_corner_uv": true,
+    "unique_uv": [
+     240,
+     240
+    ],
+    "corner_distance_m": [
+     [
+      0.042004,
+      0.142002,
+      0.142002
+     ],
+     [
+      0.042004,
+      0.142002,
+      0.142002
+     ]
+    ],
+    "corners_gt_2cm": [
+     528,
+     528
+    ],
+    "max_ordered_point_distance_m": 109.4089672,
+    "max_ordered_uv_change": 0.98965001
+   }
+  }
+ },
+ "old_surface": {
+  "bounds_m": [
+   [
+    [
+     -84.0,
+     -60.0,
+     -0.05001
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ],
+   [
+    [
+     -84.0,
+     -60.0,
+     -0.05001
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ],
+   [
+    [
+     -84.0,
+     -60.0,
+     -0.05001
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.142
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0981
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.139
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1507
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1727
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1507
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.139
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0981
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0009
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.001
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0087
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0007
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0006
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0007
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0087
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.001
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0001
+    ]
+   }
+  ],
+  "plan_step_m": 0.222222,
+  "ground": [
+   {
+    "bottom_m": -0.05001,
+    "top_m": 30.99999,
+    "roof_above_2m_m2": 8578.272,
+    "observed_bottom_at_or_below_5cm_m2": 20160.0,
+    "observed_bottom_below_minus_5cm_m2": 10080.0
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 30.99999,
+    "roof_above_2m_m2": 8578.272,
+    "observed_bottom_at_or_below_5cm_m2": 20160.0,
+    "observed_bottom_below_minus_5cm_m2": 10080.0
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 30.99999,
+    "roof_above_2m_m2": 8552.988,
+    "observed_bottom_at_or_below_5cm_m2": 20160.0,
+    "observed_bottom_below_minus_5cm_m2": 10080.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 8578.27,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 8552.99,
+    "roof_iou_above_2m": 0.997053,
+    "roof_abs_p90_m": 0.0001,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 25.28,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 8552.99,
+    "roof_iou_above_2m": 0.997053,
+    "roof_abs_p90_m": 0.0001,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 25.28,
+    "only_second_m2": 0.0
+   }
+  ]
+ },
+ "surface": {
+  "bounds_m": [
+   [
+    [
+     -84.0,
+     -60.0,
+     -0.05001
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ],
+   [
+    [
+     -84.0,
+     -60.0,
+     -0.05001
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ],
+   [
+    [
+     -84.0,
+     -60.0,
+     -0.05002
+    ],
+    [
+     84.0,
+     60.0,
+     30.99999
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     0.999556
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.142
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1615
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     0.999274
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1657
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     0.999691
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1716
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     0.999556
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1869
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1594
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     0.999297
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1445
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     0.999691
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.1231
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0503
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     0.99997
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0738
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.092
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0461
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0189
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0318
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.24,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0688
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.407294,
+    "iou": [
+     1.0,
+     0.99997
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.07
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.336,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0016
+    ]
+   }
+  ],
+  "plan_step_m": 0.222222,
+  "ground": [
+   {
+    "bottom_m": -0.05001,
+    "top_m": 30.99999,
+    "roof_above_2m_m2": 8578.272,
+    "observed_bottom_at_or_below_5cm_m2": 20160.0,
+    "observed_bottom_below_minus_5cm_m2": 10080.0
+   },
+   {
+    "bottom_m": -0.05001,
+    "top_m": 30.99999,
+    "roof_above_2m_m2": 8578.272,
+    "observed_bottom_at_or_below_5cm_m2": 20160.0,
+    "observed_bottom_below_minus_5cm_m2": 10080.0
+   },
+   {
+    "bottom_m": -0.05002,
+    "top_m": 30.99999,
+    "roof_above_2m_m2": 8552.988,
+    "observed_bottom_at_or_below_5cm_m2": 20160.0,
+    "observed_bottom_below_minus_5cm_m2": 10080.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 8578.27,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 8552.99,
+    "roof_iou_above_2m": 0.997053,
+    "roof_abs_p90_m": 0.0009,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 25.28,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 8552.99,
+    "roof_iou_above_2m": 0.997053,
+    "roof_abs_p90_m": 0.0009,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 25.28,
+    "only_second_m2": 0.0
+   }
+  ]
+ },
+ "old_window_rays": {
+  "to_main": [
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.142
+   }
+  ],
+  "from_main": [
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.142
+   }
+  ],
+  "support": [
+   {
+    "samples": 704,
+    "total_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 65.6,
+    "near_backing_within_5cm_m2": 0.0
+   },
+   {
+    "samples": 704,
+    "total_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 15.68,
+    "near_backing_within_5cm_m2": 0.0
+   },
+   {
+    "samples": 704,
+    "total_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 255.3639
+   }
+  ],
+  "visible": [
+   {
+    "iou": 0.939033,
+    "pixels": [
+     5206,
+     5544
+    ],
+    "lost": 0.0,
+    "gained": 0.060967,
+    "matched_views": 6
+   },
+   {
+    "iou": 0.871492,
+    "pixels": [
+     5544,
+     6194
+    ],
+    "lost": 0.014069,
+    "gained": 0.117533,
+    "matched_views": 6
+   }
+  ]
+ },
+ "window_rays": {
+  "to_main": [
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.142
+   }
+  ],
+  "from_main": [
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 704,
+    "area_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 1e-07,
+    "offset_m_p95": 0.142
+   }
+  ],
+  "support": [
+   {
+    "samples": 704,
+    "total_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 65.6,
+    "near_backing_within_5cm_m2": 0.0
+   },
+   {
+    "samples": 704,
+    "total_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 15.68,
+    "near_backing_within_5cm_m2": 0.0
+   },
+   {
+    "samples": 704,
+    "total_m2": 255.3639,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 255.3639
+   }
+  ],
+  "visible": [
+   {
+    "iou": 0.939033,
+    "pixels": [
+     5206,
+     5544
+    ],
+    "lost": 0.0,
+    "gained": 0.060967,
+    "matched_views": 6
+   },
+   {
+    "iou": 0.871492,
+    "pixels": [
+     5544,
+     6194
+    ],
+    "lost": 0.014069,
+    "gained": 0.117533,
+    "matched_views": 6
+   }
+  ]
+ },
+ "uvtrace": {
+  "1": {
+   "total": {
+    "area_m2": 255.36393,
+    "count": 704
+   },
+   "first_miss": {
+    "area_m2": 0.0,
+    "count": 0
+   },
+   "first_uv_mismatch": {
+    "area_m2": 0.0,
+    "count": 0
+   },
+   "bins": [
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    }
+   ]
+  },
+  "2": {
+   "total": {
+    "area_m2": 255.36393,
+    "count": 704
+   },
+   "first_miss": {
+    "area_m2": 0.0,
+    "count": 0
+   },
+   "first_uv_mismatch": {
+    "area_m2": 0.0,
+    "count": 0
+   },
+   "bins": [
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    },
+    {
+     "area_m2": 0.0,
+     "count": 0
+    }
+   ]
+  }
+ },
+ "old_grid": {
+  "pixel_m": 0.222222,
+  "floor_delta_gt_5cm": {
+   "projected_m2": 0.0,
+   "zones": []
+  },
+  "top_loss_gt_1m": {
+   "projected_m2": 0.0,
+   "zones": []
+  },
+  "top_gain_gt_1m": {
+   "projected_m2": 0.0,
+   "zones": []
+  },
+  "over_2m_only_mid": {
+   "projected_m2": 25.284,
+   "zones": [
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -61.667,
+       -40.333
+      ],
+      [
+       -58.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -58.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -55.667,
+       -40.333
+      ],
+      [
+       -52.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -52.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -49.667,
+       -40.333
+      ],
+      [
+       -46.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -46.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -43.667,
+       -40.333
+      ],
+      [
+       -40.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -40.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -31.667,
+       -40.333
+      ],
+      [
+       -28.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -28.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -37.667,
+       -40.333
+      ],
+      [
+       -34.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -34.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -25.667,
+       -40.333
+      ],
+      [
+       -22.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -22.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -19.667,
+       -40.333
+      ],
+      [
+       -16.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -16.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       34.333,
+       -40.333
+      ],
+      [
+       37.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      37.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       16.333,
+       -40.333
+      ],
+      [
+       19.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      19.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       22.333,
+       -40.333
+      ],
+      [
+       25.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      25.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       28.333,
+       -40.333
+      ],
+      [
+       31.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      31.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "over_2m_only_far": {
+   "projected_m2": 0.0,
+   "zones": []
+  }
+ },
+ "grid": {
+  "pixel_m": 0.222222,
+  "floor_delta_gt_5cm": {
+   "projected_m2": 0.0,
+   "zones": []
+  },
+  "top_loss_gt_1m": {
+   "projected_m2": 0.0,
+   "zones": []
+  },
+  "top_gain_gt_1m": {
+   "projected_m2": 0.0,
+   "zones": []
+  },
+  "over_2m_only_mid": {
+   "projected_m2": 25.284,
+   "zones": [
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -61.667,
+       -40.333
+      ],
+      [
+       -58.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -58.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -55.667,
+       -40.333
+      ],
+      [
+       -52.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -52.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -49.667,
+       -40.333
+      ],
+      [
+       -46.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -46.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -43.667,
+       -40.333
+      ],
+      [
+       -40.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -40.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -31.667,
+       -40.333
+      ],
+      [
+       -28.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -28.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -37.667,
+       -40.333
+      ],
+      [
+       -34.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -34.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -25.667,
+       -40.333
+      ],
+      [
+       -22.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -22.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       -19.667,
+       -40.333
+      ],
+      [
+       -16.333,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      -16.7778,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       34.333,
+       -40.333
+      ],
+      [
+       37.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      37.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       16.333,
+       -40.333
+      ],
+      [
+       19.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      19.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       22.333,
+       -40.333
+      ],
+      [
+       25.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      25.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    },
+    {
+     "plan_m2": 1.58,
+     "xy": [
+      [
+       28.333,
+       -40.333
+      ],
+      [
+       31.667,
+       -40.111
+      ]
+     ],
+     "mid_far_z": [
+      [
+       7.0,
+       8.409,
+       11.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "sample_xy_mid_far": [
+      31.2222,
+      -40.3333,
+      7.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "over_2m_only_far": {
+   "projected_m2": 0.0,
+   "zones": []
+  }
+ },
+ "game": "NOT_RUN"
+}
