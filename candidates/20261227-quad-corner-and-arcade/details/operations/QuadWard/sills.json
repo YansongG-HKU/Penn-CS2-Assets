@@ -1,0 +1,324 @@
+[
+ {
+  "detached": 0,
+  "pairs": 0,
+  "exposed": 0,
+  "crossings": 0,
+  "samples": {
+   "stations": 16692,
+   "first_outward": 3795,
+   "outward_lt_0_7m": 3795,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 71.0122,
+   "backing_distance_m_p0_p50_p100": [
+    0.017996,
+    0.017999,
+    0.018003
+   ]
+  },
+  "first": [],
+  "special": [
+   {
+    "pane": 0,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207455190399077,
+    "after": -9.207205190399078,
+    "width": 0.3572048089293508
+   },
+   {
+    "pane": 13,
+    "axis": 0,
+    "before": -9.899999618530273,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.7072069850858712
+   },
+   {
+    "pane": 25,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207454795375897,
+    "after": -9.207204795375898,
+    "width": 0.3572044139061704
+   },
+   {
+    "pane": 39,
+    "axis": 0,
+    "before": -9.899998664855957,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.7072079387601876
+   },
+   {
+    "pane": 51,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207454400352717,
+    "after": -9.207204400352717,
+    "width": 0.35720401888299
+   },
+   {
+    "pane": 65,
+    "axis": 0,
+    "before": -9.89999771118164,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.707208892434504
+   },
+   {
+    "pane": 77,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207454326035547,
+    "after": -9.207204326035548,
+    "width": 0.3572039445658207
+   },
+   {
+    "pane": 91,
+    "axis": 0,
+    "before": -9.899996757507324,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.707208892434504
+   }
+  ],
+  "assembly": {
+   "frame": 107,
+   "bars": 321,
+   "rail": 107,
+   "sill": 107,
+   "lintel": 107,
+   "cap": 107,
+   "dormers": 4,
+   "retired_card": 107,
+   "entry": 8
+  },
+  "trim_m2": {
+   "under_eaves": 547.52,
+   "plinth_in_full_wall": 547.52,
+   "dormer_in_band": 28.10401,
+   "step_rear": 5.28,
+   "covered_lower_step": 11.87999,
+   "rake_trim": 0.78,
+   "gable_return": 26.32001,
+   "rake_partition": 0.56,
+   "quoin_back": 37.2,
+   "door_interiors": 12.13599,
+   "door_soffit": 0.46,
+   "buried_trim_back": 249.10237,
+   "jamb_joint": 36.22345,
+   "clear_sill": 3.59518,
+   "muntin_end": 2.68785,
+   "rail_end": 1.0272
+  },
+  "body": {
+   "old": 14818,
+   "new": 9712,
+   "touch": 9114,
+   "removed": 5344,
+   "topology_before": {
+    "open_edges": 428,
+    "multiple_owners": 290,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 7012,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "6f30d7fbc416e7bc0121a1c1678f56d5b0b2301a89dc7d9dce817401ab83c85b",
+   "new_sha": "fed0c68c3287d4d5d0289e5ca5003265e266acb8e30eee2b127d391bd663fdef",
+   "bytes": -16624
+  },
+  "glass": {
+   "old": 214,
+   "new": 214,
+   "touch": 214,
+   "removed": 0,
+   "topology_before": {
+    "open_edges": 428,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 428,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "727b59927cdb60663a86292739730479558b9b63e7b7890048bbfe3eaca7bd75",
+   "new_sha": "03a32d72a6e91a6181d711ccf78ab477f9f4318ced8e1c45998931f851f76c10",
+   "bytes": -240
+  }
+ },
+ {
+  "detached": 0,
+  "pairs": 0,
+  "exposed": 0,
+  "crossings": 0,
+  "samples": {
+   "stations": 16692,
+   "first_outward": 3795,
+   "outward_lt_0_7m": 3795,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 71.0122,
+   "backing_distance_m_p0_p50_p100": [
+    0.017996,
+    0.017999,
+    0.018003
+   ]
+  },
+  "first": [],
+  "special": [
+   {
+    "pane": 0,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207455190399077,
+    "after": -9.207205190399078,
+    "width": 0.3572048089293508
+   },
+   {
+    "pane": 13,
+    "axis": 0,
+    "before": -9.899999618530273,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.7072069850858712
+   },
+   {
+    "pane": 25,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207454795375897,
+    "after": -9.207204795375898,
+    "width": 0.3572044139061704
+   },
+   {
+    "pane": 39,
+    "axis": 0,
+    "before": -9.899998664855957,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.7072079387601876
+   },
+   {
+    "pane": 51,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207454400352717,
+    "after": -9.207204400352717,
+    "width": 0.35720401888299
+   },
+   {
+    "pane": 65,
+    "axis": 0,
+    "before": -9.89999771118164,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.707208892434504
+   },
+   {
+    "pane": 77,
+    "axis": 1,
+    "before": -10.75,
+    "intersection": -9.207454326035547,
+    "after": -9.207204326035548,
+    "width": 0.3572039445658207
+   },
+   {
+    "pane": 91,
+    "axis": 0,
+    "before": -9.899996757507324,
+    "intersection": -9.007456222146418,
+    "after": -9.007206222146419,
+    "width": 0.707208892434504
+   }
+  ],
+  "assembly": {
+   "frame": 107,
+   "bars": 107,
+   "sill": 107,
+   "lintel": 107,
+   "cap": 107,
+   "dormers": 4,
+   "retired_card": 107,
+   "entry": 2
+  },
+  "trim_m2": {
+   "under_eaves": 547.52,
+   "plinth_in_full_wall": 547.52,
+   "dormer_in_band": 28.10401,
+   "step_rear": 5.28,
+   "covered_lower_step": 11.87999,
+   "rake_trim": 0.78,
+   "gable_return": 26.32001,
+   "rake_partition": 0.56,
+   "quoin_back": 37.2,
+   "door_interiors": 12.13599,
+   "door_soffit": 0.46,
+   "buried_trim_back": 249.10237,
+   "jamb_joint": 36.22345,
+   "clear_sill": 3.59518,
+   "muntin_end": 1.30968
+  },
+  "body": {
+   "old": 10894,
+   "new": 7786,
+   "touch": 6570,
+   "removed": 3964,
+   "topology_before": {
+    "open_edges": 428,
+    "multiple_owners": 290,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 5776,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "4e7388fed98484a330268cce73220e6bb1075b6825c60d91147a25be6b4e318d",
+   "new_sha": "e4e6d843bf25deb8798240322e1c232c134e3c63a9ab5fdab7d2f05e4126ff2f",
+   "bytes": -3600
+  },
+  "glass": {
+   "old": 214,
+   "new": 214,
+   "touch": 214,
+   "removed": 0,
+   "topology_before": {
+    "open_edges": 428,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 428,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "0b833bc9f2003d29f57dffdd6658039a4de800fada68747f07a5ff1ad895128e",
+   "new_sha": "9815d752f5a9be61d8e95d635ee7e5596439f433bedfe029bd6b8d14135f2213",
+   "bytes": -256
+  }
+ }
+]

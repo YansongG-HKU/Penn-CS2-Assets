@@ -1,0 +1,231 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 4.4672,
+  "charts": 160,
+  "gutter_px": 4,
+  "occupied_height": 985,
+  "texels_min": 8,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 8,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "moved": 0,
+  "minimum_texels": 8,
+  "live": 604759
+ },
+ "cut_sash": {
+  "opaque": 128811,
+  "texels": 386880
+ },
+ "cut_hood": {
+  "opaque": 8016,
+  "texels": 19832
+ },
+ "nearest": 616,
+ "projection": {
+  "chimney": {
+   "samples": 1624,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    1e-05,
+    1e-05
+   ]
+  },
+  "course": {
+   "samples": 4692,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    5e-06,
+    6e-06
+   ]
+  },
+  "dormer": {
+   "samples": 15936,
+   "fallback": 550,
+   "m_p50_90_99": [
+    3e-06,
+    7e-06,
+    0.275506
+   ]
+  },
+  "ground": {
+   "samples": 10626,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    6e-06,
+    6e-06
+   ]
+  },
+  "hood": {
+   "samples": 19832,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.095997,
+    0.102284,
+    0.257901
+   ]
+  },
+  "main": {
+   "samples": 23600,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    3e-06
+   ]
+  },
+  "portal": {
+   "samples": 3516,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    5e-06,
+    5e-06
+   ]
+  },
+  "rake": {
+   "samples": 4884,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    5e-06,
+    7e-06
+   ]
+  },
+  "roof": {
+   "samples": 104000,
+   "fallback": 8,
+   "m_p50_90_99": [
+    3e-06,
+    0.400002,
+    0.400004
+   ]
+  },
+  "sash": {
+   "samples": 386880,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.086,
+    0.086001,
+    0.174157
+   ]
+  },
+  "step": {
+   "samples": 2864,
+   "fallback": 0,
+   "m_p50_90_99": [
+    5e-06,
+    5e-06,
+    6e-06
+   ]
+  },
+  "tower": {
+   "samples": 26305,
+   "fallback": 81,
+   "m_p50_90_99": [
+    1.1e-05,
+    2.5e-05,
+    3.1e-05
+   ]
+  }
+ },
+ "body": {
+  "before": 302,
+  "after": 350,
+  "before_topology": {
+   "open_edges": 12,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 166,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "684a4657402c3d2377bd2a9ed511f8cbcafa43f66ea757eb9b86dbb539295aa6",
+  "after_sha": "4c408f2b350c0ecc4a369ba545afa1a80cfb5cae6b43a6c946608fad6bd192e3",
+  "delta_bytes": 224
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "36bbad1957dcd44737a3cb8e4517d82a31bd44ed3d2c0dbda3a8a0c1ec8667d8",
+   "bytes": 508089,
+   "delta": -644938
+  },
+  "ControlMask": {
+   "sha": "7bd30f193115c557eee33cabd9b6ff39e1e1378c5d71602bc5ee5a201f52d303",
+   "bytes": 16543,
+   "delta": -15595
+  },
+  "MaskMap": {
+   "sha": "5654a7c2eb3c3092fef16755585fbaaf7ece7f8b763eacc72c3d78803cba5bf5",
+   "bytes": 14328,
+   "delta": -26554
+  },
+  "Normal": {
+   "sha": "904befbf0b8c4d5e85206ef982c69caf287cf7812e8ccc56a4f9740d54a1a55d",
+   "bytes": 49849,
+   "delta": -667319
+  },
+  "Emissive": {
+   "sha": "4ebc61fc7a94340e185484f82fa549522aaaa187a7300f68cf90ac4b0111b9d0",
+   "bytes": 11034,
+   "delta": 4538
+  }
+ },
+ "win": {
+  "before": 252,
+  "after": 214,
+  "before_topology": {
+   "open_edges": 466,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 428,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "a41cc0c67f2a07f7900405fa96e6b7d75105ee03a103dcf0d75d5d3e202a1805",
+  "after_sha": "97daa4bf8f9341b387f52fcec0533d06757f4fdf96abe715bfb819756433408d",
+  "delta_bytes": -2192
+ }
+}
