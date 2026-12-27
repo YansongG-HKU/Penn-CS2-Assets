@@ -1,0 +1,129 @@
+{
+ "asset": "Penn/HillCollegeHouse",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 110,
+   "marks": [
+    {
+     "start_face": 36006,
+     "count": 12,
+     "low": [
+      -2.64,
+      -22.25,
+      0.97
+     ],
+     "high": [
+      -2.5,
+      -18.55,
+      1.055
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 0.97,
+     "matching_at_lower_z": [],
+     "span_m": 3.7
+    },
+    {
+     "start_face": 36066,
+     "count": 12,
+     "low": [
+      2.5,
+      -22.25,
+      0.97
+     ],
+     "high": [
+      2.64,
+      -18.55,
+      1.055
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 0.97,
+     "matching_at_lower_z": [],
+     "span_m": 3.7
+    }
+   ]
+  },
+  {
+   "candidates": 110,
+   "marks": [
+    {
+     "start_face": 22950,
+     "count": 12,
+     "low": [
+      -2.64,
+      -22.25,
+      0.97
+     ],
+     "high": [
+      -2.5,
+      -18.55,
+      1.055
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 0.97,
+     "matching_at_lower_z": [],
+     "span_m": 3.7
+    },
+    {
+     "start_face": 23010,
+     "count": 12,
+     "low": [
+      2.5,
+      -22.25,
+      0.97
+     ],
+     "high": [
+      2.64,
+      -18.55,
+      1.055
+     ],
+     "fraction_open_24cm": 0.9459,
+     "median_below_m": 0.97,
+     "matching_at_lower_z": [],
+     "span_m": 3.7
+    }
+   ]
+  },
+  {
+   "candidates": 4,
+   "marks": [
+    {
+     "start_face": 84,
+     "count": 12,
+     "low": [
+      -2.64,
+      -22.25,
+      0.97
+     ],
+     "high": [
+      -2.5,
+      -18.55,
+      1.055
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.97,
+     "matching_at_lower_z": [],
+     "span_m": 3.7
+    },
+    {
+     "start_face": 96,
+     "count": 12,
+     "low": [
+      2.5,
+      -22.25,
+      0.97
+     ],
+     "high": [
+      2.64,
+      -18.55,
+      1.055
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.97,
+     "matching_at_lower_z": [],
+     "span_m": 3.7
+    }
+   ]
+  }
+ ]
+}
