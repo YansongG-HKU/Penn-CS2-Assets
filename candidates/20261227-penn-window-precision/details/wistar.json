@@ -1,0 +1,383 @@
+{
+ "0": {
+  "before": {
+   "n": 2978,
+   "risky": 21,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 9.4e-11,
+    "min_area": 1.2870744470205874e-09
+   },
+   "simulated": {
+    "zero": 21,
+    "small": 21,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   },
+   "coincident": 0
+  },
+  "after": {
+   "n": 2978,
+   "risky": 0,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6315244145157612e-09
+   },
+   "simulated": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.980232238769536e-08
+   },
+   "coincident": 0
+  },
+  "raw": {
+   "triangles": 2978,
+   "native_quads": 0,
+   "half": 0,
+   "zero_area": 0,
+   "Normals": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "from_and_to_near": [
+   {
+    "samples": 11912,
+    "area_m2": 2065.0296,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 11912,
+    "area_m2": 2065.0296,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   }
+  ],
+  "before_support": {
+   "stations": 196548,
+   "first_outward": 15297,
+   "outward_lt_0_7m": 14,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 90.4484,
+   "backing_distance_m_p0_p50_p100": [
+    0.00499,
+    0.005,
+    0.005007
+   ]
+  },
+  "support": {
+   "stations": 196548,
+   "first_outward": 15297,
+   "outward_lt_0_7m": 14,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 90.4484,
+   "backing_distance_m_p0_p50_p100": [
+    0.00499,
+    0.005,
+    0.005007
+   ]
+  },
+  "nearby_obstruction": {
+   "facing_faces": [
+    1196,
+    1197
+   ],
+   "distance_m": [
+    0.18423,
+    0.19574
+   ],
+   "note": "Existing projecting edge at x=37.32 m, z=6.50..6.69 m. No pane contacts the edge."
+  },
+  "registered_panels": 1186,
+  "rigid_error_m": 0.0,
+  "displacement_m": [
+   0.0,
+   0.0
+  ],
+  "dot_min": 1.0,
+  "topology": {
+   "open_edges": 5354,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  }
+ },
+ "1": {
+  "before": {
+   "n": 2978,
+   "risky": 21,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 9.4e-11,
+    "min_area": 1.2870744470205874e-09
+   },
+   "simulated": {
+    "zero": 21,
+    "small": 21,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 0.0
+   },
+   "coincident": 0
+  },
+  "after": {
+   "n": 2978,
+   "risky": 0,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6315244145157612e-09
+   },
+   "simulated": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.980232238769536e-08
+   },
+   "coincident": 0
+  },
+  "raw": {
+   "triangles": 2978,
+   "native_quads": 0,
+   "half": 0,
+   "zero_area": 0,
+   "Normals": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "from_and_to_near": [
+   {
+    "samples": 11912,
+    "area_m2": 2065.0296,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   {
+    "samples": 11912,
+    "area_m2": 2065.0296,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   }
+  ],
+  "before_support": {
+   "stations": 196548,
+   "first_outward": 15297,
+   "outward_lt_0_7m": 14,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 90.4484,
+   "backing_distance_m_p0_p50_p100": [
+    0.00499,
+    0.005,
+    0.005007
+   ]
+  },
+  "support": {
+   "stations": 196548,
+   "first_outward": 15297,
+   "outward_lt_0_7m": 14,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 90.4484,
+   "backing_distance_m_p0_p50_p100": [
+    0.00499,
+    0.005,
+    0.005007
+   ]
+  },
+  "nearby_obstruction": {
+   "facing_faces": [
+    1196,
+    1197
+   ],
+   "distance_m": [
+    0.18423,
+    0.19574
+   ],
+   "note": "Existing projecting edge at x=37.32 m, z=6.50..6.69 m. No pane contacts the edge."
+  },
+  "registered_panels": 1186,
+  "rigid_error_m": 0.0,
+  "displacement_m": [
+   0.0,
+   0.0
+  ],
+  "dot_min": 1.0,
+  "topology": {
+   "open_edges": 5354,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  }
+ },
+ "2": {
+  "before": {
+   "n": 3635,
+   "risky": 611,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 550,
+    "intersections": 0,
+    "max_overlap": 4.6e-11,
+    "min_area": 5.4496851475960206e-11
+   },
+   "simulated": {
+    "zero": 594,
+    "small": 608,
+    "intersections": 15,
+    "max_overlap": 4.177024e-06,
+    "min_area": 0.0
+   },
+   "coincident": 0
+  },
+  "after": {
+   "n": 2978,
+   "risky": 0,
+   "cells": 0,
+   "actual": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.6315244145157612e-09
+   },
+   "simulated": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 2.980232238769536e-08
+   },
+   "coincident": 0
+  },
+  "raw": {
+   "triangles": 2978,
+   "native_quads": 0,
+   "half": 0,
+   "zero_area": 0,
+   "Normals": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "from_and_to_near": [
+   {
+    "samples": 11912,
+    "area_m2": 2065.0296,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.013
+   },
+   {
+    "samples": 11912,
+    "area_m2": 2065.0296,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.013
+   }
+  ],
+  "before_support": {
+   "stations": 239910,
+   "first_outward": 19943,
+   "outward_lt_0_7m": 102,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 90.3842,
+   "backing_distance_m_p0_p50_p100": [
+    0.017983,
+    0.018,
+    0.033122
+   ]
+  },
+  "support": {
+   "stations": 196548,
+   "first_outward": 15297,
+   "outward_lt_0_7m": 14,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 90.4484,
+   "backing_distance_m_p0_p50_p100": [
+    0.017989,
+    0.018,
+    0.018007
+   ]
+  },
+  "nearby_obstruction": {
+   "facing_faces": [
+    1196,
+    1197
+   ],
+   "distance_m": [
+    0.171229,
+    0.182738
+   ],
+   "note": "Existing projecting edge at x=37.32 m, z=6.50..6.69 m. No pane contacts the edge."
+  },
+  "registered_panels": 1186,
+  "rigid_error_m": 1.907e-06,
+  "displacement_m": [
+   0.01299788,
+   0.01300153
+  ],
+  "dot_min": 1.0,
+  "topology": {
+   "open_edges": 5353,
+   "multiple_owners": 1,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 1
+  }
+ }
+}
