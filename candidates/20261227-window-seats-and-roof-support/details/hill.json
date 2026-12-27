@@ -1,0 +1,320 @@
+{
+ "assembly": [
+  {
+   "level": 0,
+   "paired_assemblies": 270,
+   "unchanged_uv": true,
+   "old_body_shells": 271,
+   "body_shells": 1,
+   "prior": {
+    "samples": 26730,
+    "clear_range_m": [
+     0.379993,
+     0.380003
+    ]
+   },
+   "current": {
+    "samples": 26730,
+    "clear_range_m": [
+     0.017994,
+     0.018004
+    ]
+   },
+   "wall_separated": {
+    "samples": 2160,
+    "total_m2": 889.92,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 889.92
+   },
+   "prior_to_backs": {
+    "samples": 2160,
+    "total_m2": 889.92,
+    "no_match_m2": 3.3637,
+    "deeper_than_20cm_m2": 570.2475,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 316.3087,
+    "near_backing_within_5cm_m2": 0.0
+   },
+   "window_to_backs": {
+    "samples": 2160,
+    "total_m2": 889.92,
+    "no_match_m2": 3.3637,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 316.3087,
+    "near_backing_within_5cm_m2": 570.2475
+   },
+   "projection_to_far": {
+    "samples": 2160,
+    "area_m2": 889.92,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   }
+  },
+  {
+   "level": 1,
+   "paired_assemblies": 270,
+   "unchanged_uv": true,
+   "old_body_shells": 271,
+   "body_shells": 1,
+   "prior": {
+    "samples": 26730,
+    "clear_range_m": [
+     0.379993,
+     0.380003
+    ]
+   },
+   "current": {
+    "samples": 26730,
+    "clear_range_m": [
+     0.017994,
+     0.018004
+    ]
+   },
+   "wall_separated": {
+    "samples": 2160,
+    "total_m2": 889.92,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 889.92
+   },
+   "prior_to_backs": {
+    "samples": 2160,
+    "total_m2": 889.92,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 889.92,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 0.0
+   },
+   "window_to_backs": {
+    "samples": 2160,
+    "total_m2": 889.92,
+    "no_match_m2": 0.0,
+    "deeper_than_20cm_m2": 0.0,
+    "coplanar_within_1mm_m2": 0.0,
+    "behind_by_1cm_m2": 0.0,
+    "near_backing_within_5cm_m2": 889.92
+   },
+   "projection_to_far": {
+    "samples": 2160,
+    "area_m2": 889.92,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   }
+  }
+ ],
+ "entrance_roof_and_moat": [
+  {
+   "bridge_and_banks": {
+    "n": 1955,
+    "interval_m": [
+     2e-06,
+     2e-06
+    ],
+    "max_abs_error_m": 2e-06
+   },
+   "trough": {
+    "n": 120,
+    "interval_m": [
+     -0.619998,
+     -0.619998
+    ],
+    "max_abs_error_m": 1.6e-06
+   },
+   "solid_door": {
+    "n": 16,
+    "interval_m": [
+     -18.402001,
+     -18.402001
+    ],
+    "max_abs_error_m": 1.2e-06
+   },
+   "deck": {
+    "n": 243,
+    "interval_m": [
+     3.6,
+     3.6
+    ],
+    "max_abs_error_m": 4e-07
+   },
+   "roof": {
+    "n": 20,
+    "interval_m": [
+     22.95,
+     22.950002
+    ],
+    "max_abs_error_m": 1.7e-06
+   },
+   "points": 62,
+   "highest_m": 23.950003,
+   "tip_samples_z_m": [
+    23.949999,
+    23.950003
+   ],
+   "metal_roof_support": {
+    "n": 62,
+    "interval_m": [
+     22.949998,
+     22.950002
+    ],
+    "max_abs_error_m": 1.9e-06
+   },
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 570,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  {
+   "bridge_and_banks": {
+    "n": 1955,
+    "interval_m": [
+     2e-06,
+     2e-06
+    ],
+    "max_abs_error_m": 2e-06
+   },
+   "trough": {
+    "n": 120,
+    "interval_m": [
+     -0.619998,
+     -0.619998
+    ],
+    "max_abs_error_m": 1.6e-06
+   },
+   "solid_door": {
+    "n": 16,
+    "interval_m": [
+     -18.402001,
+     -18.402001
+    ],
+    "max_abs_error_m": 1.2e-06
+   },
+   "deck": {
+    "n": 243,
+    "interval_m": [
+     3.6,
+     3.6
+    ],
+    "max_abs_error_m": 4e-07
+   },
+   "roof": {
+    "n": 20,
+    "interval_m": [
+     22.95,
+     22.950002
+    ],
+    "max_abs_error_m": 1.7e-06
+   },
+   "points": 62,
+   "highest_m": 23.950003,
+   "tip_samples_z_m": [
+    23.949999,
+    23.950003
+   ],
+   "metal_roof_support": {
+    "n": 62,
+    "interval_m": [
+     22.949998,
+     22.950002
+    ],
+    "max_abs_error_m": 1.9e-06
+   },
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 570,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  {
+   "bridge_and_banks": {
+    "n": 1955,
+    "interval_m": [
+     2e-06,
+     2e-06
+    ],
+    "max_abs_error_m": 2e-06
+   },
+   "trough": {
+    "n": 120,
+    "interval_m": [
+     -0.619998,
+     -0.619998
+    ],
+    "max_abs_error_m": 1.6e-06
+   },
+   "solid_door": {
+    "n": 16,
+    "interval_m": [
+     -18.402001,
+     -18.402001
+    ],
+    "max_abs_error_m": 1.2e-06
+   },
+   "deck": {
+    "n": 243,
+    "interval_m": [
+     3.599998,
+     3.6
+    ],
+    "max_abs_error_m": 1.5e-06
+   },
+   "roof": {
+    "n": 20,
+    "interval_m": [
+     22.95,
+     22.950002
+    ],
+    "max_abs_error_m": 1.7e-06
+   },
+   "points": 62,
+   "highest_m": 23.950003,
+   "tip_samples_z_m": [
+    23.949999,
+    23.950003
+   ],
+   "metal_roof_support": {
+    "n": 62,
+    "interval_m": [
+     22.949998,
+     22.950002
+    ],
+    "max_abs_error_m": 2e-06
+   },
+   "topology": {
+    "open_edges": 210,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "roof_shell_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "buried_edges_by_z": {
+    "22.94": 186,
+    "0.983": 24
+   }
+  }
+ ]
+}
