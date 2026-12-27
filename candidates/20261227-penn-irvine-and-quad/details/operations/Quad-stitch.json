@@ -1,0 +1,100 @@
+{
+ "0": {
+  "before": {
+   "topo": {
+    "open_edges": 856,
+    "multiple_owners": 202,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "facing": 2,
+   "area": 2e-06,
+   "triangles": 12824
+  },
+  "after": {
+   "topo": {
+    "open_edges": 560,
+    "multiple_owners": 206,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "facing": 0,
+   "area": 0.0,
+   "triangles": 13025
+  },
+  "record": {
+   "before": 12824,
+   "after": 13025,
+   "removed": 129,
+   "added": 330,
+   "before_topology": {
+    "open_edges": 856,
+    "multiple_owners": 202,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 560,
+    "multiple_owners": 206,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "f757ed5fb0da0eef441331562d29271148987f6ec99ab35dd271b842d23e7260",
+   "after_sha": "32c75e6a749243aac504fd0d58a10088ab87e2d25ff943dac2416dad9c683092",
+   "delta_bytes": 20208
+  }
+ },
+ "1": {
+  "before": {
+   "topo": {
+    "open_edges": 826,
+    "multiple_owners": 202,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "facing": 2,
+   "area": 2e-06,
+   "triangles": 10496
+  },
+  "after": {
+   "topo": {
+    "open_edges": 530,
+    "multiple_owners": 206,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "facing": 0,
+   "area": 0.0,
+   "triangles": 10697
+  },
+  "record": {
+   "before": 10496,
+   "after": 10697,
+   "removed": 129,
+   "added": 330,
+   "before_topology": {
+    "open_edges": 826,
+    "multiple_owners": 202,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 530,
+    "multiple_owners": 206,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "85fd653e0f33b2c318f1f8f422e53b1151da9f649ce359cb5f77e0302e4684ac",
+   "after_sha": "6c6e50b2a31c8ed4e1915116c0c054b7481737678e7b108b1a39757eb780addf",
+   "delta_bytes": 19808
+  }
+ }
+}
