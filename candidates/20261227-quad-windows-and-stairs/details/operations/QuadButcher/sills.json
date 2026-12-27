@@ -1,0 +1,191 @@
+[
+ {
+  "detached": 0,
+  "pairs": 0,
+  "exposed": 0,
+  "crossings": 0,
+  "samples": {
+   "stations": 17316,
+   "first_outward": 3243,
+   "outward_lt_0_7m": 3243,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 63.1851,
+   "backing_distance_m_p0_p50_p100": [
+    0.017996,
+    0.018,
+    0.018003
+   ]
+  },
+  "first": [],
+  "removed_same_plane_or_buried_m2": {
+   "under_eaves": 504.09999,
+   "plinth_in_full_wall": 504.09999,
+   "dormer_in_band": 56.208,
+   "step_rear": 5.28,
+   "covered_lower_step": 11.88,
+   "rake_trim": 0.78,
+   "gable_return": 52.64001,
+   "rake_partition": 0.56,
+   "quoin_back": 37.20002,
+   "door_interiors": 12.136,
+   "door_soffit": 0.46,
+   "buried_trim_back": 260.48139,
+   "jamb_joint": 38.13881,
+   "clear_sill": 3.7296,
+   "muntin_end": 2.78833,
+   "rail_end": 1.0656
+  },
+  "body": {
+   "old": 15142,
+   "new": 10688,
+   "touch": 8894,
+   "removed": 4718,
+   "topology_before": {
+    "open_edges": 0,
+    "multiple_owners": 290,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 7550,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "357de407bde11b49ddfecc78ae196cffcaafcf83bd618771b249f0273dc13efe",
+   "new_sha": "0fb2f93000c6becc39bfdd2f74175ab8bec72e398efee6a1522ff630255d15c1",
+   "bytes": -32784
+  },
+  "pane": {
+   "old": 222,
+   "new": 222,
+   "touch": 222,
+   "removed": 0,
+   "topology_before": {
+    "open_edges": 444,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 444,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "2b9991c042b1d256e3f16dde1ab3ed9bfee30b3061bbe3f7ceb6dcf0324000c3",
+   "new_sha": "4101bb2791746333c41aeaa7295cd7670a006ddd605b2760e586b54f07e7a9ac",
+   "bytes": -432
+  },
+  "actions": {
+   "frame": 111,
+   "bars": 333,
+   "rail": 111,
+   "sill": 111,
+   "lintel": 111,
+   "cap": 111,
+   "dormers": 8,
+   "entry": 8
+  }
+ },
+ {
+  "detached": 0,
+  "pairs": 0,
+  "exposed": 0,
+  "crossings": 0,
+  "samples": {
+   "stations": 17316,
+   "first_outward": 3243,
+   "outward_lt_0_7m": 3243,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 63.1851,
+   "backing_distance_m_p0_p50_p100": [
+    0.017996,
+    0.018,
+    0.018003
+   ]
+  },
+  "first": [],
+  "removed_same_plane_or_buried_m2": {
+   "under_eaves": 504.09999,
+   "plinth_in_full_wall": 504.09999,
+   "dormer_in_band": 56.208,
+   "step_rear": 5.28,
+   "covered_lower_step": 11.88,
+   "rake_trim": 0.78,
+   "gable_return": 52.64001,
+   "rake_partition": 0.56,
+   "quoin_back": 37.20002,
+   "door_interiors": 12.136,
+   "door_soffit": 0.46,
+   "buried_trim_back": 260.48139,
+   "jamb_joint": 38.13881,
+   "clear_sill": 3.7296,
+   "muntin_end": 1.35865
+  },
+  "body": {
+   "old": 11074,
+   "new": 8618,
+   "touch": 6158,
+   "removed": 3386,
+   "topology_before": {
+    "open_edges": 0,
+    "multiple_owners": 290,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 6218,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "296b5c053c71536006dbf0bfd8dcd4486ae836a17d22c8d199aaa62f62594aa6",
+   "new_sha": "388e6b3bc96977f2171420c12ea96b7e3fba588213381963fc8c0d6b60bf70f6",
+   "bytes": -17200
+  },
+  "pane": {
+   "old": 222,
+   "new": 222,
+   "touch": 222,
+   "removed": 0,
+   "topology_before": {
+    "open_edges": 444,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 444,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "00a37416b9edcdeed930d3881878abea4f1219671ae1625bd4f4e85c1ee8075e",
+   "new_sha": "c759b19f442d7c6711f33a93cee47ac96b21abecbf11fc24af7c698c280bdf60",
+   "bytes": -448
+  },
+  "actions": {
+   "frame": 111,
+   "bars": 111,
+   "sill": 111,
+   "lintel": 111,
+   "cap": 111,
+   "dormers": 8,
+   "entry": 2,
+   "muntin_strips": 333
+  }
+ }
+]
