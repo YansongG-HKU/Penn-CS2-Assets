@@ -1,0 +1,741 @@
+{
+ "base": {
+  "Penn/HillCollegeHouse": {
+   "asset": "Penn/HillCollegeHouse",
+   "stage": "20261227-hill-court-and-north-edge",
+   "base": "NA_HillCollegeHouse_10x6",
+   "ref": {
+    "NA_HillCollegeHouse_10x6.fbx": {
+     "sha": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 871516,
+     "triangles": 36198,
+     "z": [
+      -0.689999,
+      23.950003
+     ],
+     "images": [
+      "NA_HillCollegeHouse_10x6_BaseColor.png",
+      "NA_HillCollegeHouse_10x6_Emissive.png",
+      "NA_HillCollegeHouse_10x6_Normal.png"
+     ],
+     "uv_sha": "a9f77328d115f63e2bc05e6e549e132aaf25373d6613417012201301c97d707c",
+     "uv_half_zero": 0
+    },
+    "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+     "sha": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 549612,
+     "triangles": 23886,
+     "z": [
+      -0.689999,
+      23.950003
+     ],
+     "images": [
+      "NA_HillCollegeHouse_10x6_BaseColor.png",
+      "NA_HillCollegeHouse_10x6_Emissive.png",
+      "NA_HillCollegeHouse_10x6_Normal.png"
+     ],
+     "uv_sha": "fa322a87e5c99952e47e8b51edfed74ceecc7cd7938416cfee2a3b098268f516",
+     "uv_half_zero": 0
+    },
+    "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+     "sha": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 32156,
+     "triangles": 500,
+     "z": [
+      -0.689999,
+      23.950003
+     ],
+     "images": [
+      "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+      "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+      "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+     ],
+     "uv_sha": "3ecc26c0c75288e0d73ecdd152525d9244b7ece12bbc3f5af1db2f619cc3499c",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d"
+  },
+  "Penn/CollegeHall": {
+   "asset": "Penn/CollegeHall",
+   "stage": "20261227-college-green-arches-and-dormers",
+   "base": "NA_CollegeHall_11x7",
+   "ref": {
+    "NA_CollegeHall_11x7.fbx": {
+     "sha": "90412d9bfeac10f4431eab3f71d2a6147ff1ff45ca4fcf9012739f243db10ce0",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1823708,
+     "triangles": 97132,
+     "z": [
+      -0.050007,
+      32.400002
+     ],
+     "images": [
+      "NA_CollegeHall_11x7_BaseColor.png",
+      "NA_CollegeHall_11x7_Emissive.png",
+      "NA_CollegeHall_11x7_Normal.png"
+     ],
+     "uv_sha": "f864e3a87cd95093562328a0154a3ed143164e30e283d614b3d5e649c3389b81",
+     "uv_half_zero": 0
+    },
+    "NA_CollegeHall_11x7_LOD1.fbx": {
+     "sha": "4545196230243ea4d6cefbfb2bc33c27d3caac6a4e0d6d3dfa48a78a566761f7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1254076,
+     "triangles": 66828,
+     "z": [
+      -0.050007,
+      32.400002
+     ],
+     "images": [
+      "NA_CollegeHall_11x7_BaseColor.png",
+      "NA_CollegeHall_11x7_Emissive.png",
+      "NA_CollegeHall_11x7_Normal.png"
+     ],
+     "uv_sha": "f9053b5c573d22636cb39db9758a443c7688fd16dad7a8d9a9397c523be48ff7",
+     "uv_half_zero": 0
+    },
+    "NA_CollegeHall_11x7_LOD2.fbx": {
+     "sha": "f10a151215a01b5d4bc2d0dbdb6d394fab94200369ecd674e5fce6524458d883",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 33884,
+     "triangles": 499,
+     "z": [
+      -0.050005,
+      32.400005
+     ],
+     "images": [
+      "NA_CollegeHall_11x7_LOD2_BaseColor.png",
+      "NA_CollegeHall_11x7_LOD2_Emissive.png",
+      "NA_CollegeHall_11x7_LOD2_Normal.png"
+     ],
+     "uv_sha": "16a1c5f5ca94be5219624eafc248b1e412f9802731050117e69645bd1b92f8bf",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "683c9b65211c6d996dbad6c836f6c96cd51b2fa2aeca3e8c12b0cb31563923f3"
+  },
+  "Penn/PennMuseum": {
+   "asset": "Penn/PennMuseum",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_PennMuseum_21x15",
+   "ref": {
+    "NA_PennMuseum_21x15.fbx": {
+     "sha": "c60ceb075cd7f97e708557c6fdd4bd019d347108ac78c51cded264c514ec6e69",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 128380,
+     "triangles": 5408,
+     "z": [
+      -0.050014,
+      30.999994
+     ],
+     "images": [
+      "NA_PennMuseum_21x15_BaseColor.png",
+      "NA_PennMuseum_21x15_Emissive.png",
+      "NA_PennMuseum_21x15_Normal.png"
+     ],
+     "uv_sha": "873fdbb88326bfd11573e17b06bf819112d49663c92254b784485491ead4e475",
+     "uv_half_zero": 0
+    },
+    "NA_PennMuseum_21x15_LOD1.fbx": {
+     "sha": "4dbd9fc11c0ab0cc0447373d6db3fd4b9bef9ded950adfe80f6545aa9144f67c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 118604,
+     "triangles": 4376,
+     "z": [
+      -0.050014,
+      30.999994
+     ],
+     "images": [
+      "NA_PennMuseum_21x15_BaseColor.png",
+      "NA_PennMuseum_21x15_Emissive.png",
+      "NA_PennMuseum_21x15_Normal.png"
+     ],
+     "uv_sha": "87c33c169e8734c5981343bdccc15083f45884b631deaae2cb3f799c76e62011",
+     "uv_half_zero": 0
+    },
+    "NA_PennMuseum_21x15_LOD2.fbx": {
+     "sha": "f24b5780e4106ce3dd842f09acacda734b0c9e0af16d938d43b53856a5ba64a4",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 43548,
+     "triangles": 500,
+     "z": [
+      -0.050024,
+      30.99999
+     ],
+     "images": [
+      "NA_PennMuseum_21x15_LOD2_BaseColor.png",
+      "NA_PennMuseum_21x15_LOD2_Emissive.png",
+      "NA_PennMuseum_21x15_LOD2_Normal.png"
+     ],
+     "uv_sha": "f1ac2cf1781c771050adc703c903c454ccf928b061f5de2b4a4f6ae890ceca44",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "8ec3d0560ec3850b7257c595537a6eab663b49700aabb53cec45aed1e46e9d73"
+  },
+  "Penn/SteinbergDietrich": {
+   "asset": "Penn/SteinbergDietrich",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_SteinbergDietrich_16x10",
+   "ref": {
+    "NA_SteinbergDietrich_16x10.fbx": {
+     "sha": "c44d0f2b4ef6ae3d8ba443d01088d921008401f099ac2bffe18cc7b7823ae7c2",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 426812,
+     "triangles": 24036,
+     "z": [
+      -0.050003,
+      22.000002
+     ],
+     "images": [
+      "NA_SteinbergDietrich_16x10_BaseColor.png",
+      "NA_SteinbergDietrich_16x10_Emissive.png",
+      "NA_SteinbergDietrich_16x10_Normal.png"
+     ],
+     "uv_sha": "a442e6fc2a2d6a7c90db7fe4c77e4329c5af8be2cd99279d21c7e2baec3aad92",
+     "uv_half_zero": 0
+    },
+    "NA_SteinbergDietrich_16x10_LOD1.fbx": {
+     "sha": "79203867ad21031ba5533cd756e75b400a8b77b184db2f950c0f18aa0b1e8212",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 313244,
+     "triangles": 14028,
+     "z": [
+      -0.050003,
+      22.000002
+     ],
+     "images": [
+      "NA_SteinbergDietrich_16x10_BaseColor.png",
+      "NA_SteinbergDietrich_16x10_Emissive.png",
+      "NA_SteinbergDietrich_16x10_Normal.png"
+     ],
+     "uv_sha": "08ca113252bd2fb8988612b00680af597da467d521df2d950e14b11639982bec",
+     "uv_half_zero": 0
+    },
+    "NA_SteinbergDietrich_16x10_LOD2.fbx": {
+     "sha": "6ac193dd5b044c7366dafe2f46a25e145e7602420d8c89743f7ee6242644da9c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 51244,
+     "triangles": 500,
+     "z": [
+      -0.050016,
+      22.00001
+     ],
+     "images": [
+      "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+      "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+      "NA_SteinbergDietrich_16x10_LOD2_Normal.png"
+     ],
+     "uv_sha": "1219de8c651b0c8e9e7b644d14e16dd59092a560cab5418b0ecd09ad5c8c5195",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "577c556ac886caa0fc950ed43fdab7ba4b1659358041c189d56fdb2ea52a0978"
+  },
+  "Penn/QuadAshhurst": {
+   "asset": "Penn/QuadAshhurst",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadAshhurst_3x3",
+   "ref": {
+    "NA_QuadAshhurst_3x3.fbx": {
+     "sha": "1fe9ad687d261444b207d23f4dd3e23484dcc2e64a9cf1d01c607cd95bb6246a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 301132,
+     "triangles": 7534,
+     "z": [
+      -0.050003,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadAshhurst_3x3_BaseColor.png",
+      "NA_QuadAshhurst_3x3_Emissive.png",
+      "NA_QuadAshhurst_3x3_Normal.png"
+     ],
+     "uv_sha": "44a36a3f6a61c8fbacbed60362f166118452a2b25af6df5673af8e4f5632f843",
+     "uv_half_zero": 0
+    },
+    "NA_QuadAshhurst_3x3_LOD1.fbx": {
+     "sha": "4bc1a808b3b15178c1cf5d454ea2a52c9c433aa82bb87e4d7ec6c950fd5f3806",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 268412,
+     "triangles": 6130,
+     "z": [
+      -0.050003,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadAshhurst_3x3_BaseColor.png",
+      "NA_QuadAshhurst_3x3_Emissive.png",
+      "NA_QuadAshhurst_3x3_Normal.png"
+     ],
+     "uv_sha": "e5e6a4755fdc61a3f8f03682e02b6d051c5e9277319b9b74650a29a91beb5677",
+     "uv_half_zero": 0
+    },
+    "NA_QuadAshhurst_3x3_LOD2.fbx": {
+     "sha": "cfc1261b5ee9fb5399db874081f76119a3076d000b89dd8aaa838b4e1bd2be61",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 30396,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadAshhurst_3x3_LOD2_BaseColor.png",
+      "NA_QuadAshhurst_3x3_LOD2_Emissive.png",
+      "NA_QuadAshhurst_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "0c143914d2d97813a668b5b60a65810cbc78927b71cd9bf9ff6323396423b6b1",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "cf28e6cb4245fdf6a47210568d47447ef8c2811b56dd344198cb30c275650bd6",
+   "section_check": true
+  },
+  "Penn/QuadBaird": {
+   "asset": "Penn/QuadBaird",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBaird_3x3",
+   "ref": {
+    "NA_QuadBaird_3x3.fbx": {
+     "sha": "0c5b84ada8609aaff5ceba5f5cbfecbc0a5724e3d6c989ed0a5eff5b43577b9b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 268796,
+     "triangles": 6936,
+     "z": [
+      -0.050003,
+      23.35
+     ],
+     "images": [
+      "NA_QuadBaird_3x3_BaseColor.png",
+      "NA_QuadBaird_3x3_Emissive.png",
+      "NA_QuadBaird_3x3_Normal.png"
+     ],
+     "uv_sha": "1eecfc65a52832729c596d11ffa003dad7fd292b023194b2c58c93832bf457c3",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaird_3x3_LOD1.fbx": {
+     "sha": "330eb30f4028f7722a5c7d912cec30d37332cd7c4eba477c551519465b15a7ca",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 231052,
+     "triangles": 5658,
+     "z": [
+      -0.050003,
+      23.35
+     ],
+     "images": [
+      "NA_QuadBaird_3x3_BaseColor.png",
+      "NA_QuadBaird_3x3_Emissive.png",
+      "NA_QuadBaird_3x3_Normal.png"
+     ],
+     "uv_sha": "cd81f21233cfce0d445a3d0ba0cacf83125b56a4ab14de968a5a39da64ad1843",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaird_3x3_LOD2.fbx": {
+     "sha": "c16d4e3cebbe3add5e7de226553117b9685a57fdd3315e51b0a613a77744e1dd",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29868,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.35
+     ],
+     "images": [
+      "NA_QuadBaird_3x3_LOD2_BaseColor.png",
+      "NA_QuadBaird_3x3_LOD2_Emissive.png",
+      "NA_QuadBaird_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "ef5544dbf01679985e33a6fa6cc41e644cce2d773d171bd88715e8ae8bd54089",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "ff3c173c3ae7beba80c18b7497eb14fd971a3b0e014dcc41149ba21e7210a5f3",
+   "section_check": true
+  },
+  "Penn/QuadWarwick": {
+   "asset": "Penn/QuadWarwick",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadWarwick_4x3",
+   "ref": {
+    "NA_QuadWarwick_4x3.fbx": {
+     "sha": "b2e3700551ab81e6dde286b114523b8354c4a8314409b58a02912a70f98a1114",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 448108,
+     "triangles": 9808,
+     "z": [
+      -0.050005,
+      22.449999
+     ],
+     "images": [
+      "NA_QuadWarwick_4x3_BaseColor.png",
+      "NA_QuadWarwick_4x3_Emissive.png",
+      "NA_QuadWarwick_4x3_Normal.png"
+     ],
+     "uv_sha": "a469df23ac66b34b420198ecacdb16afa1aec0692365dae254083f526436a494",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWarwick_4x3_LOD1.fbx": {
+     "sha": "e29f553519ddab2fc2b59211da450462cef59fca5d069c9b3d6703ef0bbfa887",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 386700,
+     "triangles": 7918,
+     "z": [
+      -0.050005,
+      22.449999
+     ],
+     "images": [
+      "NA_QuadWarwick_4x3_BaseColor.png",
+      "NA_QuadWarwick_4x3_Emissive.png",
+      "NA_QuadWarwick_4x3_Normal.png"
+     ],
+     "uv_sha": "f29b3cf12f7a187f4347e58b0a55e1108d76d930c686b67e3b2bcc1fc1313786",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWarwick_4x3_LOD2.fbx": {
+     "sha": "b7760fae65289cc9f7479ef0741e10e8edf0b4001560ce1a19dd196b72f6f3e3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29116,
+     "triangles": 366,
+     "z": [
+      -0.050002,
+      22.450001
+     ],
+     "images": [
+      "NA_QuadWarwick_4x3_LOD2_BaseColor.png",
+      "NA_QuadWarwick_4x3_LOD2_Emissive.png",
+      "NA_QuadWarwick_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "ef690b6ffa44ad93647b474ce23718e18cf631c18b722b9c218ae89d1684870b",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "f67784c2c463f5a962a79baea4cf0d344e9400650ce797aa8506d4dea68d9226",
+   "section_check": true
+  },
+  "Penn/QuadMemorialTower": {
+   "asset": "Penn/QuadMemorialTower",
+   "stage": "20261227-quad-corner-and-arcade",
+   "base": "NA_QuadMemorialTowerTrial_3x3",
+   "ref": {
+    "NA_QuadMemorialTowerTrial_3x3.fbx": {
+     "sha": "20e84ea01d1353bb91d5145d2baddc5e5aedf075d7871b325d12d9f1730ca49a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 538140,
+     "triangles": 12985,
+     "z": [
+      -0.050005,
+      41.34
+     ],
+     "images": [
+      "NA_QuadMemorialTowerTrial_3x3_BaseColor.png",
+      "NA_QuadMemorialTowerTrial_3x3_Emissive.png",
+      "NA_QuadMemorialTowerTrial_3x3_Normal.png"
+     ],
+     "uv_sha": "d5f6a871572b1575dfcf185e0e9f9e19caed348ec5e0da63bf349131404a6e9a",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": {
+     "sha": "c95462248348066c4a0ba629cc634c340fd5f443e0845832adcfec398a51c4d7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 496620,
+     "triangles": 11017,
+     "z": [
+      -0.050005,
+      41.34
+     ],
+     "images": [
+      "NA_QuadMemorialTowerTrial_3x3_BaseColor.png",
+      "NA_QuadMemorialTowerTrial_3x3_Emissive.png",
+      "NA_QuadMemorialTowerTrial_3x3_Normal.png"
+     ],
+     "uv_sha": "6e97b0a6e127a1de78f663e983908699e0d5c8dc716ad7cb8304e53d86e2e38e",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": {
+     "sha": "b23e088150a2ff01aabbf9baf39bf73df542b78d757774bed319f81c14c4bae0",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 33868,
+     "triangles": 500,
+     "z": [
+      -0.050002,
+      41.34
+     ],
+     "images": [
+      "NA_QuadMemorialTowerTrial_3x3_LOD2_BaseColor.png",
+      "NA_QuadMemorialTowerTrial_3x3_LOD2_Emissive.png",
+      "NA_QuadMemorialTowerTrial_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "168040ece7fd0f7cb6da188a0cff1d70cdd671fd985387bb755c7d273dc62a0e",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "672cff6f4a547bdfa91547976b2352c3865688844f3e62009069c3e52731c433",
+   "section_check": true
+  },
+  "Penn/ClaudiaCohenHall": {
+   "asset": "Penn/ClaudiaCohenHall",
+   "stage": "20261227-penn-irvine-and-quad",
+   "base": "NA_ClaudiaCohenHall_7x5",
+   "ref": {
+    "NA_ClaudiaCohenHall_7x5.fbx": {
+     "sha": "e6c203c0da23f500fd8db07ee8249574ac3aa83f74652d9362cc8355a05908f7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 535692,
+     "triangles": 18020,
+     "z": [
+      -0.000002,
+      23.000004
+     ],
+     "images": [
+      "NA_ClaudiaCohenHall_7x5_BaseColor.png",
+      "NA_ClaudiaCohenHall_7x5_Emissive.png",
+      "NA_ClaudiaCohenHall_7x5_Normal.png"
+     ],
+     "uv_sha": "b20fa33f102a68acb7ca24b55f136d07b1484f211b3428ac87d03d7b44adbee8",
+     "uv_half_zero": 0
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD1.fbx": {
+     "sha": "b9180f15e1ab812a37eb138f7011232434330e8172d7ed1590f4e270bcc83d1d",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 334876,
+     "triangles": 11404,
+     "z": [
+      -0.000002,
+      23.000004
+     ],
+     "images": [
+      "NA_ClaudiaCohenHall_7x5_BaseColor.png",
+      "NA_ClaudiaCohenHall_7x5_Emissive.png",
+      "NA_ClaudiaCohenHall_7x5_Normal.png"
+     ],
+     "uv_sha": "88a4cb1917f57c015ee72a4ef2a425419acf518321b3d1238d28ae7c27d1b140",
+     "uv_half_zero": 0
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD2.fbx": {
+     "sha": "0c1fef1517fe80c67d3edec4945284e2f0766384ed9243273d45dbe9fe5385f9",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 37420,
+     "triangles": 496,
+     "z": [
+      -0.000002,
+      23.000002
+     ],
+     "images": [
+      "NA_ClaudiaCohenHall_7x5_LOD2_BaseColor.png",
+      "NA_ClaudiaCohenHall_7x5_LOD2_Emissive.png",
+      "NA_ClaudiaCohenHall_7x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "7f731723d9447aa397b9703ebe99660f0eebdc6535da900de8ebeb175fcfaa23",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "3f90529ef2df6692806175d198db0491ed788c0904a991b71116ac87f1775e8b"
+  }
+ },
+ "hill": {
+  "asset": "Penn/HillCollegeHouse",
+  "stage": "20261227-hill-north-curb",
+  "base": "NA_HillCollegeHouse_10x6",
+  "ref": {
+   "NA_HillCollegeHouse_10x6.fbx": {
+    "sha": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+    "version": 7400,
+    "units_cm": 100,
+    "bytes": 871516,
+    "triangles": 36198,
+    "z": [
+     -0.689999,
+     23.950003
+    ],
+    "images": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ],
+    "uv_sha": "a9f77328d115f63e2bc05e6e549e132aaf25373d6613417012201301c97d707c",
+    "uv_half_zero": 0
+   },
+   "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+    "sha": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+    "version": 7400,
+    "units_cm": 100,
+    "bytes": 549612,
+    "triangles": 23886,
+    "z": [
+     -0.689999,
+     23.950003
+    ],
+    "images": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ],
+    "uv_sha": "fa322a87e5c99952e47e8b51edfed74ceecc7cd7938416cfee2a3b098268f516",
+    "uv_half_zero": 0
+   },
+   "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+    "sha": "355794ed28386e76ab38195a41ca003762c59acc23e640ae452909e16c061375",
+    "version": 7400,
+    "units_cm": 100,
+    "bytes": 32012,
+    "triangles": 486,
+    "z": [
+     -0.69,
+     23.950001
+    ],
+    "images": [
+     "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+    ],
+    "uv_sha": "aec6f2d062f24fad3971c0a6b61a6c4461b7b2dfffdd04e02574358c1fe28663",
+    "uv_half_zero": 0
+   }
+  },
+  "alpha": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d"
+ },
+ "all": {
+  "NA_HillCollegeHouse_10x6.fbx": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+  "NA_HillCollegeHouse_10x6_BaseColor.png": "e995755686d80542e79b735ad5c547f7cbb212131006ee4d368577f0b5ef9d3a",
+  "NA_HillCollegeHouse_10x6_ControlMask.png": "19eaf6d862e7f359e459ddd9a98ebc40f0bba96ba947cb4b7c59c83b417c44d9",
+  "NA_HillCollegeHouse_10x6_Emissive.png": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d",
+  "NA_HillCollegeHouse_10x6_LOD1.fbx": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+  "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+  "NA_HillCollegeHouse_10x6_LOD2.fbx": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+  "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d",
+  "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": "3ccee8a02e9092a051711bb041abbb68b5b952a8294a1c5789b2635ffccf53fa",
+  "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": "a0eafc603f9710d21d4842ffe6dd9ef4a5582052b6259cd64129a4ee37e2423c",
+  "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": "0fca567fa4f3b1000fe40684c466a1f6039de6f35bf49aa1dd815ea6ba8ca7aa",
+  "NA_HillCollegeHouse_10x6_LOD2_Normal.png": "88488ff87668257ee503fc3b99d9f444c75a109e947e67d49382e7f501b2b941",
+  "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+  "NA_HillCollegeHouse_10x6_MaskMap.png": "cef52affa02f2211e62bb4bdbf195515c3e99fbacaed6bcf241462dd7654da74",
+  "NA_HillCollegeHouse_10x6_Normal.png": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa",
+  "NA_HillCollegeHouse_10x6_Win.fbx": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+  "settings.json": "639c9bbd9412993f4c5aee5a289529508242ee548ccfa359fe857e407b9e213c"
+ },
+ "winref": {
+  "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+   "version": 7400,
+   "units_cm": 100,
+   "bytes": 27756,
+   "sha": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+   "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97",
+   "z": [
+    4.599996,
+    21.400005
+   ],
+   "uv_half_zero": 0,
+   "triangles": 540
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+   "version": 7400,
+   "units_cm": 100,
+   "bytes": 28236,
+   "sha": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+   "uv_sha": "576b063336da24c67c9d778ab1a515b245799144401aaffe1c309685c29bf839",
+   "z": [
+    4.599996,
+    21.400005
+   ],
+   "uv_half_zero": 0,
+   "triangles": 540
+  },
+  "NA_HillCollegeHouse_10x6_Win.fbx": {
+   "version": 7400,
+   "units_cm": 100,
+   "bytes": 27756,
+   "sha": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+   "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97",
+   "z": [
+    4.599996,
+    21.400005
+   ],
+   "uv_half_zero": 0,
+   "triangles": 540
+  }
+ },
+ "cams": [
+  {
+   "origin": [
+    37.7,
+    23.2,
+    0.045
+   ],
+   "az": 141,
+   "el": 19,
+   "w": 1.26,
+   "W": 452,
+   "H": 218
+  },
+  {
+   "origin": [
+    37.67,
+    23.2,
+    0.045
+   ],
+   "az": 168,
+   "el": 3.6,
+   "w": 0.87,
+   "W": 452,
+   "H": 218
+  },
+  {
+   "origin": [
+    0,
+    -20.1,
+    1.2
+   ],
+   "az": 25,
+   "el": 15,
+   "w": 10.5,
+   "W": 452,
+   "H": 218
+  },
+  {
+   "az": 154,
+   "el": 45,
+   "w": 31,
+   "W": 452,
+   "H": 218,
+   "origin": [
+    -9,
+    -9.5,
+    18
+   ]
+  }
+ ],
+ "results_sha256": "995b5cb3f06075147c3d109563e07e3f03d37520e661409a343b68d34bef79f9",
+ "sources_draft": "100c4dd30545aced3aca10a632e57a29f05e4530",
+ "editor_checks": 0
+}
