@@ -1,0 +1,2747 @@
+{
+ "Penn/ClaudiaCohenHall": {
+  "source": "20261227-penn-irvine-and-quad",
+  "record": {
+   "path": "candidates/20261227-penn-irvine-and-quad/records/ClaudiaCohenHall.json",
+   "sha": "ca237de4c4d918440e231808bbc5323b449f599f",
+   "size": 48447
+  },
+  "files": {
+   "NA_ClaudiaCohenHall_7x5.fbx": "e6c203c0da23f500fd8db07ee8249574ac3aa83f74652d9362cc8355a05908f7",
+   "NA_ClaudiaCohenHall_7x5_LOD1.fbx": "b9180f15e1ab812a37eb138f7011232434330e8172d7ed1590f4e270bcc83d1d",
+   "NA_ClaudiaCohenHall_7x5_LOD1_Win.fbx": "0d863a34fb326525104b019806ae8e19b030504287ff6b5d0625ea2ec33cd2a7",
+   "NA_ClaudiaCohenHall_7x5_LOD2.fbx": "0c1fef1517fe80c67d3edec4945284e2f0766384ed9243273d45dbe9fe5385f9",
+   "NA_ClaudiaCohenHall_7x5_LOD2_Win.fbx": "24e8fb07e609cd458bfe1e3903593e48414a4f744626e1811570ffb0a06172ca",
+   "NA_ClaudiaCohenHall_7x5_Win.fbx": "6321efe8f729e264f23d2115503f931b64e1389f09d8544cf1a53ddc93a2758a"
+  },
+  "grade": {
+   "path": "candidates/20261227-penn-irvine-and-quad/details/ClaudiaCohenHall-grade.json",
+   "blob": "59c305e1a33329c0f08b9eba0da712a2509fec4e",
+   "report": {
+    "asset": "Penn/ClaudiaCohenHall",
+    "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+    "grid_step_m": 0.058995,
+    "body_bounds_m": [
+     [
+      [
+       -22.3,
+       -19.949,
+       0
+      ],
+      [
+       22.3,
+       14.3,
+       23
+      ]
+     ],
+     [
+      [
+       -22.3,
+       -19.949,
+       0
+      ],
+      [
+       22.3,
+       14.3,
+       23
+      ]
+     ],
+     [
+      [
+       -22.2,
+       -19.949,
+       0
+      ],
+      [
+       22.2,
+       14.2,
+       23
+      ]
+     ]
+    ],
+    "near_mid": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0.014,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 1006,
+        "profile_length_m": 173.7662,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         7.3641,
+         -17.0363
+        ]
+       },
+       "target_to_source": {
+        "probes": 1006,
+        "profile_length_m": 173.7662,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         7.3641,
+         -17.0363
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 1129,
+        "profile_length_m": 188.5752,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -7.8744,
+         -16.3346
+        ]
+       },
+       "target_to_source": {
+        "probes": 1129,
+        "profile_length_m": 188.5752,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -7.8744,
+         -16.3346
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 1286,
+        "profile_length_m": 211.2019,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.0568,
+         -16.2714
+        ]
+       },
+       "target_to_source": {
+        "probes": 1286,
+        "profile_length_m": 211.2019,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.0568,
+         -16.2714
+        ]
+       }
+      }
+     ]
+    },
+    "mid_far": {
+     "all_bottom_gt5cm_m2": 0.097,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0.097,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 7.295,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 1006,
+        "profile_length_m": 173.7662,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -7.795,
+         -16.4623
+        ]
+       },
+       "target_to_source": {
+        "probes": 1006,
+        "profile_length_m": 173.7662,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.0027,
+         -16.1856
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 1129,
+        "profile_length_m": 188.5752,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.19405,
+        "xy": [
+         0.0019,
+         -19.9122
+        ]
+       },
+       "target_to_source": {
+        "probes": 989,
+        "profile_length_m": 173.3225,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -7.5837,
+         -16.7437
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 1286,
+        "profile_length_m": 211.2019,
+        "beyond_25cm_m": 0.93,
+        "beyond_1m_m": 0,
+        "max_m": 0.92685,
+        "xy": [
+         -0.0028,
+         -19.7578
+        ]
+       },
+       "target_to_source": {
+        "probes": 1166,
+        "profile_length_m": 205.448,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -6.7962,
+         -17.5
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "masked": {
+   "path": "candidates/20261227-penn-irvine-and-quad/details/masked/ClaudiaCohenHall.json",
+   "blob": "e6c5ba322173096d0b10653f6011a89a37d2df98",
+   "report": {
+    "fields": [
+     "silhouette_iou",
+     "depth_error_over_1m_m2",
+     "depth_error_p95_m",
+     "depth_error_mean_clipped_to_2m_m"
+    ],
+    "mean": [
+     0.994308,
+     4.505266,
+     0.188973,
+     0.02766
+    ],
+    "worst": [
+     0.986994,
+     11.019757,
+     0.275121,
+     0.039493
+    ]
+   }
+  }
+ },
+ "Penn/QuadAshhurst": {
+  "source": "20261227-quad-windows-and-stairs",
+  "record": {
+   "path": "candidates/20261227-quad-windows-and-stairs/records/QuadAshhurst.json",
+   "sha": "d66fa697d4c84fb319a9eb72f32770690d1395da",
+   "size": 38119
+  },
+  "files": {
+   "NA_QuadAshhurst_3x3.fbx": "1fe9ad687d261444b207d23f4dd3e23484dcc2e64a9cf1d01c607cd95bb6246a",
+   "NA_QuadAshhurst_3x3_LOD1.fbx": "4bc1a808b3b15178c1cf5d454ea2a52c9c433aa82bb87e4d7ec6c950fd5f3806",
+   "NA_QuadAshhurst_3x3_LOD1_Win.fbx": "45526d43f0733beb5a8b4aa69c1f5456071aeae94fd921f56605ac18327b11bb",
+   "NA_QuadAshhurst_3x3_LOD2.fbx": "cfc1261b5ee9fb5399db874081f76119a3076d000b89dd8aaa838b4e1bd2be61",
+   "NA_QuadAshhurst_3x3_LOD2_Win.fbx": "19cd4202d52d1c0dc330c6c577e3ace1e7dcdd84d1cedfede914642a041f2f33",
+   "NA_QuadAshhurst_3x3_Win.fbx": "9165253ccdd8d9b7f538d7c0a9ed0c1bffe2b95d967a1b59b8e4e508c63fa51b"
+  },
+  "grade": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/QuadAshhurst-grade.json",
+   "blob": "efe5e950a013772312047934d10165a6513871eb",
+   "report": {
+    "asset": "Penn/QuadAshhurst",
+    "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+    "grid_step_m": 0.031746,
+    "body_bounds_m": [
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       22.5625
+      ]
+     ],
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       22.5625
+      ]
+     ],
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       22.5625
+      ]
+     ]
+    ],
+    "near_mid": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 557,
+        "profile_length_m": 97.8,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -11.15,
+         6.4651
+        ]
+       },
+       "target_to_source": {
+        "probes": 557,
+        "profile_length_m": 97.8,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -11.15,
+         6.4651
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 496,
+        "profile_length_m": 87.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -11.15,
+         -1.2793
+        ]
+       },
+       "target_to_source": {
+        "probes": 496,
+        "profile_length_m": 87.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -11.15,
+         -1.2793
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 809,
+        "profile_length_m": 119.16,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.045,
+        "xy": [
+         0.633,
+         -7.275
+        ]
+       },
+       "target_to_source": {
+        "probes": 733,
+        "profile_length_m": 113.768,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -11.15,
+         -7.201
+        ]
+       }
+      }
+     ]
+    },
+    "mid_far": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0.947,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 557,
+        "profile_length_m": 97.8,
+        "beyond_25cm_m": 12.6538,
+        "beyond_1m_m": 0,
+        "max_m": 0.9,
+        "xy": [
+         -1.5633,
+         -8.95
+        ]
+       },
+       "target_to_source": {
+        "probes": 886,
+        "profile_length_m": 157,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         -11.236,
+         6.4998
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 496,
+        "profile_length_m": 87.2,
+        "beyond_25cm_m": 5.075,
+        "beyond_1m_m": 0,
+        "max_m": 0.814,
+        "xy": [
+         0.4167,
+         -8.05
+        ]
+       },
+       "target_to_source": {
+        "probes": 873,
+        "profile_length_m": 154.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         -11.236,
+         7.09
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 733,
+        "profile_length_m": 113.768,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.042,
+        "xy": [
+         7.92,
+         -7.278
+        ]
+       },
+       "target_to_source": {
+        "probes": 854,
+        "profile_length_m": 150.44,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         11.236,
+         5.9912
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "masked": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/masked/QuadAshhurst.json",
+   "blob": "b798f0d3d8c5195b1cb73019ded458fdd84d545a",
+   "report": {
+    "fields": [
+     "silhouette_iou",
+     "depth_error_over_1m_m2",
+     "depth_error_p95_m",
+     "depth_error_mean_clipped_to_2m_m"
+    ],
+    "mean": [
+     0.997457,
+     1.627686,
+     0.105097,
+     0.023652
+    ],
+    "worst": [
+     0.984803,
+     7.137341,
+     0.173233,
+     0.036867
+    ]
+   }
+  },
+  "steps": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/steps/QuadAshhurst.json",
+   "blob": "cf59d877bed15fb5faa8f4c87219e9eb3a236000",
+   "report": [
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.6000018,
+         0.6000019
+        ],
+        "max_abs_error_m": 0.0000019
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000019,
+         0.4000022
+        ],
+        "max_abs_error_m": 0.0000022
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000021,
+         0.2000023
+        ],
+        "max_abs_error_m": 0.0000023
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000023,
+         0.0000029
+        ],
+        "max_abs_error_m": 0.0000029
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000018,
+         0.6000018
+        ],
+        "max_abs_error_m": 0.0000018
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500028,
+        -0.0499971
+       ],
+       "max_abs_error_m": 0.0000029
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079999,
+        0.125001
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.9124959,
+         19.9124959
+        ],
+        "max_abs_error_m": 0.0000041
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.9124971,
+         19.9124971
+        ],
+        "max_abs_error_m": 0.0000029
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.6624964,
+         19.6624964
+        ],
+        "max_abs_error_m": 0.0000036
+       }
+      ],
+      "chimney": {
+       "samples": 4,
+       "min_max_m": [
+        22.5624996,
+        22.5624996
+       ],
+       "max_abs_error_m": 4e-7
+      },
+      "dormer": {
+       "count": 4,
+       "cut_clearance_m": [
+        0.017955,
+        0.017956
+       ]
+      }
+     }
+    },
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.6000018,
+         0.6000019
+        ],
+        "max_abs_error_m": 0.0000019
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000019,
+         0.4000022
+        ],
+        "max_abs_error_m": 0.0000022
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000021,
+         0.2000023
+        ],
+        "max_abs_error_m": 0.0000023
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000023,
+         0.0000029
+        ],
+        "max_abs_error_m": 0.0000029
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000018,
+         0.6000018
+        ],
+        "max_abs_error_m": 0.0000018
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500028,
+        -0.0499971
+       ],
+       "max_abs_error_m": 0.0000029
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079999,
+        0.08
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.9124959,
+         19.9124959
+        ],
+        "max_abs_error_m": 0.0000041
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.9124971,
+         19.9124971
+        ],
+        "max_abs_error_m": 0.0000029
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.6624964,
+         19.6624964
+        ],
+        "max_abs_error_m": 0.0000036
+       }
+      ],
+      "chimney": {
+       "samples": 4,
+       "min_max_m": [
+        22.5624996,
+        22.5624996
+       ],
+       "max_abs_error_m": 4e-7
+      },
+      "dormer": {
+       "count": 4,
+       "cut_clearance_m": [
+        0.017955,
+        0.017956
+       ]
+      }
+     }
+    },
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.6000013,
+         0.6000013
+        ],
+        "max_abs_error_m": 0.0000013
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000013,
+         0.4000015
+        ],
+        "max_abs_error_m": 0.0000015
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000014,
+         0.2000016
+        ],
+        "max_abs_error_m": 0.0000016
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000016,
+         0.000002
+        ],
+        "max_abs_error_m": 0.000002
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000012,
+         0.6000013
+        ],
+        "max_abs_error_m": 0.0000013
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.050002,
+        -0.049998
+       ],
+       "max_abs_error_m": 0.000002
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079999,
+        0.08
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.9124976,
+         19.9124976
+        ],
+        "max_abs_error_m": 0.0000024
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.9124976,
+         19.9124976
+        ],
+        "max_abs_error_m": 0.0000024
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.6624981,
+         19.6624981
+        ],
+        "max_abs_error_m": 0.0000019
+       }
+      ],
+      "chimney": {
+       "samples": 4,
+       "min_max_m": [
+        22.5624996,
+        22.5624996
+       ],
+       "max_abs_error_m": 4e-7
+      },
+      "dormer": {
+       "count": 4,
+       "cut_clearance_m": [
+        0.017954,
+        0.017956
+       ]
+      }
+     }
+    }
+   ]
+  }
+ },
+ "Penn/QuadBaird": {
+  "source": "20261227-quad-windows-and-stairs",
+  "record": {
+   "path": "candidates/20261227-quad-windows-and-stairs/records/QuadBaird.json",
+   "sha": "bd03e01252ecdc3825b623786cc55c4f77f420f6",
+   "size": 37783
+  },
+  "files": {
+   "NA_QuadBaird_3x3.fbx": "0c5b84ada8609aaff5ceba5f5cbfecbc0a5724e3d6c989ed0a5eff5b43577b9b",
+   "NA_QuadBaird_3x3_LOD1.fbx": "330eb30f4028f7722a5c7d912cec30d37332cd7c4eba477c551519465b15a7ca",
+   "NA_QuadBaird_3x3_LOD1_Win.fbx": "f0990c3b7a9a86d30f0375d5b60e969e72f8fc36c6f645121021c34a4e0429f2",
+   "NA_QuadBaird_3x3_LOD2.fbx": "c16d4e3cebbe3add5e7de226553117b9685a57fdd3315e51b0a613a77744e1dd",
+   "NA_QuadBaird_3x3_LOD2_Win.fbx": "8cf2f5662b10c316ad86dd38289d11c2c324836703ef599e8e995f286fbca907",
+   "NA_QuadBaird_3x3_Win.fbx": "3b8001b94ffcff4f9a03092d6aa2c685b63002f0713695730c0d5f18005082aa"
+  },
+  "grade": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/QuadBaird-grade.json",
+   "blob": "62bf593bf463893aa831ca087607321ee616b7e8",
+   "report": {
+    "asset": "Penn/QuadBaird",
+    "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+    "grid_step_m": 0.031746,
+    "body_bounds_m": [
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       23.35
+      ]
+     ],
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       23.35
+      ]
+     ],
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       23.35
+      ]
+     ]
+    ],
+    "near_mid": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 515,
+        "profile_length_m": 90.8,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.35,
+         7.4273
+        ]
+       },
+       "target_to_source": {
+        "probes": 515,
+        "profile_length_m": 90.8,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.35,
+         7.4273
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 456,
+        "profile_length_m": 80.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.35,
+         -1.4566
+        ]
+       },
+       "target_to_source": {
+        "probes": 456,
+        "profile_length_m": 80.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -8.35,
+         -1.4566
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 738,
+        "profile_length_m": 108.4039,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.045,
+        "xy": [
+         0.633,
+         -8.325
+        ]
+       },
+       "target_to_source": {
+        "probes": 668,
+        "profile_length_m": 103.3359,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         0.3962,
+         -8.2
+        ]
+       }
+      }
+     ]
+    },
+    "mid_far": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0.992,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 515,
+        "profile_length_m": 90.8,
+        "beyond_25cm_m": 12.6538,
+        "beyond_1m_m": 0,
+        "max_m": 0.9,
+        "xy": [
+         -1.5633,
+         -10
+        ]
+       },
+       "target_to_source": {
+        "probes": 806,
+        "profile_length_m": 143,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         8.335,
+         8.286
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 456,
+        "profile_length_m": 80.2,
+        "beyond_25cm_m": 5.075,
+        "beyond_1m_m": 0,
+        "max_m": 0.814,
+        "xy": [
+         0.4167,
+         -9.1
+        ]
+       },
+       "target_to_source": {
+        "probes": 793,
+        "profile_length_m": 140.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         8.2799,
+         8.286
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 668,
+        "profile_length_m": 103.3359,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.042,
+        "xy": [
+         -8.478,
+         -6.62
+        ]
+       },
+       "target_to_source": {
+        "probes": 774,
+        "profile_length_m": 136.44,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         -7.009,
+         8.286
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "masked": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/masked/QuadBaird.json",
+   "blob": "259a820be1d3fcddd4c635743037dd67c9461e26",
+   "report": {
+    "fields": [
+     "silhouette_iou",
+     "depth_error_over_1m_m2",
+     "depth_error_p95_m",
+     "depth_error_mean_clipped_to_2m_m"
+    ],
+    "mean": [
+     0.997128,
+     1.528415,
+     0.10597,
+     0.022466
+    ],
+    "worst": [
+     0.986637,
+     5.510009,
+     0.173234,
+     0.031625
+    ]
+   }
+  },
+  "steps": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/steps/QuadBaird.json",
+   "blob": "308140556ab18a9e8b804dee39f9b581fdb6574d",
+   "report": [
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.600002,
+         0.6000022
+        ],
+        "max_abs_error_m": 0.0000022
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000022,
+         0.4000024
+        ],
+        "max_abs_error_m": 0.0000024
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000024,
+         0.2000026
+        ],
+        "max_abs_error_m": 0.0000026
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000026,
+         0.0000029
+        ],
+        "max_abs_error_m": 0.0000029
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.600002,
+         0.600002
+        ],
+        "max_abs_error_m": 0.000002
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500028,
+        -0.0499971
+       ],
+       "max_abs_error_m": 0.0000029
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079998,
+        0.124999
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.6999959,
+         20.6999959
+        ],
+        "max_abs_error_m": 0.0000041
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.6999967,
+         20.6999967
+        ],
+        "max_abs_error_m": 0.0000033
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.4499959,
+         20.4499959
+        ],
+        "max_abs_error_m": 0.0000041
+       }
+      ],
+      "chimney": {
+       "samples": 2,
+       "min_max_m": [
+        23.35,
+        23.35
+       ],
+       "max_abs_error_m": 0
+      },
+      "dormer": {
+       "count": 4,
+       "cut_clearance_m": [
+        0.017962,
+        0.017963
+       ]
+      }
+     }
+    },
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.600002,
+         0.6000022
+        ],
+        "max_abs_error_m": 0.0000022
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000022,
+         0.4000024
+        ],
+        "max_abs_error_m": 0.0000024
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000024,
+         0.2000026
+        ],
+        "max_abs_error_m": 0.0000026
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000026,
+         0.0000029
+        ],
+        "max_abs_error_m": 0.0000029
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.600002,
+         0.600002
+        ],
+        "max_abs_error_m": 0.000002
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500028,
+        -0.0499971
+       ],
+       "max_abs_error_m": 0.0000029
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079998,
+        0.079999
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.6999959,
+         20.6999959
+        ],
+        "max_abs_error_m": 0.0000041
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.6999967,
+         20.6999967
+        ],
+        "max_abs_error_m": 0.0000033
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.4499959,
+         20.4499959
+        ],
+        "max_abs_error_m": 0.0000041
+       }
+      ],
+      "chimney": {
+       "samples": 2,
+       "min_max_m": [
+        23.35,
+        23.35
+       ],
+       "max_abs_error_m": 0
+      },
+      "dormer": {
+       "count": 4,
+       "cut_clearance_m": [
+        0.017962,
+        0.017963
+       ]
+      }
+     }
+    },
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.6000014,
+         0.6000015
+        ],
+        "max_abs_error_m": 0.0000015
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000015,
+         0.4000016
+        ],
+        "max_abs_error_m": 0.0000016
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000016,
+         0.2000017
+        ],
+        "max_abs_error_m": 0.0000017
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000018,
+         0.000002
+        ],
+        "max_abs_error_m": 0.000002
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000014,
+         0.6000014
+        ],
+        "max_abs_error_m": 0.0000014
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.050002,
+        -0.049998
+       ],
+       "max_abs_error_m": 0.000002
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079999,
+        0.08
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.6999974,
+         20.6999974
+        ],
+        "max_abs_error_m": 0.0000026
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.6999974,
+         20.6999974
+        ],
+        "max_abs_error_m": 0.0000026
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         20.4499976,
+         20.4499976
+        ],
+        "max_abs_error_m": 0.0000024
+       }
+      ],
+      "chimney": {
+       "samples": 2,
+       "min_max_m": [
+        23.35,
+        23.35
+       ],
+       "max_abs_error_m": 0
+      },
+      "dormer": {
+       "count": 4,
+       "cut_clearance_m": [
+        0.017961,
+        0.017964
+       ]
+      }
+     }
+    }
+   ]
+  }
+ },
+ "Penn/QuadMemorialTower": {
+  "source": "20261227-quad-corner-and-arcade",
+  "record": {
+   "path": "candidates/20261227-quad-corner-and-arcade/records/QuadMemorialTower.json",
+   "sha": "edf6b4d379e855070f0a84dfc9b68f26eb2f9005",
+   "size": 54734
+  },
+  "files": {
+   "NA_QuadMemorialTowerTrial_3x3.fbx": "20e84ea01d1353bb91d5145d2baddc5e5aedf075d7871b325d12d9f1730ca49a",
+   "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": "c95462248348066c4a0ba629cc634c340fd5f443e0845832adcfec398a51c4d7",
+   "NA_QuadMemorialTowerTrial_3x3_LOD1_Win.fbx": "28fc1c2a87d93cd11dcc1ccad58cb0e9ab973da0c41294358f8771806c3c74c9",
+   "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": "b23e088150a2ff01aabbf9baf39bf73df542b78d757774bed319f81c14c4bae0",
+   "NA_QuadMemorialTowerTrial_3x3_LOD2_Win.fbx": "79522eb08742cf78efce4a9170074e02a6cead0f3b190747853def54dacfb25c",
+   "NA_QuadMemorialTowerTrial_3x3_Win.fbx": "9d320c14a3e41be8896ce02c44e1b55a426c1476c79e175f3912bf8f91c670d5"
+  },
+  "grade": {
+   "path": "candidates/20261227-quad-corner-and-arcade/details/QuadMemorialTower-grade.json",
+   "blob": "76092770612f24c4721a3622ecf1a79dbd9c1315",
+   "report": {
+    "asset": "Penn/QuadMemorialTower",
+    "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+    "grid_step_m": 0.031746,
+    "body_bounds_m": [
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       41.34
+      ]
+     ],
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       41.34
+      ]
+     ],
+     [
+      [
+       -12,
+       -12,
+       -0.05
+      ],
+      [
+       12,
+       12,
+       41.34
+      ]
+     ]
+    ],
+    "near_mid": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 1121,
+        "profile_length_m": 194.4,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         4.2,
+         -2.4125
+        ]
+       },
+       "target_to_source": {
+        "probes": 1121,
+        "profile_length_m": 194.4,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         4.2,
+         -2.4125
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 1116,
+        "profile_length_m": 194.4,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -2.8039,
+         -10.8
+        ]
+       },
+       "target_to_source": {
+        "probes": 1116,
+        "profile_length_m": 194.4,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -2.8039,
+         -10.8
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 1399,
+        "profile_length_m": 222.396,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.023,
+        "xy": [
+         -9.46,
+         10.645
+        ]
+       },
+       "target_to_source": {
+        "probes": 1363,
+        "profile_length_m": 220.452,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         11.009,
+         10.6
+        ]
+       }
+      }
+     ]
+    },
+    "mid_far": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 4.164,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 1121,
+        "profile_length_m": 194.4,
+        "beyond_25cm_m": 70.331,
+        "beyond_1m_m": 60.2787,
+        "max_m": 4.05703,
+        "xy": [
+         -6.157,
+         0.4
+        ]
+       },
+       "target_to_source": {
+        "probes": 709,
+        "profile_length_m": 121.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         4.1965,
+         -10.8
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 1116,
+        "profile_length_m": 194.4,
+        "beyond_25cm_m": 70.5345,
+        "beyond_1m_m": 60.5323,
+        "max_m": 4.02802,
+        "xy": [
+         6.128,
+         0
+        ]
+       },
+       "target_to_source": {
+        "probes": 700,
+        "profile_length_m": 121.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         4.151,
+         -10.8
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 1363,
+        "profile_length_m": 220.452,
+        "beyond_25cm_m": 71.265,
+        "beyond_1m_m": 60.5822,
+        "max_m": 4.04296,
+        "xy": [
+         6.143,
+         0
+        ]
+       },
+       "target_to_source": {
+        "probes": 784,
+        "profile_length_m": 137.044,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.064,
+        "xy": [
+         -9.7637,
+         10.664
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "masked": {
+   "path": "candidates/20261227-quad-corner-and-arcade/details/masked/QuadMemorialTower.json",
+   "blob": "83a943fc950d3d6c53d799dd7f068e86c8cbfc55",
+   "report": {
+    "fields": [
+     "silhouette_iou",
+     "depth_error_over_1m_m2",
+     "depth_error_p95_m",
+     "depth_error_mean_clipped_to_2m_m"
+    ],
+    "mean": [
+     0.99444,
+     8.980231,
+     0.405576,
+     0.081918
+    ],
+    "worst": [
+     0.982591,
+     18.017152,
+     0.912472,
+     0.113158
+    ]
+   }
+  },
+  "steps": {
+   "path": "candidates/20261227-quad-corner-and-arcade/details/steps/QuadMemorialTower.json",
+   "blob": "d0cb0ae8c43a7939d84b20aea2e80dbd832f7997",
+   "report": [
+    {
+     "disconnected": 0,
+     "survey": null
+    },
+    {
+     "disconnected": 0,
+     "survey": null
+    },
+    {
+     "disconnected": 0,
+     "survey": null
+    }
+   ]
+  }
+ },
+ "Penn/QuadWarwick": {
+  "source": "20261227-quad-windows-and-stairs",
+  "record": {
+   "path": "candidates/20261227-quad-windows-and-stairs/records/QuadWarwick.json",
+   "sha": "4a6456714c07dd0006e0e2509a88a91c548612ff",
+   "size": 44880
+  },
+  "files": {
+   "NA_QuadWarwick_4x3.fbx": "b2e3700551ab81e6dde286b114523b8354c4a8314409b58a02912a70f98a1114",
+   "NA_QuadWarwick_4x3_LOD1.fbx": "e29f553519ddab2fc2b59211da450462cef59fca5d069c9b3d6703ef0bbfa887",
+   "NA_QuadWarwick_4x3_LOD1_Win.fbx": "e2066dac1a5e0369d2ca3b8e7d6de0a19835920e90e9095c9e6a0a3bf27e66fa",
+   "NA_QuadWarwick_4x3_LOD2.fbx": "b7760fae65289cc9f7479ef0741e10e8edf0b4001560ce1a19dd196b72f6f3e3",
+   "NA_QuadWarwick_4x3_LOD2_Win.fbx": "5e1b28d59413a8f15e00cbaeec10f5453fc9dbc2e6d3e3dd6f98020a81596025",
+   "NA_QuadWarwick_4x3_Win.fbx": "63710d2c2178e57a7dc7640050a119fd7c07ac4c825c3cfe52e4ed159677d8a4"
+  },
+  "grade": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/QuadWarwick-grade.json",
+   "blob": "5ad623426fd9547fcf87eddc4260bf9bc3e16fb8",
+   "report": {
+    "asset": "Penn/QuadWarwick",
+    "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+    "grid_step_m": 0.042328,
+    "body_bounds_m": [
+     [
+      [
+       -16,
+       -12,
+       -0.05
+      ],
+      [
+       16,
+       12,
+       22.45
+      ]
+     ],
+     [
+      [
+       -16,
+       -12,
+       -0.05
+      ],
+      [
+       16,
+       12,
+       22.45
+      ]
+     ],
+     [
+      [
+       -16,
+       -12,
+       -0.05
+      ],
+      [
+       16,
+       12,
+       22.45
+      ]
+     ]
+    ],
+    "near_mid": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 637,
+        "profile_length_m": 112.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -15,
+         6.3272
+        ]
+       },
+       "target_to_source": {
+        "probes": 637,
+        "profile_length_m": 112.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -15,
+         6.3272
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 578,
+        "profile_length_m": 102,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -15,
+         -1.255
+        ]
+       },
+       "target_to_source": {
+        "probes": 578,
+        "profile_length_m": 102,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -15,
+         -1.255
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 1005,
+        "profile_length_m": 148.3799,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.045,
+        "xy": [
+         0.633,
+         -7.125
+        ]
+       },
+       "target_to_source": {
+        "probes": 911,
+        "profile_length_m": 142.0159,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -10.87,
+         -7.058
+        ]
+       }
+      }
+     ]
+    },
+    "mid_far": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 1.319,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 637,
+        "profile_length_m": 112.6,
+        "beyond_25cm_m": 12.6538,
+        "beyond_1m_m": 0,
+        "max_m": 0.9,
+        "xy": [
+         -1.5633,
+         -8.8
+        ]
+       },
+       "target_to_source": {
+        "probes": 1050,
+        "profile_length_m": 186.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         -15.086,
+         6.9874
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 578,
+        "profile_length_m": 102,
+        "beyond_25cm_m": 5.075,
+        "beyond_1m_m": 0,
+        "max_m": 0.814,
+        "xy": [
+         0.4166,
+         -7.9
+        ]
+       },
+       "target_to_source": {
+        "probes": 1033,
+        "profile_length_m": 184.2,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         15.086,
+         6.9102
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 911,
+        "profile_length_m": 142.0159,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.042,
+        "xy": [
+         13.67,
+         -7.128
+        ]
+       },
+       "target_to_source": {
+        "probes": 1010,
+        "profile_length_m": 180.04,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.086,
+        "xy": [
+         -15.086,
+         6.0108
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "masked": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/masked/QuadWarwick.json",
+   "blob": "6eccf989774c98f28f59001479c16bb0bf577df8",
+   "report": {
+    "fields": [
+     "silhouette_iou",
+     "depth_error_over_1m_m2",
+     "depth_error_p95_m",
+     "depth_error_mean_clipped_to_2m_m"
+    ],
+    "mean": [
+     0.997188,
+     1.91895,
+     0.11201,
+     0.024655
+    ],
+    "worst": [
+     0.986181,
+     7.617181,
+     0.173239,
+     0.033857
+    ]
+   }
+  },
+  "steps": {
+   "path": "candidates/20261227-quad-windows-and-stairs/details/steps/QuadWarwick.json",
+   "blob": "bfa55b121435a64e7bfc9a790df42a3d0987b751",
+   "report": [
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.600003,
+         0.6000032
+        ],
+        "max_abs_error_m": 0.0000032
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000032,
+         0.4000036
+        ],
+        "max_abs_error_m": 0.0000036
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000035,
+         0.2000039
+        ],
+        "max_abs_error_m": 0.0000039
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000039,
+         0.0000048
+        ],
+        "max_abs_error_m": 0.0000048
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000029,
+         0.600003
+        ],
+        "max_abs_error_m": 0.000003
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500048,
+        -0.0499952
+       ],
+       "max_abs_error_m": 0.0000048
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079998,
+        0.125
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.7999933,
+         19.7999933
+        ],
+        "max_abs_error_m": 0.0000067
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.7999948,
+         19.7999948
+        ],
+        "max_abs_error_m": 0.0000052
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.5499936,
+         19.5499936
+        ],
+        "max_abs_error_m": 0.0000064
+       }
+      ],
+      "chimney": {
+       "samples": 4,
+       "min_max_m": [
+        22.4499985,
+        22.4499985
+       ],
+       "max_abs_error_m": 0.0000015
+      },
+      "dormer": {
+       "count": 6,
+       "cut_clearance_m": [
+        0.017999,
+        0.018002
+       ]
+      }
+     }
+    },
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.600003,
+         0.6000032
+        ],
+        "max_abs_error_m": 0.0000032
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000032,
+         0.4000036
+        ],
+        "max_abs_error_m": 0.0000036
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000035,
+         0.2000039
+        ],
+        "max_abs_error_m": 0.0000039
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000039,
+         0.0000048
+        ],
+        "max_abs_error_m": 0.0000048
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000029,
+         0.600003
+        ],
+        "max_abs_error_m": 0.000003
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500048,
+        -0.0499952
+       ],
+       "max_abs_error_m": 0.0000048
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079998,
+        0.08
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.7999933,
+         19.7999933
+        ],
+        "max_abs_error_m": 0.0000067
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.7999948,
+         19.7999948
+        ],
+        "max_abs_error_m": 0.0000052
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.5499936,
+         19.5499936
+        ],
+        "max_abs_error_m": 0.0000064
+       }
+      ],
+      "chimney": {
+       "samples": 4,
+       "min_max_m": [
+        22.4499985,
+        22.4499985
+       ],
+       "max_abs_error_m": 0.0000015
+      },
+      "dormer": {
+       "count": 6,
+       "cut_clearance_m": [
+        0.017999,
+        0.018002
+       ]
+      }
+     }
+    },
+    {
+     "disconnected": 0,
+     "survey": {
+      "treads": [
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.6000012,
+         0.6000013
+        ],
+        "max_abs_error_m": 0.0000013
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.4000013,
+         0.4000014
+        ],
+        "max_abs_error_m": 0.0000014
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.2000014,
+         0.2000016
+        ],
+        "max_abs_error_m": 0.0000016
+       },
+       {
+        "samples": 2015,
+        "min_max_m": [
+         0.0000016,
+         0.0000019
+        ],
+        "max_abs_error_m": 0.0000019
+       },
+       {
+        "samples": 931,
+        "min_max_m": [
+         0.6000012,
+         0.6000012
+        ],
+        "max_abs_error_m": 0.0000012
+       }
+      ],
+      "underside": {
+       "samples": 4697,
+       "min_max_m": [
+        -0.0500019,
+        -0.049998
+       ],
+       "max_abs_error_m": 0.000002
+      },
+      "entry": {
+       "samples": 2601,
+       "range_m": [
+        0.079999,
+        0.08
+       ]
+      },
+      "crest": [
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.7999976,
+         19.7999976
+        ],
+        "max_abs_error_m": 0.0000024
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.7999976,
+         19.7999976
+        ],
+        "max_abs_error_m": 0.0000024
+       },
+       {
+        "samples": 1,
+        "min_max_m": [
+         19.5499981,
+         19.5499981
+        ],
+        "max_abs_error_m": 0.0000019
+       }
+      ],
+      "chimney": {
+       "samples": 4,
+       "min_max_m": [
+        22.4500004,
+        22.4500004
+       ],
+       "max_abs_error_m": 4e-7
+      },
+      "dormer": {
+       "count": 6,
+       "cut_clearance_m": [
+        0.017998,
+        0.018003
+       ]
+      }
+     }
+    }
+   ]
+  }
+ },
+ "Penn/VanPeltLibrary": {
+  "source": "20261227-penn-window-precision",
+  "record": {
+   "path": "candidates/20261227-penn-window-precision/records/VanPeltLibrary.json",
+   "sha": "c516cb2925aa83ecae7a3ede00953a0e8a99ea9d",
+   "size": 43218
+  },
+  "files": {
+   "NA_VanPeltLibrary_18x6.fbx": "faa6a0dc35d2dc358ebcf0161d0e19f6a9a71b06e88c385c787b3729c64a6b25",
+   "NA_VanPeltLibrary_18x6_LOD1.fbx": "4eaab05a511d4d44d2bce2fbe47cf5d14c82ca563e31783000c6fb8ee9ed78ae",
+   "NA_VanPeltLibrary_18x6_LOD1_Win.fbx": "0ed645a84bcfd31bef5d8a960dd80526b02f92a9251070e8d2eda2ba2894bc36",
+   "NA_VanPeltLibrary_18x6_LOD2.fbx": "98b656901d6fa8432a3da00562ea41ccffbb2cc17b3d4f19b3c499a15bbf8ab4",
+   "NA_VanPeltLibrary_18x6_LOD2_Win.fbx": "83d48426850579a4617e58c5091bcfa9204fa1232cbc808e6bf4f36205362fce",
+   "NA_VanPeltLibrary_18x6_Win.fbx": "42e6b814335b5aa58c7e8f9c68e62f0886808a19a9503b98f8ad75dfcffcbeca"
+  },
+  "grade": {
+   "path": "candidates/20261227-penn-window-precision/details/VanPeltLibrary-grade.json",
+   "blob": "56f0eac21bc8420c0569a633a582237e95f5588b",
+   "report": {
+    "asset": "Penn/VanPeltLibrary",
+    "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+    "grid_step_m": 0.190476,
+    "body_bounds_m": [
+     [
+      [
+       -72,
+       -24,
+       -0.05
+      ],
+      [
+       72,
+       24,
+       28.4
+      ]
+     ],
+     [
+      [
+       -72,
+       -24,
+       -0.05
+      ],
+      [
+       72,
+       24,
+       28.4
+      ]
+     ],
+     [
+      [
+       -72,
+       -24,
+       -0.05
+      ],
+      [
+       72,
+       24,
+       28.4
+      ]
+     ]
+    ],
+    "near_mid": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 0,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 7600,
+        "profile_length_m": 1364.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -68.2,
+         16.677
+        ]
+       },
+       "target_to_source": {
+        "probes": 7600,
+        "profile_length_m": 1364.6,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -68.2,
+         16.677
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 2158,
+        "profile_length_m": 385.0685,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -68.2,
+         -1.9562
+        ]
+       },
+       "target_to_source": {
+        "probes": 2158,
+        "profile_length_m": 385.0685,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -68.2,
+         -1.9562
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 6027,
+        "profile_length_m": 559.4404,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.06801,
+        "xy": [
+         64.3006,
+         -14.868
+        ]
+       },
+       "target_to_source": {
+        "probes": 4419,
+        "profile_length_m": 503.2801,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         65.02,
+         -14.8568
+        ]
+       }
+      }
+     ]
+    },
+    "mid_far": {
+     "all_bottom_gt5cm_m2": 0,
+     "lower_of_two_at_or_below_35cm_m2": 0,
+     "both_above_35cm_m2": 0,
+     "body_rises_past_2m_contact_lost_m2": 0,
+     "body_rises_past_2m_contact_gained_m2": 0,
+     "shift_over_1m_bottom_below_35cm_m2": 0,
+     "high_over_1m_m2": 2.576,
+     "sections": [
+      {
+       "z_m": -0.125,
+       "source_to_target": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       },
+       "target_to_source": {
+        "probes": 0,
+        "profile_length_m": 0,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": null,
+        "xy": null
+       }
+      },
+      {
+       "z_m": 0.025,
+       "source_to_target": {
+        "probes": 7600,
+        "profile_length_m": 1364.6,
+        "beyond_25cm_m": 23.8791,
+        "beyond_1m_m": 20.2269,
+        "max_m": 1.7,
+        "xy": [
+         4.247,
+         -15.8
+        ]
+       },
+       "target_to_source": {
+        "probes": 7465,
+        "profile_length_m": 1339.8,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -65.6948,
+         -16.2
+        ]
+       }
+      },
+      {
+       "z_m": 0.35,
+       "source_to_target": {
+        "probes": 2158,
+        "profile_length_m": 385.0685,
+        "beyond_25cm_m": 23.8633,
+        "beyond_1m_m": 20.3323,
+        "max_m": 2.7,
+        "xy": [
+         3.3,
+         -15.8
+        ]
+       },
+       "target_to_source": {
+        "probes": 2021,
+        "profile_length_m": 360.2685,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -32.0066,
+         -16.2
+        ]
+       }
+      },
+      {
+       "z_m": 1.25,
+       "source_to_target": {
+        "probes": 4419,
+        "profile_length_m": 503.2801,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0.12801,
+        "xy": [
+         64.9611,
+         -14.928
+        ]
+       },
+       "target_to_source": {
+        "probes": 2101,
+        "profile_length_m": 370.12,
+        "beyond_25cm_m": 0,
+        "beyond_1m_m": 0,
+        "max_m": 0,
+        "xy": [
+         -5.911,
+         -15.8
+        ]
+       }
+      }
+     ]
+    }
+   }
+  },
+  "masked": {
+   "path": "candidates/20261227-penn-window-precision/details/masked/VanPeltLibrary.json",
+   "blob": "7ab3dfe0f419a6c2ed61bd6182db1d43ae665176",
+   "report": {
+    "fields": [
+     "silhouette_iou",
+     "depth_error_over_1m_m2",
+     "depth_error_p95_m",
+     "depth_error_mean_clipped_to_2m_m"
+    ],
+    "mean": [
+     0.998404,
+     47.596686,
+     0.434352,
+     0.072855
+    ],
+    "worst": [
+     0.992255,
+     124.25,
+     0.721809,
+     0.105292
+    ]
+   }
+  }
+ }
+}
