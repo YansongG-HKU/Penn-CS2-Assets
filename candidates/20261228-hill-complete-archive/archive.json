@@ -1,0 +1,615 @@
+{
+ "dir": "candidates/20261227-hill-north-curb",
+ "key": "Penn/HillCollegeHouse",
+ "missing": [],
+ "records": {
+  "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+   "old": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+   "new": "355794ed28386e76ab38195a41ca003762c59acc23e640ae452909e16c061375",
+   "original": 32156,
+   "trial": 32012,
+   "oldDeflate": 16389,
+   "newDeflate": 16215,
+   "delta": "d862b7d114e5f57580f7ea4f3e6cb76d51ca247a9932b9ded5235645363c0121"
+  }
+ },
+ "expected_size": 6598155,
+ "source": {
+  "bytes": 7319685,
+  "zip_bytes": 6598329,
+  "zip_sha256": "3b3ad9bd47a8bf22dbc4424f69dbaf2549709ae5691b2b72faabd7ed087e758a",
+  "records": [
+   {
+    "f": "NA_HillCollegeHouse_10x6.fbx",
+    "bytes": 871516,
+    "zip": 615269,
+    "sha": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "bytes": 2682337,
+    "zip": 2634485,
+    "sha": "e995755686d80542e79b735ad5c547f7cbb212131006ee4d368577f0b5ef9d3a"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_ControlMask.png",
+    "bytes": 77022,
+    "zip": 2632,
+    "sha": "19eaf6d862e7f359e459ddd9a98ebc40f0bba96ba947cb4b7c59c83b417c44d9"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_Emissive.png",
+    "bytes": 75709,
+    "zip": 763,
+    "sha": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD1.fbx",
+    "bytes": 549612,
+    "zip": 454296,
+    "sha": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD1_Win.fbx",
+    "bytes": 27756,
+    "zip": 17177,
+    "sha": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2.fbx",
+    "bytes": 32156,
+    "zip": 16389,
+    "sha": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+    "bytes": 1059410,
+    "zip": 1059544,
+    "sha": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png",
+    "bytes": 13872,
+    "zip": 9190,
+    "sha": "3ccee8a02e9092a051711bb041abbb68b5b952a8294a1c5789b2635ffccf53fa"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+    "bytes": 5848,
+    "zip": 495,
+    "sha": "a0eafc603f9710d21d4842ffe6dd9ef4a5582052b6259cd64129a4ee37e2423c"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png",
+    "bytes": 20912,
+    "zip": 16652,
+    "sha": "0fca567fa4f3b1000fe40684c466a1f6039de6f35bf49aa1dd815ea6ba8ca7aa"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_Normal.png",
+    "bytes": 570456,
+    "zip": 570440,
+    "sha": "88488ff87668257ee503fc3b99d9f444c75a109e947e67d49382e7f501b2b941"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_Win.fbx",
+    "bytes": 28236,
+    "zip": 19297,
+    "sha": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_MaskMap.png",
+    "bytes": 77475,
+    "zip": 3127,
+    "sha": "cef52affa02f2211e62bb4bdbf195515c3e99fbacaed6bcf241462dd7654da74"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_Normal.png",
+    "bytes": 1199128,
+    "zip": 1157706,
+    "sha": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_Win.fbx",
+    "bytes": 27756,
+    "zip": 17173,
+    "sha": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441"
+   },
+   {
+    "f": "settings.json",
+    "bytes": 484,
+    "zip": 140,
+    "sha": "639c9bbd9412993f4c5aee5a289529508242ee548ccfa359fe857e407b9e213c"
+   }
+  ],
+  "settings": {
+   "sharedAssets": {
+    "NA_HillCollegeHouse_10x6_LOD1_BaseColor.png": "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_LOD1_Normal.png": "NA_HillCollegeHouse_10x6_Normal.png",
+    "NA_HillCollegeHouse_10x6_LOD1_MaskMap.png": "NA_HillCollegeHouse_10x6_MaskMap.png",
+    "NA_HillCollegeHouse_10x6_LOD1_ControlMask.png": "NA_HillCollegeHouse_10x6_ControlMask.png",
+    "NA_HillCollegeHouse_10x6_LOD1_Emissive.png": "NA_HillCollegeHouse_10x6_Emissive.png"
+   }
+  },
+  "inspection": {
+   "NA_HillCollegeHouse_10x6.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 36198,
+    "uv32": "a9f77328d115f63e2bc05e6e549e132aaf25373d6613417012201301c97d707c",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ],
+    "resolved": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ]
+   },
+   "NA_HillCollegeHouse_10x6_BaseColor.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_ControlMask.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_Emissive.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 23886,
+    "uv32": "fa322a87e5c99952e47e8b51edfed74ceecc7cd7938416cfee2a3b098268f516",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ],
+    "resolved": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ]
+   },
+   "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 540,
+    "uv32": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [],
+    "resolved": []
+   },
+   "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 500,
+    "uv32": "3ecc26c0c75288e0d73ecdd152525d9244b7ece12bbc3f5af1db2f619cc3499c",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [
+     "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+    ],
+    "resolved": [
+     "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+    ]
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_Normal.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 540,
+    "uv32": "576b063336da24c67c9d778ab1a515b245799144401aaffe1c309685c29bf839",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [],
+    "resolved": []
+   },
+   "NA_HillCollegeHouse_10x6_MaskMap.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_Normal.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_Win.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 540,
+    "uv32": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [],
+    "resolved": []
+   },
+   "settings.json": {
+    "sharedAssets": {
+     "NA_HillCollegeHouse_10x6_LOD1_BaseColor.png": "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD1_Normal.png": "NA_HillCollegeHouse_10x6_Normal.png",
+     "NA_HillCollegeHouse_10x6_LOD1_MaskMap.png": "NA_HillCollegeHouse_10x6_MaskMap.png",
+     "NA_HillCollegeHouse_10x6_LOD1_ControlMask.png": "NA_HillCollegeHouse_10x6_ControlMask.png",
+     "NA_HillCollegeHouse_10x6_LOD1_Emissive.png": "NA_HillCollegeHouse_10x6_Emissive.png"
+    }
+   }
+  }
+ },
+ "rebuilt": {
+  "bytes": 7319541,
+  "zip_bytes": 6598155,
+  "zip_sha256": "e73b11b3d9014f28b30cac3f30511e7d5d1ef092ad2f13758367bf3408792cc3",
+  "records": [
+   {
+    "f": "NA_HillCollegeHouse_10x6.fbx",
+    "bytes": 871516,
+    "zip": 615269,
+    "sha": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "bytes": 2682337,
+    "zip": 2634485,
+    "sha": "e995755686d80542e79b735ad5c547f7cbb212131006ee4d368577f0b5ef9d3a"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_ControlMask.png",
+    "bytes": 77022,
+    "zip": 2632,
+    "sha": "19eaf6d862e7f359e459ddd9a98ebc40f0bba96ba947cb4b7c59c83b417c44d9"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_Emissive.png",
+    "bytes": 75709,
+    "zip": 763,
+    "sha": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD1.fbx",
+    "bytes": 549612,
+    "zip": 454296,
+    "sha": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD1_Win.fbx",
+    "bytes": 27756,
+    "zip": 17177,
+    "sha": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2.fbx",
+    "bytes": 32012,
+    "zip": 16215,
+    "sha": "355794ed28386e76ab38195a41ca003762c59acc23e640ae452909e16c061375"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+    "bytes": 1059410,
+    "zip": 1059544,
+    "sha": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png",
+    "bytes": 13872,
+    "zip": 9190,
+    "sha": "3ccee8a02e9092a051711bb041abbb68b5b952a8294a1c5789b2635ffccf53fa"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+    "bytes": 5848,
+    "zip": 495,
+    "sha": "a0eafc603f9710d21d4842ffe6dd9ef4a5582052b6259cd64129a4ee37e2423c"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png",
+    "bytes": 20912,
+    "zip": 16652,
+    "sha": "0fca567fa4f3b1000fe40684c466a1f6039de6f35bf49aa1dd815ea6ba8ca7aa"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_Normal.png",
+    "bytes": 570456,
+    "zip": 570440,
+    "sha": "88488ff87668257ee503fc3b99d9f444c75a109e947e67d49382e7f501b2b941"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_LOD2_Win.fbx",
+    "bytes": 28236,
+    "zip": 19297,
+    "sha": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_MaskMap.png",
+    "bytes": 77475,
+    "zip": 3127,
+    "sha": "cef52affa02f2211e62bb4bdbf195515c3e99fbacaed6bcf241462dd7654da74"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_Normal.png",
+    "bytes": 1199128,
+    "zip": 1157706,
+    "sha": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+   },
+   {
+    "f": "NA_HillCollegeHouse_10x6_Win.fbx",
+    "bytes": 27756,
+    "zip": 17173,
+    "sha": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441"
+   },
+   {
+    "f": "settings.json",
+    "bytes": 484,
+    "zip": 140,
+    "sha": "639c9bbd9412993f4c5aee5a289529508242ee548ccfa359fe857e407b9e213c"
+   }
+  ],
+  "settings": {
+   "sharedAssets": {
+    "NA_HillCollegeHouse_10x6_LOD1_BaseColor.png": "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_LOD1_Normal.png": "NA_HillCollegeHouse_10x6_Normal.png",
+    "NA_HillCollegeHouse_10x6_LOD1_MaskMap.png": "NA_HillCollegeHouse_10x6_MaskMap.png",
+    "NA_HillCollegeHouse_10x6_LOD1_ControlMask.png": "NA_HillCollegeHouse_10x6_ControlMask.png",
+    "NA_HillCollegeHouse_10x6_LOD1_Emissive.png": "NA_HillCollegeHouse_10x6_Emissive.png"
+   }
+  },
+  "inspection": {
+   "NA_HillCollegeHouse_10x6.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 36198,
+    "uv32": "a9f77328d115f63e2bc05e6e549e132aaf25373d6613417012201301c97d707c",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ],
+    "resolved": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ]
+   },
+   "NA_HillCollegeHouse_10x6_BaseColor.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_ControlMask.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_Emissive.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 23886,
+    "uv32": "fa322a87e5c99952e47e8b51edfed74ceecc7cd7938416cfee2a3b098268f516",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ],
+    "resolved": [
+     "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_Emissive.png",
+     "NA_HillCollegeHouse_10x6_Normal.png"
+    ]
+   },
+   "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 540,
+    "uv32": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [],
+    "resolved": []
+   },
+   "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 486,
+    "uv32": "aec6f2d062f24fad3971c0a6b61a6c4461b7b2dfffdd04e02574358c1fe28663",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [
+     "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+    ],
+    "resolved": [
+     "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+     "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+    ]
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_Normal.png": {
+    "width": 1024,
+    "height": 1024,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 540,
+    "uv32": "576b063336da24c67c9d778ab1a515b245799144401aaffe1c309685c29bf839",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [],
+    "resolved": []
+   },
+   "NA_HillCollegeHouse_10x6_MaskMap.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 4
+   },
+   "NA_HillCollegeHouse_10x6_Normal.png": {
+    "width": 4096,
+    "height": 4096,
+    "channels": 3
+   },
+   "NA_HillCollegeHouse_10x6_Win.fbx": {
+    "version": 7400,
+    "units_cm": 100,
+    "axes": [
+     1,
+     2,
+     0
+    ],
+    "triangles": 540,
+    "uv32": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97",
+    "flat": 0,
+    "halfFlat": 0,
+    "flips": 0,
+    "refs": [],
+    "resolved": []
+   },
+   "settings.json": {
+    "sharedAssets": {
+     "NA_HillCollegeHouse_10x6_LOD1_BaseColor.png": "NA_HillCollegeHouse_10x6_BaseColor.png",
+     "NA_HillCollegeHouse_10x6_LOD1_Normal.png": "NA_HillCollegeHouse_10x6_Normal.png",
+     "NA_HillCollegeHouse_10x6_LOD1_MaskMap.png": "NA_HillCollegeHouse_10x6_MaskMap.png",
+     "NA_HillCollegeHouse_10x6_LOD1_ControlMask.png": "NA_HillCollegeHouse_10x6_ControlMask.png",
+     "NA_HillCollegeHouse_10x6_LOD1_Emissive.png": "NA_HillCollegeHouse_10x6_Emissive.png"
+    }
+   }
+  }
+ }
+}
