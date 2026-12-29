@@ -1,0 +1,58 @@
+{
+ "Penn/FisherFineArts": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": false,
+   "edges": {
+    "probe_edges": 12,
+    "return_edges": 50,
+    "both_perimeter": 6,
+    "interior": 6,
+    "interior_over_1mm": 6,
+    "deep": 6,
+    "worst": 0.6987407424429783
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 12,
+    "return_edges": 58,
+    "both_perimeter": 6,
+    "interior": 6,
+    "interior_over_1mm": 6,
+    "deep": 6,
+    "worst": 0.6987407424429783
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ }
+}
