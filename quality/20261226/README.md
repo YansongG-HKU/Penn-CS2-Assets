@@ -40,6 +40,14 @@ McClelland 的近、中景在 Z 正侧超出约 0.10 米，标高约 0 至 0.20 
 --- | ---: | ---: | ---:
 `NA_CollegeHall_11x7` | 3147 | 2577 | 570
 
+## 角点法线
+
+[逐文件测量表](https://github.com/YansongG-HKU/Penn-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/normals.csv)逐一检查了 299 个 FBX 的 3,935,844 个三角形角点，包含适用的楼群替换件。三角形的平均法线可能掩盖一个朝内的角点。按每个角点分别计算单位着色法线与所在面单位几何法线的点积。
+
+本轮在 9 个文件中修正 1,000 个朝内角点。对曲面保留切平面内的方向，在接近 90° 时将点积下限设为 0.02，给导入误差预留超过 1° 的空间。另有 79 个原本朝外但过于接近切平面的角点作小幅调整。总计调整 1,079 个角点，重算 1,079 对已有切线与副切线。修改前后位置、三角面、UV 和材质绑定一致。
+
+最低点积在源数组为 0.020000，单精度模拟为 0.020000，Blender 重新导入为 0.007831，均为正值。这是本次离线质量标准。请在 Editor 转动光源，检查雕塑细节、转角暗斑及远景切换。
+
 ## 表面与遮挡
 
 主体以调整表面前的版本作对照。在 25 个 512 像素视角和 32 个 640 像素视角中检查同向、局部距离不超过 0.02 毫米的重叠三角面。桥体另看下方。检查接近可见表层的采样点，标出基础色通道差至少 12 或法线差超过 5° 的冲突。同一视角中相同像素只计一次，再按视角和主体累计。
@@ -50,16 +58,16 @@ McClelland 的近、中景在 Z 正侧超出约 0.10 米，标高约 0 至 0.20 
 
 ## 下载与重建
 
-仓库保存了[增量索引](https://github.com/YansongG-HKU/Penn-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/Penn-CS2-Assets/releases) 查看未发布的草稿文件 `CS2-Penn-20261226-r3.zip`。草稿只供有相应仓库权限的协作者使用。请选择与此版本同名的所有编号分卷和 `.parts.json`，其他版本留作回退。
+仓库保存了[增量索引](https://github.com/YansongG-HKU/Penn-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/Penn-CS2-Assets/releases) 查看未发布的草稿文件 `CS2-Penn-20261226-r4.zip`。草稿只供有相应仓库权限的协作者使用。请选择与此版本同名的所有编号分卷和 `.parts.json`，其他版本留作回退。
 
 从[共用工具](https://github.com/YansongG-HKU/Columbia-CS2-Assets-Next/tree/model-qa/20261226-strict/tools/cs2_models)取同一分支的脚本，以下命令在该工具目录执行。`QUALITY` 表示此仓库的 `quality/20261226` 的实际路径。校验下载包需要 Python 3.11 或更新版本。独立地从 Git 获取索引，勿以包内索引自证。
 
 用 GitHub CLI 或从草稿下载后，在同一目录合并文件。把 `FULL_SHA256` 替换为本版草稿或 PR 所列完整 ZIP 摘要。在包含同名 ZIP 的目录中合并会被拒绝，已有完整包时从第三条命令开始。
 
 ```sh
-gh release download model-qa-20261226-strict -R YansongG-HKU/Penn-CS2-Assets -p "CS2-Penn-20261226-r3.zip.*" --skip-existing -D .
-python join_download.py CS2-Penn-20261226-r3.zip.parts.json FULL_SHA256
-python delivery.py QUALITY CS2-Penn-20261226-r3.zip
+gh release download model-qa-20261226-strict -R YansongG-HKU/Penn-CS2-Assets -p "CS2-Penn-20261226-r4.zip.*" --skip-existing -D .
+python join_download.py CS2-Penn-20261226-r4.zip.parts.json FULL_SHA256
+python delivery.py QUALITY CS2-Penn-20261226-r4.zip
 python replay.py verify QUALITY/payload Ready/Penn
 ```
 
