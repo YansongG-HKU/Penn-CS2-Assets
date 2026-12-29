@@ -1,5 +1,7 @@
 # Penn CS2 Assets
 
+> [模型修订与验收清单](quality/20261226/README.md) · 46 栋建筑及 5 件道具 · 299 个 FBX 已在 Blender 回读。本分支供离线复核，待 Editor 试导入。
+
 Cities: Skylines II building assets of the University of Pennsylvania (Philadelphia / University City) campus core,
 modelled procedurally in Blender to the same standard as [Columbia-CS2-Assets](https://github.com/YansongG-HKU/Columbia-CS2-Assets):
 real dimensions (1 unit = 1 m), detailed facades, full PBR texture set (`_BaseColor`, `_Normal`, `_MaskMap`,
