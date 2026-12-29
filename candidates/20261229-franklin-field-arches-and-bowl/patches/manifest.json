@@ -1,0 +1,84 @@
+{
+  "zlib": "1.3.2",
+  "assets": {
+    "Penn/FranklinField": {
+      "base": "NA_FranklinField_Trial",
+      "original": {
+        "NA_FranklinField_Trial.fbx": "f86fba1e7c606b1ab16cfea34d7008b800d755f991c05330d2f905e243ed3c7e",
+        "NA_FranklinField_Trial_BaseColor.png": "53af06c4629b137d3b0917252bda4755f7311076ad1443bdaf86fddeaa8fbc8e",
+        "NA_FranklinField_Trial_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "NA_FranklinField_Trial_LOD1.fbx": "e163ba8baca467d9ba9dd5144dd04d3c1139142f68dbc138a9fb6021c6fafe9c",
+        "NA_FranklinField_Trial_LOD1_Win.fbx": "7dac7118a3e839307c4009e3f46e30fac33af5e5ce1ef07a9abc2ea9e73ce0b6",
+        "NA_FranklinField_Trial_LOD2.fbx": "5c0c5a2bdbb6f59e27085c41b48733255c3c462f26caacf1a8c46bf9689316a3",
+        "NA_FranklinField_Trial_LOD2_BaseColor.png": "d9992bc106e55a8dbd08acd873266b86b600771ef2c1aae9f42ef301e86a208a",
+        "NA_FranklinField_Trial_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_LOD2_Emissive.png": "4ced6c12b9b764c1d0e31c8cee4238ce617acbbbd21f9010b1ea7cacab991c9a",
+        "NA_FranklinField_Trial_LOD2_MaskMap.png": "938f80a812b3bc0bdfdd51ccb2031f381b5e90f3c15c411c9c635dcdee538033",
+        "NA_FranklinField_Trial_LOD2_Normal.png": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+        "NA_FranklinField_Trial_LOD2_Win.fbx": "af06b9b4dfa3ba336bba5ce9be69b53ad79120e110f77a49f69d7365a3406c36",
+        "NA_FranklinField_Trial_MaskMap.png": "f8cf2415a322758047bab33039949a9accf996b87897e78daca247da71d069c9",
+        "NA_FranklinField_Trial_Normal.png": "83aa941ed3ec17149f20c32b43deb7b2d793955cde5b91d89fad9082494820a2",
+        "NA_FranklinField_Trial_Win.fbx": "340500595d82e0c3575bc84f789580978d0e6b8d55fb5ffddc2ae90ca4ab9ec6",
+        "settings.json": "e49c996f492f7356bf668039663a3bd0b65e4eaa2e061152d1a2e768487a99bc"
+      },
+      "final": {
+        "NA_FranklinField_Trial.fbx": "f86fba1e7c606b1ab16cfea34d7008b800d755f991c05330d2f905e243ed3c7e",
+        "NA_FranklinField_Trial_BaseColor.png": "4096e4c262938545bafc4f6678bd6792c1a56f4bafbe85d1aa8b7338d2289e95",
+        "NA_FranklinField_Trial_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "NA_FranklinField_Trial_LOD1.fbx": "b4a31c1b6eb897aee065f6034d159f34e74de4b69e316fe9cf668f2dce7897c0",
+        "NA_FranklinField_Trial_LOD1_Win.fbx": "7dac7118a3e839307c4009e3f46e30fac33af5e5ce1ef07a9abc2ea9e73ce0b6",
+        "NA_FranklinField_Trial_LOD2.fbx": "77518cae4c172bf81f1139c796019d6b7f1d09f98570c465ce271f796bf550ea",
+        "NA_FranklinField_Trial_LOD2_BaseColor.png": "9b05b4b4bd374225767d6f919f5f5c26d403ffbf90a1ba25c4ba5dd65c9c4aae",
+        "NA_FranklinField_Trial_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_LOD2_Emissive.png": "4ced6c12b9b764c1d0e31c8cee4238ce617acbbbd21f9010b1ea7cacab991c9a",
+        "NA_FranklinField_Trial_LOD2_MaskMap.png": "f25ca3c49cce8d99113883861b836692c3cacb7335cef85318ba30601a8f9cec",
+        "NA_FranklinField_Trial_LOD2_Normal.png": "89701feb69684a224ff5281769a31bfbff6aafabdf6d5d83028ead9dd4725c00",
+        "NA_FranklinField_Trial_LOD2_Win.fbx": "af06b9b4dfa3ba336bba5ce9be69b53ad79120e110f77a49f69d7365a3406c36",
+        "NA_FranklinField_Trial_MaskMap.png": "a981db9015b1710eea0479d87cbc7d9b97e77c4c4be05127d48a9b087bbd3c26",
+        "NA_FranklinField_Trial_Normal.png": "83aa941ed3ec17149f20c32b43deb7b2d793955cde5b91d89fad9082494820a2",
+        "NA_FranklinField_Trial_Win.fbx": "340500595d82e0c3575bc84f789580978d0e6b8d55fb5ffddc2ae90ca4ab9ec6",
+        "settings.json": "e49c996f492f7356bf668039663a3bd0b65e4eaa2e061152d1a2e768487a99bc"
+      },
+      "patches": {
+        "NA_FranklinField_Trial_BaseColor.png": {
+          "delta_bytes": 11371,
+          "delta_sha256": "a6608092a32cc9edf19e94e82572e6ba1eb3dec5cccb5a0a9d6ead640be86f35",
+          "bytes": 15883
+        },
+        "NA_FranklinField_Trial_LOD1.fbx": {
+          "delta_bytes": 143148,
+          "delta_sha256": "38af024e069b62c3c7e2d7c9d20808be80ad365c0cc57cbbbb0c8ceb26f2feed",
+          "bytes": 485756
+        },
+        "NA_FranklinField_Trial_LOD2.fbx": {
+          "delta_bytes": 21633,
+          "delta_sha256": "723c97c3ae26e19efed09c9af5049f57adf38e6d111d39e3672172a768d579e8",
+          "bytes": 53484
+        },
+        "NA_FranklinField_Trial_LOD2_BaseColor.png": {
+          "delta_bytes": 125857,
+          "delta_sha256": "e0a33ba09864bd7fec930e27fa0e73b85c93022bbfefa636f656b988b3970168",
+          "bytes": 132160
+        },
+        "NA_FranklinField_Trial_LOD2_MaskMap.png": {
+          "delta_bytes": 17943,
+          "delta_sha256": "56553b2faee1f12b594e90bba718973128b1691d10336ab0ce6c62e2f7320039",
+          "bytes": 20782
+        },
+        "NA_FranklinField_Trial_LOD2_Normal.png": {
+          "delta_bytes": 12282,
+          "delta_sha256": "456d52363abde62a3c54a983417c90bdff3e97c709dcf899ecd62882b8acbeba",
+          "bytes": 12269
+        },
+        "NA_FranklinField_Trial_MaskMap.png": {
+          "delta_bytes": 1708,
+          "delta_sha256": "b48fdbf3d9c790676d7557eadeef4636df39d3feff34244bb52ae4380e9f4877",
+          "bytes": 7395
+        }
+      },
+      "removed": []
+    }
+  }
+}
