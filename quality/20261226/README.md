@@ -30,26 +30,36 @@ Blender 逐一回读了 299 个 FBX。45 组带有进一步观察项。**全套�
 
 McClelland 的近、中景在 Z 正侧超出约 0.10 米，标高约 0 至 0.20 米。完整包围至少需要 6 × 4 格。
 
+### 远景窗面
+
+1 栋楼的 `_LOD2_Win` 从 3,147 个三角面减至 2,577 个。移除的 570 片在不透明封闭构件内部。用 FBX 双精度坐标、文件坐标转单精度、世界坐标转单精度及两次舍入分别核实，并检查从内部到外部的视线。开放墙体、裁切透明贴图、局部受挡以及仅在有限角度看不见的窗面不据此删除。
+
+保留窗面的坐标、法线及 UV 逐角相等。近中景和主体网格不随这次精简变动。[逐栋记录](https://github.com/YansongG-HKU/Penn-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/validation.json) 的 `culled_windows` 列出独立文件摘要、原始及保留面数和证据。`enclosures` 每行为精简前的窗面编号、封闭构件最小主体面编号、构件面数及四次检查得到的最小间距下界（米）。索引从 0 计。进入 Editor 后仍要核对内院、凹窗、透明过滤和夜景切换。
+
+楼栋 | 原远景窗面 | 保留 | 剔除
+--- | ---: | ---: | ---:
+`NA_CollegeHall_11x7` | 3147 | 2577 | 570
+
 ## 表面与遮挡
 
 主体以调整表面前的版本作对照。在 25 个 512 像素视角和 32 个 640 像素视角中检查同向、局部距离不超过 0.02 毫米的重叠三角面。桥体另看下方。检查接近可见表层的采样点，标出基础色通道差至少 12 或法线差超过 5° 的冲突。同一视角中相同像素只计一次，再按视角和主体累计。
 
 - 共检查 153 个主体层级，修订 29 个。上述冲突采样数由 697,006 降至 0。
 - 修订处另用 96 个视角复测，桥体用 144 个。加测冲突 0 次。修订前后轮廓一致，深度变化超过 1 毫米的采样为零。部分加测视角用于修订取舍。
-- 窗后正向支撑在 3 米内命中 2,140,884 / 2,140,884 个探针。没有窗面时两项均为零。遮挡、背面命中、透明过滤、地基和光照仍需实机复查。
+- 窗后正向支撑在 3 米内命中 2,116,374 / 2,116,374 个探针。没有窗面时两项均为零。遮挡、背面命中、透明过滤、地基和光照仍需实机复查。
 
 ## 下载与重建
 
-仓库保存了[增量索引](https://github.com/YansongG-HKU/Penn-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/Penn-CS2-Assets/releases) 查看未发布的草稿文件 `CS2-Penn-20261226-r2.zip`。草稿只供有相应仓库权限的协作者使用。请选择与此版本同名的所有编号分卷和 `.parts.json`，其他版本留作回退。
+仓库保存了[增量索引](https://github.com/YansongG-HKU/Penn-CS2-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/Penn-CS2-Assets/releases) 查看未发布的草稿文件 `CS2-Penn-20261226-r3.zip`。草稿只供有相应仓库权限的协作者使用。请选择与此版本同名的所有编号分卷和 `.parts.json`，其他版本留作回退。
 
 从[共用工具](https://github.com/YansongG-HKU/Columbia-CS2-Assets-Next/tree/model-qa/20261226-strict/tools/cs2_models)取同一分支的脚本，以下命令在该工具目录执行。`QUALITY` 表示此仓库的 `quality/20261226` 的实际路径。校验下载包需要 Python 3.11 或更新版本。独立地从 Git 获取索引，勿以包内索引自证。
 
 用 GitHub CLI 或从草稿下载后，在同一目录合并文件。把 `FULL_SHA256` 替换为本版草稿或 PR 所列完整 ZIP 摘要。在包含同名 ZIP 的目录中合并会被拒绝，已有完整包时从第三条命令开始。
 
 ```sh
-gh release download model-qa-20261226-strict -R YansongG-HKU/Penn-CS2-Assets -p "CS2-Penn-20261226-r2.zip.*" --skip-existing -D .
-python join_download.py CS2-Penn-20261226-r2.zip.parts.json FULL_SHA256
-python delivery.py QUALITY CS2-Penn-20261226-r2.zip
+gh release download model-qa-20261226-strict -R YansongG-HKU/Penn-CS2-Assets -p "CS2-Penn-20261226-r3.zip.*" --skip-existing -D .
+python join_download.py CS2-Penn-20261226-r3.zip.parts.json FULL_SHA256
+python delivery.py QUALITY CS2-Penn-20261226-r3.zip
 python replay.py verify QUALITY/payload Ready/Penn
 ```
 
