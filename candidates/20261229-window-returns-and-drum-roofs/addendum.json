@@ -1,0 +1,191 @@
+{
+ "Penn/FisherFineArts": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 12,
+    "return_edges": 58,
+    "both_perimeter": 6,
+    "interior": 6,
+    "interior_over_1mm": 6,
+    "deep": 6,
+    "worst": 0.6987407424429783
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 12,
+    "return_edges": 58,
+    "both_perimeter": 6,
+    "interior": 6,
+    "interior_over_1mm": 6,
+    "deep": 6,
+    "worst": 0.773714627228735
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ },
+ "Penn/PennMuseum": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 7,
+   "candidates": [
+    4,
+    54,
+    388
+   ],
+   "front": [
+    0,
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0,
+    0
+   ]
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": false,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 0,
+    "return_edges": 0,
+    "both_perimeter": 0,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 0.0
+   },
+   "back_pixels": 4,
+   "candidates": [
+    4,
+    10
+   ],
+   "front": [
+    0,
+    0
+   ],
+   "back": [
+    0,
+    0
+   ]
+  }
+ },
+ "Penn/SteinbergDietrich": {
+  "before": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 22,
+    "return_edges": 3,
+    "both_perimeter": 18,
+    "interior": 4,
+    "interior_over_1mm": 4,
+    "deep": 4,
+    "worst": 0.6391265475069979
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  },
+  "after": {
+   "body_uv": [
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    },
+    {
+     "pairs_gt_1e_minus_9": 0,
+     "max_area": 0.0
+    }
+   ],
+   "ordered": true,
+   "same_triangles": true,
+   "edges": {
+    "probe_edges": 5,
+    "return_edges": 0,
+    "both_perimeter": 5,
+    "interior": 0,
+    "interior_over_1mm": 0,
+    "deep": 0,
+    "worst": 8.591675095918354e-06
+   },
+   "back_pixels": 0,
+   "candidates": [],
+   "front": [],
+   "back": []
+  }
+ }
+}

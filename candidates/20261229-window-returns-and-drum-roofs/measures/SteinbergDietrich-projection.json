@@ -1,0 +1,562 @@
+{
+ "south": {
+  "96": {
+   "before": {
+    "mae": 1.99292,
+    "q95": 13.747,
+    "ssim_luma": 0.979002
+   },
+   "after": {
+    "mae": 0.44599,
+    "q95": 2.742,
+    "ssim_luma": 0.99778
+   },
+   "fixed_mid_reference": {
+    "mae": 0.61547,
+    "q95": 4.24,
+    "ssim_luma": 0.993586
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 2.17426,
+    "q95": 14.869,
+    "ssim_luma": 0.973764
+   },
+   "after": {
+    "mae": 0.46436,
+    "q95": 2.233,
+    "ssim_luma": 0.997391
+   },
+   "fixed_mid_reference": {
+    "mae": 0.6504,
+    "q95": 3.311,
+    "ssim_luma": 0.991667
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 2.27626,
+    "q95": 15.666,
+    "ssim_luma": 0.970916
+   },
+   "after": {
+    "mae": 0.48853,
+    "q95": 2.287,
+    "ssim_luma": 0.996911
+   },
+   "fixed_mid_reference": {
+    "mae": 0.69118,
+    "q95": 3.381,
+    "ssim_luma": 0.991077
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 2.36027,
+    "q95": 16.235,
+    "ssim_luma": 0.968216
+   },
+   "after": {
+    "mae": 0.51766,
+    "q95": 2.111,
+    "ssim_luma": 0.995904
+   },
+   "fixed_mid_reference": {
+    "mae": 0.73333,
+    "q95": 3.003,
+    "ssim_luma": 0.990548
+   }
+  }
+ },
+ "courts": {
+  "96": {
+   "before": {
+    "mae": 2.13087,
+    "q95": 13.676,
+    "ssim_luma": 0.974814
+   },
+   "after": {
+    "mae": 0.37009,
+    "q95": 1.649,
+    "ssim_luma": 0.998322
+   },
+   "fixed_mid_reference": {
+    "mae": 0.59552,
+    "q95": 3.254,
+    "ssim_luma": 0.991332
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 2.30326,
+    "q95": 14.822,
+    "ssim_luma": 0.96998
+   },
+   "after": {
+    "mae": 0.40127,
+    "q95": 1.505,
+    "ssim_luma": 0.99764
+   },
+   "fixed_mid_reference": {
+    "mae": 0.64872,
+    "q95": 2.413,
+    "ssim_luma": 0.990978
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 2.41053,
+    "q95": 15.434,
+    "ssim_luma": 0.967133
+   },
+   "after": {
+    "mae": 0.4344,
+    "q95": 1.324,
+    "ssim_luma": 0.997086
+   },
+   "fixed_mid_reference": {
+    "mae": 0.69994,
+    "q95": 2.071,
+    "ssim_luma": 0.990796
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 2.51388,
+    "q95": 16.23,
+    "ssim_luma": 0.964834
+   },
+   "after": {
+    "mae": 0.47132,
+    "q95": 1.407,
+    "ssim_luma": 0.99618
+   },
+   "fixed_mid_reference": {
+    "mae": 0.75236,
+    "q95": 1.943,
+    "ssim_luma": 0.990451
+   }
+  }
+ },
+ "roof": {
+  "96": {
+   "before": {
+    "mae": 3.99838,
+    "q95": 29.064,
+    "ssim_luma": 0.923288
+   },
+   "after": {
+    "mae": 0.23887,
+    "q95": 0.565,
+    "ssim_luma": 0.999219
+   },
+   "fixed_mid_reference": {
+    "mae": 0.62978,
+    "q95": 0.804,
+    "ssim_luma": 0.988147
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 4.15887,
+    "q95": 30.085,
+    "ssim_luma": 0.922261
+   },
+   "after": {
+    "mae": 0.28098,
+    "q95": 0.63,
+    "ssim_luma": 0.998596
+   },
+   "fixed_mid_reference": {
+    "mae": 0.69121,
+    "q95": 0.766,
+    "ssim_luma": 0.989461
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 4.26384,
+    "q95": 30.976,
+    "ssim_luma": 0.925339
+   },
+   "after": {
+    "mae": 0.32812,
+    "q95": 0.755,
+    "ssim_luma": 0.997612
+   },
+   "fixed_mid_reference": {
+    "mae": 0.75559,
+    "q95": 0.874,
+    "ssim_luma": 0.989653
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 4.36278,
+    "q95": 31.575,
+    "ssim_luma": 0.931035
+   },
+   "after": {
+    "mae": 0.38288,
+    "q95": 0.927,
+    "ssim_luma": 0.99597
+   },
+   "fixed_mid_reference": {
+    "mae": 0.82474,
+    "q95": 1.065,
+    "ssim_luma": 0.988883
+   }
+  }
+ },
+ "doors": {
+  "96": {
+   "before": {
+    "mae": 7.56821,
+    "q95": 27.429,
+    "ssim_luma": 0.918766
+   },
+   "after": {
+    "mae": 1.87944,
+    "q95": 14.209,
+    "ssim_luma": 0.979622
+   },
+   "fixed_mid_reference": {
+    "mae": 1.88404,
+    "q95": 14.209,
+    "ssim_luma": 0.979598
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 7.73777,
+    "q95": 28.19,
+    "ssim_luma": 0.912565
+   },
+   "after": {
+    "mae": 2.01169,
+    "q95": 14.178,
+    "ssim_luma": 0.972935
+   },
+   "fixed_mid_reference": {
+    "mae": 2.01946,
+    "q95": 14.173,
+    "ssim_luma": 0.972865
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 7.82024,
+    "q95": 28.637,
+    "ssim_luma": 0.910076
+   },
+   "after": {
+    "mae": 2.12004,
+    "q95": 15.319,
+    "ssim_luma": 0.96798
+   },
+   "fixed_mid_reference": {
+    "mae": 2.12833,
+    "q95": 15.317,
+    "ssim_luma": 0.96785
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 7.88389,
+    "q95": 29.132,
+    "ssim_luma": 0.904267
+   },
+   "after": {
+    "mae": 2.18988,
+    "q95": 15.059,
+    "ssim_luma": 0.961778
+   },
+   "fixed_mid_reference": {
+    "mae": 2.19863,
+    "q95": 15.054,
+    "ssim_luma": 0.961602
+   }
+  }
+ },
+ "window": {
+  "96": {
+   "before": {
+    "mae": 21.44462,
+    "q95": 61.683,
+    "ssim_luma": 0.542427
+   },
+   "after": {
+    "mae": 10.87019,
+    "q95": 58.714,
+    "ssim_luma": 0.623967
+   },
+   "fixed_mid_reference": {
+    "mae": 10.89076,
+    "q95": 60.019,
+    "ssim_luma": 0.624769
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 21.67268,
+    "q95": 64.185,
+    "ssim_luma": 0.597171
+   },
+   "after": {
+    "mae": 11.22787,
+    "q95": 60.434,
+    "ssim_luma": 0.671541
+   },
+   "fixed_mid_reference": {
+    "mae": 11.25583,
+    "q95": 60.564,
+    "ssim_luma": 0.673049
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 21.97158,
+    "q95": 68.146,
+    "ssim_luma": 0.638734
+   },
+   "after": {
+    "mae": 11.4007,
+    "q95": 64.47,
+    "ssim_luma": 0.715791
+   },
+   "fixed_mid_reference": {
+    "mae": 11.43992,
+    "q95": 64.492,
+    "ssim_luma": 0.716474
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 22.12648,
+    "q95": 70.937,
+    "ssim_luma": 0.663555
+   },
+   "after": {
+    "mae": 11.56339,
+    "q95": 67.184,
+    "ssim_luma": 0.759597
+   },
+   "fixed_mid_reference": {
+    "mae": 11.59961,
+    "q95": 67.206,
+    "ssim_luma": 0.759053
+   }
+  }
+ },
+ "back": {
+  "96": {
+   "before": {
+    "mae": 7.90692,
+    "q95": 67.541,
+    "ssim_luma": 0.838839
+   },
+   "after": {
+    "mae": 8.21538,
+    "q95": 67.786,
+    "ssim_luma": 0.809405
+   },
+   "fixed_mid_reference": {
+    "mae": 8.21644,
+    "q95": 67.786,
+    "ssim_luma": 0.809384
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 7.84361,
+    "q95": 69.129,
+    "ssim_luma": 0.863579
+   },
+   "after": {
+    "mae": 8.16249,
+    "q95": 69.37,
+    "ssim_luma": 0.836593
+   },
+   "fixed_mid_reference": {
+    "mae": 8.16486,
+    "q95": 69.37,
+    "ssim_luma": 0.836581
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 7.86386,
+    "q95": 70.334,
+    "ssim_luma": 0.879873
+   },
+   "after": {
+    "mae": 8.17782,
+    "q95": 70.602,
+    "ssim_luma": 0.857913
+   },
+   "fixed_mid_reference": {
+    "mae": 8.17999,
+    "q95": 70.575,
+    "ssim_luma": 0.857906
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 7.89266,
+    "q95": 71.545,
+    "ssim_luma": 0.890208
+   },
+   "after": {
+    "mae": 8.1977,
+    "q95": 71.74,
+    "ssim_luma": 0.872079
+   },
+   "fixed_mid_reference": {
+    "mae": 8.19974,
+    "q95": 71.736,
+    "ssim_luma": 0.872069
+   }
+  }
+ },
+ "head": {
+  "96": {
+   "before": {
+    "mae": 14.54274,
+    "q95": 45.52,
+    "ssim_luma": 0.693774
+   },
+   "after": {
+    "mae": 8.87835,
+    "q95": 49.852,
+    "ssim_luma": 0.712357
+   },
+   "fixed_mid_reference": {
+    "mae": 8.78978,
+    "q95": 49.414,
+    "ssim_luma": 0.715437
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 14.70921,
+    "q95": 44.577,
+    "ssim_luma": 0.734708
+   },
+   "after": {
+    "mae": 8.96151,
+    "q95": 50.28,
+    "ssim_luma": 0.753416
+   },
+   "fixed_mid_reference": {
+    "mae": 8.86921,
+    "q95": 49.372,
+    "ssim_luma": 0.756031
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 14.90802,
+    "q95": 46.574,
+    "ssim_luma": 0.761391
+   },
+   "after": {
+    "mae": 9.16944,
+    "q95": 52.306,
+    "ssim_luma": 0.783374
+   },
+   "fixed_mid_reference": {
+    "mae": 9.07698,
+    "q95": 51.375,
+    "ssim_luma": 0.785448
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 15.09415,
+    "q95": 46.516,
+    "ssim_luma": 0.785566
+   },
+   "after": {
+    "mae": 9.33405,
+    "q95": 52.554,
+    "ssim_luma": 0.815925
+   },
+   "fixed_mid_reference": {
+    "mae": 9.24119,
+    "q95": 51.649,
+    "ssim_luma": 0.817658
+   }
+  }
+ },
+ "steps": {
+  "96": {
+   "before": {
+    "mae": 8.72793,
+    "q95": 26.107,
+    "ssim_luma": 0.930904
+   },
+   "after": {
+    "mae": 1.88,
+    "q95": 9.581,
+    "ssim_luma": 0.967062
+   },
+   "fixed_mid_reference": {
+    "mae": 1.87997,
+    "q95": 9.581,
+    "ssim_luma": 0.967062
+   }
+  },
+  "160": {
+   "before": {
+    "mae": 8.86148,
+    "q95": 26.337,
+    "ssim_luma": 0.923067
+   },
+   "after": {
+    "mae": 2.08498,
+    "q95": 9.45,
+    "ssim_luma": 0.954243
+   },
+   "fixed_mid_reference": {
+    "mae": 2.08495,
+    "q95": 9.45,
+    "ssim_luma": 0.954243
+   }
+  },
+  "240": {
+   "before": {
+    "mae": 8.9303,
+    "q95": 26.641,
+    "ssim_luma": 0.917409
+   },
+   "after": {
+    "mae": 2.18765,
+    "q95": 9.896,
+    "ssim_luma": 0.950307
+   },
+   "fixed_mid_reference": {
+    "mae": 2.18763,
+    "q95": 9.896,
+    "ssim_luma": 0.950307
+   }
+  },
+  "384": {
+   "before": {
+    "mae": 8.97635,
+    "q95": 26.81,
+    "ssim_luma": 0.909458
+   },
+   "after": {
+    "mae": 2.26402,
+    "q95": 10.073,
+    "ssim_luma": 0.950964
+   },
+   "fixed_mid_reference": {
+    "mae": 2.26401,
+    "q95": 10.073,
+    "ssim_luma": 0.950964
+   }
+  }
+ }
+}
