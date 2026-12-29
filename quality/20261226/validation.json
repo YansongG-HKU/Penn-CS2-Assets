@@ -1,6 +1,6 @@
 {
   "bodies": 153,
-  "body_edits": 28,
+  "body_edits": 29,
   "checked_fbx": 299,
   "conflict_pixels_after": 0,
   "conflict_pixels_before": 697006,
@@ -17,12 +17,42 @@
     ".png": 449
   },
   "front_support_3m": 2140884,
-  "index_sha256": "c1e761c7fe5a7bc4efd0b8a80aa2acef026e6ef37666f0cc0c89fa813b7dd394",
+  "index_sha256": "812aed50f6b3421e7e3b64378a23569b324d760831b3e023b974f10b128b1b4a",
   "inspection": {
     "checked": 6,
     "inspect": 45
   },
-  "plan": "97ab4274ad9764e05ddca51deada0e6493c885d241ca8b2191bb3ac81870bdee",
+  "lot_edges": {
+    "affected": 1,
+    "spans": 2,
+    "table_sha256": "dbf276aed1f690c5dc79af18567b754b30d46552686693b902fe120d4e961d80"
+  },
+  "perspectives": {
+    "bodies_by_view_count": {
+      "168": 153
+    },
+    "comparisons": 2700,
+    "edits": 12,
+    "max_delta_m": 1.6200374375330284e-12,
+    "placements": 0,
+    "standalone_after": 0,
+    "standalone_before": 40,
+    "supplementary_views": 168,
+    "table_sha256": "7328de6c48440e6a4351867b77002144b92fa617571e1d0dbdc31df4b22ef377",
+    "within_member_after": 0,
+    "within_member_before": 0
+  },
+  "plan": "29fd7dc7a12f527e73450defe2a8b1885035af20201d06184d8ec4b08639411e",
+  "precision": {
+    "collapsed_uv16": 436613,
+    "inverted_uv16": 76,
+    "meshes": 299,
+    "micro_triangles": 0,
+    "placements": 0,
+    "restored_corners": 2,
+    "table_sha256": "4e893800b2ff7ab63b9047f56c40c8479a3329cdefcabe97396309b5fc9de95c",
+    "tangent_edits": 2
+  },
   "project": "Penn",
   "release": "not approved",
   "revision": "2b4d7993b8e481ac3984e2cf23857b9e95e8d138",
