@@ -1,0 +1,184 @@
+{
+  "FranklinField": {
+    "repository": "YansongG-HKU/Penn-CS2-Assets",
+    "archive_commit": "2eeab62887cde26728b8113d2cdc7b12d813b2c8",
+    "path": "model-stage/20261224/FranklinField30x20/Penn-FranklinField-30x20-three-bay-native-window-portable.zip",
+    "sha256": "b467c2957e7055bfa2cd302d1ba6c95c1106b9161c1444e0b49fb8987d92e2fe",
+    "optimization": {
+      "commit": "2b4d7993b8e481ac3984e2cf23857b9e95e8d138",
+      "parts": [
+        "texture-optimization/20261224/wave2/Penn-wave2-verified-delta.zip"
+      ],
+      "zip_sha256": "c87d2249981e7fc976cb2b5d94169c589f37d30da56deeb5f96939771458267e",
+      "members": {
+        "NA_FranklinField_Trial/NA_FranklinField_Trial_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "NA_FranklinField_Trial/NA_FranklinField_Trial_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e"
+      }
+    },
+    "technical": {
+      "k": "Penn/FranklinField",
+      "i": 2,
+      "base": "NA_FranklinField_Trial",
+      "stage": "20261227-porticos-and-distant-shells",
+      "sha": {
+        "NA_FranklinField_Trial.fbx": "f86fba1e7c606b1ab16cfea34d7008b800d755f991c05330d2f905e243ed3c7e",
+        "NA_FranklinField_Trial_BaseColor.png": "53af06c4629b137d3b0917252bda4755f7311076ad1443bdaf86fddeaa8fbc8e",
+        "NA_FranklinField_Trial_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "NA_FranklinField_Trial_LOD1.fbx": "e163ba8baca467d9ba9dd5144dd04d3c1139142f68dbc138a9fb6021c6fafe9c",
+        "NA_FranklinField_Trial_LOD1_Win.fbx": "7dac7118a3e839307c4009e3f46e30fac33af5e5ce1ef07a9abc2ea9e73ce0b6",
+        "NA_FranklinField_Trial_LOD2.fbx": "5c0c5a2bdbb6f59e27085c41b48733255c3c462f26caacf1a8c46bf9689316a3",
+        "NA_FranklinField_Trial_LOD2_BaseColor.png": "d9992bc106e55a8dbd08acd873266b86b600771ef2c1aae9f42ef301e86a208a",
+        "NA_FranklinField_Trial_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_LOD2_Emissive.png": "4ced6c12b9b764c1d0e31c8cee4238ce617acbbbd21f9010b1ea7cacab991c9a",
+        "NA_FranklinField_Trial_LOD2_MaskMap.png": "938f80a812b3bc0bdfdd51ccb2031f381b5e90f3c15c411c9c635dcdee538033",
+        "NA_FranklinField_Trial_LOD2_Normal.png": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+        "NA_FranklinField_Trial_LOD2_Win.fbx": "af06b9b4dfa3ba336bba5ce9be69b53ad79120e110f77a49f69d7365a3406c36",
+        "NA_FranklinField_Trial_MaskMap.png": "f8cf2415a322758047bab33039949a9accf996b87897e78daca247da71d069c9",
+        "NA_FranklinField_Trial_Normal.png": "83aa941ed3ec17149f20c32b43deb7b2d793955cde5b91d89fad9082494820a2",
+        "NA_FranklinField_Trial_Win.fbx": "340500595d82e0c3575bc84f789580978d0e6b8d55fb5ffddc2ae90ca4ab9ec6",
+        "settings.json": "e49c996f492f7356bf668039663a3bd0b65e4eaa2e061152d1a2e768487a99bc"
+      },
+      "start": {
+        "NA_FranklinField_Trial.fbx": "f86fba1e7c606b1ab16cfea34d7008b800d755f991c05330d2f905e243ed3c7e",
+        "NA_FranklinField_Trial_BaseColor.png": "53af06c4629b137d3b0917252bda4755f7311076ad1443bdaf86fddeaa8fbc8e",
+        "NA_FranklinField_Trial_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "NA_FranklinField_Trial_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "NA_FranklinField_Trial_LOD1.fbx": "e163ba8baca467d9ba9dd5144dd04d3c1139142f68dbc138a9fb6021c6fafe9c",
+        "NA_FranklinField_Trial_LOD1_Win.fbx": "7dac7118a3e839307c4009e3f46e30fac33af5e5ce1ef07a9abc2ea9e73ce0b6",
+        "NA_FranklinField_Trial_LOD2.fbx": "a98c083cc0aea56ece44330f2b99a148d24f630e462a2ed45a9a4f498f94e441",
+        "NA_FranklinField_Trial_LOD2_BaseColor.png": "dc7930896ff5526921ffd48835eb19a8b09541553cbc968c2e54b605364dcf11",
+        "NA_FranklinField_Trial_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "NA_FranklinField_Trial_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "NA_FranklinField_Trial_LOD2_MaskMap.png": "4e60c03e4a5a995718c9928c81d47cb0c7ffcf4f4217c55b94d4ab04b8d50ab2",
+        "NA_FranklinField_Trial_LOD2_Normal.png": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+        "NA_FranklinField_Trial_LOD2_Win.fbx": "af06b9b4dfa3ba336bba5ce9be69b53ad79120e110f77a49f69d7365a3406c36",
+        "NA_FranklinField_Trial_MaskMap.png": "f8cf2415a322758047bab33039949a9accf996b87897e78daca247da71d069c9",
+        "NA_FranklinField_Trial_Normal.png": "83aa941ed3ec17149f20c32b43deb7b2d793955cde5b91d89fad9082494820a2",
+        "NA_FranklinField_Trial_Win.fbx": "340500595d82e0c3575bc84f789580978d0e6b8d55fb5ffddc2ae90ca4ab9ec6",
+        "settings.json": "e49c996f492f7356bf668039663a3bd0b65e4eaa2e061152d1a2e768487a99bc"
+      },
+      "zip": {
+        "zip_bytes": 1464859,
+        "zip_sha256": "eb3af6e40f488103cf0c7d0d93e8a8050f1d3e0d8275c3905ab261715d609d93",
+        "bytes": 1682117
+      }
+    },
+    "technical_steps": [
+      {
+        "t": "20261227-porticos-and-distant-shells",
+        "f": "NA_FranklinField_Trial_LOD2.fbx",
+        "from": "a98c083cc0aea56ece44330f2b99a148d24f630e462a2ed45a9a4f498f94e441",
+        "to": "5c0c5a2bdbb6f59e27085c41b48733255c3c462f26caacf1a8c46bf9689316a3",
+        "delta_sha256": "2c86143625f95b65692590461732d5bcb64aa85265d2fc7d1f36642e02075a75",
+        "delta_bytes": 47290,
+        "bytes": 53484,
+        "path": "candidates/20261227-porticos-and-distant-shells/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2.fbx.zst",
+        "blob": "e9c2d98694663d7793e7723fa3675df3ea0e07fa"
+      },
+      {
+        "t": "20261227-porticos-and-distant-shells",
+        "f": "NA_FranklinField_Trial_LOD2_BaseColor.png",
+        "from": "dc7930896ff5526921ffd48835eb19a8b09541553cbc968c2e54b605364dcf11",
+        "to": "d9992bc106e55a8dbd08acd873266b86b600771ef2c1aae9f42ef301e86a208a",
+        "delta_sha256": "49b8482da07fd38ad0324c3c57e8bb35207b210de30839583b266f6f20eb405a",
+        "delta_bytes": 136098,
+        "bytes": 139445,
+        "path": "candidates/20261227-porticos-and-distant-shells/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_BaseColor.png.zst",
+        "blob": "1db2ddaa830f920aca1a495144440b6fb5dee526"
+      },
+      {
+        "t": "20261227-porticos-and-distant-shells",
+        "f": "NA_FranklinField_Trial_LOD2_ControlMask.png",
+        "from": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "to": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "delta_sha256": "33262ca9aefea452fa1f7b1b5ad9375ef8484ab7af560978f554f78456015c0f",
+        "delta_bytes": 101,
+        "bytes": 4144,
+        "path": "candidates/20261227-porticos-and-distant-shells/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_ControlMask.png.zst",
+        "blob": "73c9c2e0280c7c7306c348317769d6db9bdfa912"
+      },
+      {
+        "t": "20261227-porticos-and-distant-shells",
+        "f": "NA_FranklinField_Trial_LOD2_Emissive.png",
+        "from": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "to": "4ced6c12b9b764c1d0e31c8cee4238ce617acbbbd21f9010b1ea7cacab991c9a",
+        "delta_sha256": "830e12974d1e43bacdcb96089fd8ddd0e71af1f06a43f29aff28cf31d8990bbc",
+        "delta_bytes": 152,
+        "bytes": 6496,
+        "path": "candidates/20261227-porticos-and-distant-shells/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_Emissive.png.zst",
+        "blob": "6edbb00ae534e3ce940469913ded0093e6deff0f"
+      },
+      {
+        "t": "20261227-porticos-and-distant-shells",
+        "f": "NA_FranklinField_Trial_LOD2_MaskMap.png",
+        "from": "4e60c03e4a5a995718c9928c81d47cb0c7ffcf4f4217c55b94d4ab04b8d50ab2",
+        "to": "938f80a812b3bc0bdfdd51ccb2031f381b5e90f3c15c411c9c635dcdee538033",
+        "delta_sha256": "458db0fdd74624b6a2ff1cbdd8f16de57197872d2aaacdcf7c4ea02de452a51f",
+        "delta_bytes": 20693,
+        "bytes": 23862,
+        "path": "candidates/20261227-porticos-and-distant-shells/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_MaskMap.png.zst",
+        "blob": "d57f3d933ba93c4aeec7eb66e60d75f4b5fb9d7e"
+      },
+      {
+        "t": "20261227-porticos-and-distant-shells",
+        "f": "NA_FranklinField_Trial_LOD2_Normal.png",
+        "from": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+        "to": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+        "delta_sha256": "802bf63f1cbc577398f8b1c6ba1227c9ace4b7fad61ac6f1128cbfefb325622e",
+        "delta_bytes": 154,
+        "bytes": 5331,
+        "path": "candidates/20261227-porticos-and-distant-shells/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_Normal.png.zst",
+        "blob": "ac832b50fa22438ccf8dc25f565e87c63e7e71a2"
+      }
+    ],
+    "comparison_steps": [
+      {
+        "t": "20261228-franklin-field-terraces",
+        "f": "NA_FranklinField_Trial_LOD2.fbx",
+        "from": "5c0c5a2bdbb6f59e27085c41b48733255c3c462f26caacf1a8c46bf9689316a3",
+        "to": "a21b426b0270a91dbdc34b7bf216d1873345d2164baafc57dedc37cd0f3ba1f1",
+        "bytes": 52588,
+        "delta_bytes": 52601,
+        "delta_sha256": "6fe8e70374cc896ea32a0fd5eb0dfd37e795ca1400410a54cbfd04046e961a37",
+        "path": "candidates/20261228-franklin-field-terraces/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2.fbx.zst",
+        "blob": "24a93cc71f9b1e42098178787d66c7b1c15410c4"
+      },
+      {
+        "t": "20261228-franklin-field-terraces",
+        "f": "NA_FranklinField_Trial_LOD2_BaseColor.png",
+        "from": "d9992bc106e55a8dbd08acd873266b86b600771ef2c1aae9f42ef301e86a208a",
+        "to": "45941cc608d1e9196ac968afde1917d6a507a9a1f175d685e4ee5db7944a0829",
+        "bytes": 143801,
+        "delta_bytes": 13411,
+        "delta_sha256": "11da22d932f46cdcfaeca42caeee90feeffa336130898954b13fb8f38d35e396",
+        "path": "candidates/20261228-franklin-field-terraces/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_BaseColor.png.zst",
+        "blob": "90010294d8e9dd3dc692d2902a09a719d8187b58"
+      },
+      {
+        "t": "20261228-franklin-field-terraces",
+        "f": "NA_FranklinField_Trial_LOD2_MaskMap.png",
+        "from": "938f80a812b3bc0bdfdd51ccb2031f381b5e90f3c15c411c9c635dcdee538033",
+        "to": "9514dad37d3efd2264a5e3ad76241cbdd5e93787fd285e7ff736126c7783d419",
+        "bytes": 23944,
+        "delta_bytes": 757,
+        "delta_sha256": "d0d2ee8ed9017ff3fbff84752f19d87719f0db583742d910b5c2d776dab665f0",
+        "path": "candidates/20261228-franklin-field-terraces/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_MaskMap.png.zst",
+        "blob": "19fbae3622ea5692d31501d431f8d840a23dd99f"
+      },
+      {
+        "t": "20261228-franklin-field-terraces",
+        "f": "NA_FranklinField_Trial_LOD2_Normal.png",
+        "from": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+        "to": "89701feb69684a224ff5281769a31bfbff6aafabdf6d5d83028ead9dd4725c00",
+        "bytes": 12269,
+        "delta_bytes": 12282,
+        "delta_sha256": "456d52363abde62a3c54a983417c90bdff3e97c709dcf899ecd62882b8acbeba",
+        "path": "candidates/20261228-franklin-field-terraces/patches/Penn/FranklinField/NA_FranklinField_Trial_LOD2_Normal.png.zst",
+        "blob": "fb714ddf901ed5ba156e8bc4713afdb0f7f68aac"
+      }
+    ],
+    "at_commit": "f34b124e5906bc024e062b27a620f613b0f124fc",
+    "direct_from_technical": true
+  }
+}
