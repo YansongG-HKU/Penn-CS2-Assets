@@ -1,0 +1,1370 @@
+{
+ "Penn/AnnenbergCenter": {
+  "fbx": "NA_AnnenbergCenterTrial_10x9_LOD1.fbx",
+  "prior": "7214311eecc44b09f06971f190bd472e82dc92b289b4e4406f9985ed890fd537",
+  "current": "3c78d1c4dec0527b01a9e79e51f64da848a5eb627a70e116d1ce21aa8478a733",
+  "faces": [
+   17413,
+   15051
+  ],
+  "removed": 2362,
+  "min_z_removed_m": 0.042,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 168,
+    "multiple_owners": 395,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 4305,
+    "multiple_owners": 395,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 11256,
+    "near": 35,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 11256,
+    "near": 11256,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 31831197,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 3306800,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    27169,
+    17413,
+    500
+   ],
+   "all_layers": [
+    27641,
+    17855,
+    932
+   ],
+   "zip_bytes": 10373456
+  },
+  "after": {
+   "body": [
+    27169,
+    15051,
+    500
+   ],
+   "all_layers": [
+    27641,
+    15493,
+    932
+   ],
+   "zip_bytes": 10311705
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 666,
+    "maximum": 13,
+    "mean_rgb": 0.007638999
+   },
+   {
+    "name": "roof",
+    "changed": 702,
+    "maximum": 12,
+    "mean_rgb": 0.008314137
+   },
+   {
+    "name": "oblique",
+    "changed": 2833,
+    "maximum": 32,
+    "mean_rgb": 0.068931949
+   }
+  ]
+ },
+ "Penn/ClaudiaCohenHall": {
+  "fbx": "NA_ClaudiaCohenHall_7x5_LOD1.fbx",
+  "prior": "b9180f15e1ab812a37eb138f7011232434330e8172d7ed1590f4e270bcc83d1d",
+  "current": "269cc949b4c8288f0acbae4cdfea69fbfca108d95d9fec836f3e6ee36983f205",
+  "faces": [
+   11404,
+   9437
+  ],
+  "removed": 1967,
+  "min_z_removed_m": 0.172273,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 3221,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 10752,
+    "near": 308,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 10752,
+    "near": 10752,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 40968453,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 2753800,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    18020,
+    11404,
+    496
+   ],
+   "all_layers": [
+    18404,
+    11788,
+    880
+   ],
+   "zip_bytes": 1773335
+  },
+  "after": {
+   "body": [
+    18020,
+    9437,
+    496
+   ],
+   "all_layers": [
+    18404,
+    9821,
+    880
+   ],
+   "zip_bytes": 1743358
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "roof",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "oblique",
+    "changed": 1,
+    "maximum": 11,
+    "mean_rgb": 4.3829e-05
+   }
+  ]
+ },
+ "Penn/CollegeHall": {
+  "fbx": "NA_CollegeHall_11x7_LOD1.fbx",
+  "prior": "5be5f5cae3371c2a09e4cdf9e46d5ab221212fa916dc723027a3e1b969ccc86d",
+  "current": "f4de96703ef7776bb8c143e3b0a9551f0b1a85e31f8026bf197c1fe6a9a1f23d",
+  "faces": [
+   66779,
+   56178
+  ],
+  "removed": 10601,
+  "min_z_removed_m": 0.042,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 0,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 285,
+    "multiple_owners": 18120,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 11722,
+    "multiple_owners": 11379,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 73472,
+    "near": 24091,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 73472,
+    "near": 73472,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 30100386,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 14841400,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    96699,
+    66779,
+    499
+   ],
+   "all_layers": [
+    99435,
+    69515,
+    3114
+   ],
+   "zip_bytes": 6892409
+  },
+  "after": {
+   "body": [
+    96699,
+    56178,
+    499
+   ],
+   "all_layers": [
+    99435,
+    58914,
+    3114
+   ],
+   "zip_bytes": 6731946
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 1183,
+    "maximum": 99,
+    "mean_rgb": 0.112135359
+   },
+   {
+    "name": "roof",
+    "changed": 1137,
+    "maximum": 58,
+    "mean_rgb": 0.086272548
+   },
+   {
+    "name": "oblique",
+    "changed": 2157,
+    "maximum": 144,
+    "mean_rgb": 0.249681661
+   }
+  ]
+ },
+ "Penn/FisherFineArts": {
+  "fbx": "NA_FisherFineArtsTrial_8x6_LOD1.fbx",
+  "prior": "a1cef00c85c2a0025c8d99ad576fd2f0eefd2cd42a03f8dc833920d927fade0e",
+  "current": "c6264b879bc0f7f39fb3ff915285596a96c770268d0adb06e32e871e01d3069d",
+  "faces": [
+   11960,
+   9443
+  ],
+  "removed": 2517,
+  "min_z_removed_m": 0.350003,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 2072,
+    "multiple_owners": 1216,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 3520,
+    "multiple_owners": 526,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 8708,
+    "near": 338,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 8708,
+    "near": 8708,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 31306078,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 3523800,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    15456,
+    11960,
+    497
+   ],
+   "all_layers": [
+    15767,
+    12271,
+    808
+   ],
+   "zip_bytes": 17572640
+  },
+  "after": {
+   "body": [
+    15456,
+    9443,
+    497
+   ],
+   "all_layers": [
+    15767,
+    9754,
+    808
+   ],
+   "zip_bytes": 17450042
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 421,
+    "maximum": 84,
+    "mean_rgb": 0.032969352
+   },
+   {
+    "name": "roof",
+    "changed": 390,
+    "maximum": 56,
+    "mean_rgb": 0.020826253
+   },
+   {
+    "name": "oblique",
+    "changed": 955,
+    "maximum": 81,
+    "mean_rgb": 0.072352941
+   }
+  ]
+ },
+ "Penn/FranklinField": {
+  "fbx": "NA_FranklinField_Trial_LOD1.fbx",
+  "prior": "b4a31c1b6eb897aee065f6034d159f34e74de4b69e316fe9cf668f2dce7897c0",
+  "current": "3c3c714720e5053854aa71114709586bc0810a07d3c64e06968dcb707f6735a2",
+  "faces": [
+   10632,
+   10516
+  ],
+  "removed": 116,
+  "min_z_removed_m": 12.8,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   8,
+   8
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 2212,
+    "multiple_owners": 208,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 2278,
+    "multiple_owners": 208,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 8008,
+    "near": 0,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 8008,
+    "near": 8008,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 27683645,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 162400,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    17652,
+    10632,
+    500
+   ],
+   "all_layers": [
+    17938,
+    10918,
+    786
+   ],
+   "zip_bytes": 1320766
+  },
+  "after": {
+   "body": [
+    17652,
+    10516,
+    500
+   ],
+   "all_layers": [
+    17938,
+    10802,
+    786
+   ],
+   "zip_bytes": 1318015
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "roof",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "oblique",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   }
+  ]
+ },
+ "Penn/HillCollegeHouse": {
+  "fbx": "NA_HillCollegeHouse_10x6_LOD1.fbx",
+  "prior": "627e57ea1f8ec4f40c3f6b1c8a70b274da80ca569e0936f751f817e00365a9a6",
+  "current": "a190a16222460425a5efd4ac1a84d09f2d30a313fde66da0e0036adb6c60f8a1",
+  "faces": [
+   23116,
+   20134
+  ],
+  "removed": 2982,
+  "min_z_removed_m": 3.6,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 1540,
+    "multiple_owners": 570,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 6301,
+    "multiple_owners": 570,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 15120,
+    "near": 0,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 15120,
+    "near": 15120,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 30543603,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 4174800,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    34828,
+    23116,
+    480
+   ],
+   "all_layers": [
+    35368,
+    23656,
+    1020
+   ],
+   "zip_bytes": 5986655
+  },
+  "after": {
+   "body": [
+    34828,
+    20134,
+    480
+   ],
+   "all_layers": [
+    35368,
+    20674,
+    1020
+   ],
+   "zip_bytes": 5953525
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 371,
+    "maximum": 13,
+    "mean_rgb": 0.005027826
+   },
+   {
+    "name": "roof",
+    "changed": 470,
+    "maximum": 8,
+    "mean_rgb": 0.005623529
+   },
+   {
+    "name": "oblique",
+    "changed": 661,
+    "maximum": 24,
+    "mean_rgb": 0.020558247
+   }
+  ]
+ },
+ "Penn/HoustonHall": {
+  "fbx": "NA_HoustonHall_11x5_LOD1.fbx",
+  "prior": "39b858ac7e89b1bf3fe4d23e12add68a30e2d2fb401acf76ba92fecd1b524991",
+  "current": "7995b6f6a0958ca0d161d31f3c821f9b8dfb48f61eddc12c58671886a2bf64c5",
+  "faces": [
+   9334,
+   7544
+  ],
+  "removed": 1790,
+  "min_z_removed_m": 0.042,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 116,
+    "multiple_owners": 214,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 3114,
+    "multiple_owners": 209,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 5712,
+    "near": 0,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 5712,
+    "near": 5712,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 25546939,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 2506000,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    14026,
+    9334,
+    492
+   ],
+   "all_layers": [
+    14230,
+    9538,
+    696
+   ],
+   "zip_bytes": 18052867
+  },
+  "after": {
+   "body": [
+    14026,
+    7544,
+    492
+   ],
+   "all_layers": [
+    14230,
+    7748,
+    696
+   ],
+   "zip_bytes": 18013281
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 1,
+    "maximum": 8,
+    "mean_rgb": 7.583e-05
+   },
+   {
+    "name": "roof",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "oblique",
+    "changed": 1,
+    "maximum": 1,
+    "mean_rgb": 6.92e-06
+   }
+  ]
+ },
+ "Penn/IrvineAuditorium": {
+  "fbx": "NA_IrvineAuditorium_7x7_LOD1.fbx",
+  "prior": "c744fb8c28b8dd8b99930a39d3235dfd82825f60ebb6d14679556b0743720bfa",
+  "current": "ed0d2a47e70edb2265e58d63795eb3fc3e97f01f3f57c029c2942de0c050b21c",
+  "faces": [
+   9032,
+   7696
+  ],
+  "removed": 1336,
+  "min_z_removed_m": 0.015,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 1836,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 9492,
+    "near": 586,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 9492,
+    "near": 9492,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 38286115,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 1870400,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    16640,
+    9032,
+    500
+   ],
+   "all_layers": [
+    16979,
+    9371,
+    839
+   ],
+   "zip_bytes": 5431039
+  },
+  "after": {
+   "body": [
+    16640,
+    7696,
+    500
+   ],
+   "all_layers": [
+    16979,
+    8035,
+    839
+   ],
+   "zip_bytes": 5378729
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 30,
+    "maximum": 4,
+    "mean_rgb": 0.000174738
+   },
+   {
+    "name": "roof",
+    "changed": 137,
+    "maximum": 9,
+    "mean_rgb": 0.000956661
+   },
+   {
+    "name": "oblique",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   }
+  ]
+ },
+ "Penn/PennMuseum": {
+  "fbx": "NA_PennMuseum_21x15_LOD1.fbx",
+  "prior": "6953e7efc0010bfa29b4ff6e9d1e2e15ca8f811d7194e58293190b86ef01a70a",
+  "current": "353ba6802bdcaa3aa64ab8afd8fe128d7ddae065538e01ab56f0a8edd4ff86d0",
+  "faces": [
+   4186,
+   3828
+  ],
+  "removed": 358,
+  "min_z_removed_m": 2.000003,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 0,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 533,
+    "multiple_owners": 517,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 882,
+    "multiple_owners": 217,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 4928,
+    "near": 0,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 4928,
+    "near": 4928,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 25387709,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 501200,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    5178,
+    4186,
+    498
+   ],
+   "all_layers": [
+    5354,
+    4362,
+    674
+   ],
+   "zip_bytes": 6761663
+  },
+  "after": {
+   "body": [
+    5178,
+    3828,
+    498
+   ],
+   "all_layers": [
+    5354,
+    4004,
+    674
+   ],
+   "zip_bytes": 6756292
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "roof",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "oblique",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   }
+  ]
+ },
+ "Penn/QuadMemorialTower": {
+  "fbx": "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx",
+  "prior": "5e8ec0487ace1af5d012b08c4599aedfb211deb216e15b151368322df4afb6d7",
+  "current": "adfbee227ec169c1d47c09c4d0bf78ba16faa8c38a1b9a4bea3c5259eb8cd989",
+  "faces": [
+   11017,
+   9375
+  ],
+  "removed": 1642,
+  "min_z_removed_m": 0.599997,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 1096,
+    "multiple_owners": 208,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 3642,
+    "multiple_owners": 178,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 2912,
+    "near": 280,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 2912,
+    "near": 2912,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 40585998,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 2298800,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    12985,
+    11017,
+    500
+   ],
+   "all_layers": [
+    13089,
+    11121,
+    604
+   ],
+   "zip_bytes": 6662279
+  },
+  "after": {
+   "body": [
+    12985,
+    9375,
+    500
+   ],
+   "all_layers": [
+    13089,
+    9479,
+    604
+   ],
+   "zip_bytes": 6606612
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 231,
+    "maximum": 41,
+    "mean_rgb": 0.003682677
+   },
+   {
+    "name": "roof",
+    "changed": 288,
+    "maximum": 8,
+    "mean_rgb": 0.002832219
+   },
+   {
+    "name": "oblique",
+    "changed": 1315,
+    "maximum": 26,
+    "mean_rgb": 0.026463668
+   }
+  ]
+ },
+ "Penn/SteinbergDietrich": {
+  "fbx": "NA_SteinbergDietrich_16x10_LOD1.fbx",
+  "prior": "ca35cbdc3f8dc27a95fd1ead7126ea0b18fd33f1e6258c02076df90491310502",
+  "current": "febdd7fed188adb23bb16f73a54a7960687c8b76622183ba8b10379c72269980",
+  "faces": [
+   11416,
+   10710
+  ],
+  "removed": 706,
+  "min_z_removed_m": 1.0,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 4919,
+    "multiple_owners": 335,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 5968,
+    "multiple_owners": 335,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 9240,
+    "near": 48,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 9240,
+    "near": 9240,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 27075096,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 988400,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    21284,
+    11416,
+    500
+   ],
+   "all_layers": [
+    21614,
+    11746,
+    830
+   ],
+   "zip_bytes": 14891233
+  },
+  "after": {
+   "body": [
+    21284,
+    10710,
+    500
+   ],
+   "all_layers": [
+    21614,
+    11040,
+    830
+   ],
+   "zip_bytes": 14884829
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 219,
+    "maximum": 19,
+    "mean_rgb": 0.003943134
+   },
+   {
+    "name": "roof",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "oblique",
+    "changed": 918,
+    "maximum": 28,
+    "mean_rgb": 0.023900807
+   }
+  ]
+ },
+ "Penn/VanPeltLibrary": {
+  "fbx": "NA_VanPeltLibrary_18x6_LOD1.fbx",
+  "prior": "4eaab05a511d4d44d2bce2fbe47cf5d14c82ca563e31783000c6fb8ee9ed78ae",
+  "current": "8ec8986f3f74ddd489fb324af3337f24c1121e6b3504807008b7b1a783688fcc",
+  "faces": [
+   63120,
+   55082
+  ],
+  "removed": 8038,
+  "min_z_removed_m": 0.06,
+  "retained_positions_loop_uv_and_authored_normals_identical": true,
+  "tangent_arrays": 2,
+  "loose": [
+   0,
+   0
+  ],
+  "edge_counts": [
+   {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   {
+    "open_edges": 12770,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  ],
+  "panes": {
+   "out": {
+    "tests": 40432,
+    "near": 7139,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   },
+   "in": {
+    "tests": 40432,
+    "near": 40432,
+    "newly_lost": 0,
+    "shift_over_1mm": 0,
+    "max_delta_m": 0.0
+   }
+  },
+  "unoccluded": {
+   "directions": 74,
+   "screen": 706,
+   "vertical": 1377,
+   "hits": 22795948,
+   "exposed": 0,
+   "lost": 0,
+   "added": 0,
+   "changed_ids": 0,
+   "max_depth_m": 0.0,
+   "diagnostic": []
+  },
+  "shield": {
+   "probes": 11253200,
+   "escaped_front": 0,
+   "escaped_back": 0,
+   "restored": 0
+  },
+  "escapes": [],
+  "before": {
+   "body": [
+    97848,
+    63120,
+    464
+   ],
+   "all_layers": [
+    99292,
+    64564,
+    1908
+   ],
+   "zip_bytes": 5833962
+  },
+  "after": {
+   "body": [
+    97848,
+    55082,
+    464
+   ],
+   "all_layers": [
+    99292,
+    56526,
+    1908
+   ],
+   "zip_bytes": 5780753
+  },
+  "same_camera": [
+   {
+    "name": "approach",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "roof",
+    "changed": 0,
+    "maximum": 0,
+    "mean_rgb": 0.0
+   },
+   {
+    "name": "oblique",
+    "changed": 9,
+    "maximum": 10,
+    "mean_rgb": 0.000276817
+   }
+  ]
+ }
+}

@@ -1,0 +1,3250 @@
+{
+  "Penn/AnnenbergCenter": {
+    "NA_AnnenbergCenterTrial_10x9.fbx": {
+      "sha": "a702e59365a87d7086d935088a0fbfc3d876267eb719a84ae34d56c780205846",
+      "bytes": 1023596,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_AnnenbergCenterTrial_10x9_BaseColor.png",
+        "NA_AnnenbergCenterTrial_10x9_Emissive.png",
+        "NA_AnnenbergCenterTrial_10x9_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9",
+          27169,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 27169,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.0,
+          -36.0,
+          -0.05002
+        ],
+        [
+          40.0,
+          36.0,
+          31.200006
+        ]
+      ],
+      "pos_sha": "644e82c13354e07ff7a01db3297fc8cb976546268f8bbb92df340c3ee50b42a0",
+      "normal_sha": "b0a5a0f239437ff0837bd967c203accf752f18d724a4a02d66697ad3c5b35b90",
+      "uv_sha": "bbddb4b1523c8e35848a8b78461cf0e755a0cca44c6eb951ab4f3e31af838afa"
+    },
+    "NA_AnnenbergCenterTrial_10x9_Gls.fbx": {
+      "sha": "40316720bcb742110e75fb7796e3c0612bac34359a115c4bcc97a4f2cb3f2c70",
+      "bytes": 13404,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_Gls",
+          70,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 70,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.78,
+          -12.12,
+          0.815002
+        ],
+        [
+          4.78,
+          -12.119999,
+          7.285002
+        ]
+      ],
+      "pos_sha": "170a609cb165e11460ba9cf1293435575798b94dbde6e8fb2b1224b5dc2f6100",
+      "normal_sha": "22a4478ad2e49f237e37b91a55575afea2982c80bfab136e7fedf809ec50af81",
+      "uv_sha": "2aeb1c4ecde92a7ac5ef6e5db7cf415a318d30d2474ee2aa65f57fdca96318bd"
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD1.fbx": {
+      "sha": "3c78d1c4dec0527b01a9e79e51f64da848a5eb627a70e116d1ce21aa8478a733",
+      "bytes": 668956,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_AnnenbergCenterTrial_10x9_BaseColor.png",
+        "NA_AnnenbergCenterTrial_10x9_Emissive.png",
+        "NA_AnnenbergCenterTrial_10x9_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_LOD1",
+          15051,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 15051,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.0,
+          -36.0,
+          -0.05002
+        ],
+        [
+          40.0,
+          36.0,
+          31.200006
+        ]
+      ],
+      "pos_sha": "2ca068567f4bdc2e83bd112414e723ace88b396182100f9fe3b744ce4336ac74",
+      "normal_sha": "52f61ccbc4d4deaf55b8fdd441df6b9566fcb9519bf5608f0b26f4df25009d92",
+      "uv_sha": "36997c87dce8d2c6b0ab066cae58bef65602e13b3f0ccd1920d3ea0f61b04464"
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Gls.fbx": {
+      "sha": "125beae9da7ae3aad7080008f9cec893475e6cfa9206707374aa8ea93e991f03",
+      "bytes": 12668,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_LOD1_Gls",
+          40,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 40,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.78,
+          -12.12,
+          0.815002
+        ],
+        [
+          4.78,
+          -12.119999,
+          7.285002
+        ]
+      ],
+      "pos_sha": "205cfbda745a26262e2f121f0b1c7c89d5a3866f44000e4b9d65f1b443eda81c",
+      "normal_sha": "48e2befa37a842a383a8c08d13a1f645d3397e3348d1ff1b8170337327eb3283",
+      "uv_sha": "622f09db3befd990b8d37342d086a0f4c52d44b02d7568595d9d3ad8b84c13c7"
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD1_Win.fbx": {
+      "sha": "c61af3b36b9a3f424cf8c4248da6ee9959b9cb3a153f31f4856a2b84b515b7ac",
+      "bytes": 25292,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_LOD1_Win",
+          402,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 402,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -38.032001,
+          -30.03203,
+          1.499984
+        ],
+        [
+          38.032001,
+          28.032003,
+          25.700008
+        ]
+      ],
+      "pos_sha": "d507d0925b38a1acb0ae5e68cf3554a88e4800cdd69b7c7c2c1d5b7b41e06e86",
+      "normal_sha": "fa8a81f106bb59c0d9f919718f0ea9c7a192b618ea06eb49cb83d4a3501a180f",
+      "uv_sha": "31878316f6e140f41dca0fc778d99d450f571eb5abda053e7c73daec9eb278c8"
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2.fbx": {
+      "sha": "b074faa103c2b3d7465d5d9de89660a011a4716c4b64d5dfdd2000e9b4f64c5b",
+      "bytes": 39964,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_AnnenbergCenterTrial_10x9_LOD2_BaseColor.png",
+        "NA_AnnenbergCenterTrial_10x9_LOD2_Emissive.png",
+        "NA_AnnenbergCenterTrial_10x9_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_LOD2",
+          500,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 500,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.0,
+          -36.0,
+          -0.05002
+        ],
+        [
+          40.0,
+          36.0,
+          31.200006
+        ]
+      ],
+      "pos_sha": "a97b3736770bde1f5ef8f1895cc88880d02e640ed8b2fdcebcb57715c80720f9",
+      "normal_sha": "9bb7f2d90d66518e8e88d9b28c8d586262d82814784b15379e4ccca2e098aa89",
+      "uv_sha": "59aee12e55eb96212deb4675f45974a7176c6afe487d8ca6377722122ae00b69"
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Gls.fbx": {
+      "sha": "c5947ed17951bc7b1b347debbc928756419f38b9d363d5daa754a0b324340257",
+      "bytes": 12412,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_LOD2_Gls",
+          30,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 30,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.78,
+          -12.12,
+          0.815002
+        ],
+        [
+          4.78,
+          -12.119999,
+          7.285002
+        ]
+      ],
+      "pos_sha": "57640181039d4dea65c25f7e35203e7c16dfe19ecbdecedc3e7e79dbf4257910",
+      "normal_sha": "61aab0db7b5221ce363ab6e10a34e916e2b833219638a958c54fc0f5a69a515c",
+      "uv_sha": "aeacba16fa171fe0e7253268061e1211755b68bd1de2595ba3aad5e587449ac0"
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2_Win.fbx": {
+      "sha": "1631a034a8d6ea4d981082f4e48d6c246ceb110316f689715a10bcce8279b496",
+      "bytes": 27228,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_LOD2_Win",
+          402,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 402,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -38.032001,
+          -30.03203,
+          1.499984
+        ],
+        [
+          38.032001,
+          28.032003,
+          25.700008
+        ]
+      ],
+      "pos_sha": "d507d0925b38a1acb0ae5e68cf3554a88e4800cdd69b7c7c2c1d5b7b41e06e86",
+      "normal_sha": "fa8a81f106bb59c0d9f919718f0ea9c7a192b618ea06eb49cb83d4a3501a180f",
+      "uv_sha": "31878316f6e140f41dca0fc778d99d450f571eb5abda053e7c73daec9eb278c8"
+    },
+    "NA_AnnenbergCenterTrial_10x9_Win.fbx": {
+      "sha": "9db6132d5718782c31e67455bd41b6ea6724ce944b92154f15c6e503c02d6f31",
+      "bytes": 25276,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_AnnenbergCenterTrial_10x9_Win",
+          402,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 402,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -38.032001,
+          -30.03203,
+          1.499984
+        ],
+        [
+          38.032001,
+          28.032003,
+          25.700008
+        ]
+      ],
+      "pos_sha": "d507d0925b38a1acb0ae5e68cf3554a88e4800cdd69b7c7c2c1d5b7b41e06e86",
+      "normal_sha": "fa8a81f106bb59c0d9f919718f0ea9c7a192b618ea06eb49cb83d4a3501a180f",
+      "uv_sha": "31878316f6e140f41dca0fc778d99d450f571eb5abda053e7c73daec9eb278c8"
+    }
+  },
+  "Penn/ClaudiaCohenHall": {
+    "NA_ClaudiaCohenHall_7x5.fbx": {
+      "sha": "e6c203c0da23f500fd8db07ee8249574ac3aa83f74652d9362cc8355a05908f7",
+      "bytes": 535692,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_ClaudiaCohenHall_7x5_BaseColor.png",
+        "NA_ClaudiaCohenHall_7x5_Emissive.png",
+        "NA_ClaudiaCohenHall_7x5_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_ClaudiaCohenHall_7x5",
+          18020,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 18020,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.299999,
+          -19.948999,
+          -2e-06
+        ],
+        [
+          22.299999,
+          14.300003,
+          23.000004
+        ]
+      ],
+      "pos_sha": "7e364b0f78b2fe2ecb8ee287878f72c8492829179beb0f779496cd05de0a7bfd",
+      "normal_sha": "d929b4d52a273fbf37648bcc288b4b1b49a8823d52dc1e84d2e8b9ef23192517",
+      "uv_sha": "b20fa33f102a68acb7ca24b55f136d07b1484f211b3428ac87d03d7b44adbee8"
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD1.fbx": {
+      "sha": "269cc949b4c8288f0acbae4cdfea69fbfca108d95d9fec836f3e6ee36983f205",
+      "bytes": 293276,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_ClaudiaCohenHall_7x5_BaseColor.png",
+        "NA_ClaudiaCohenHall_7x5_Emissive.png",
+        "NA_ClaudiaCohenHall_7x5_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_ClaudiaCohenHall_7x5_LOD1",
+          9437,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 9437,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.299999,
+          -19.948999,
+          -2e-06
+        ],
+        [
+          22.299999,
+          14.300003,
+          23.000004
+        ]
+      ],
+      "pos_sha": "3546206f42aeba8ac76aa6936826e50a400d57b48fccb5519c0a9d6eae103d64",
+      "normal_sha": "b468f579a4991f372b0421ddb7960c632c1502f5e1d4aa9e34f8c5a43b479159",
+      "uv_sha": "a9051bb4f9bac8a73819e412aae5a44f6977805da95677ab7c621c982b404163"
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD1_Win.fbx": {
+      "sha": "0d863a34fb326525104b019806ae8e19b030504287ff6b5d0625ea2ec33cd2a7",
+      "bytes": 24972,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_ClaudiaCohenHall_7x5_LOD1_Win",
+          384,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 384,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.024,
+          -17.524,
+          0.390002
+        ],
+        [
+          22.024,
+          14.024003,
+          18.720001
+        ]
+      ],
+      "pos_sha": "d9ce1b58899a91f97f94537442751cdb348be7e350f9f03099057f9bfbad5791",
+      "normal_sha": "0288958805db1d38bf24fdf88c3ad608d30ff21a6e535fd47a1857dcfad398f6",
+      "uv_sha": "8d9e8da833ea1bc5ec411f3540f7d6911a2de83618c14fa46b888a709bd5bcd8"
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD2.fbx": {
+      "sha": "0c1fef1517fe80c67d3edec4945284e2f0766384ed9243273d45dbe9fe5385f9",
+      "bytes": 37420,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_ClaudiaCohenHall_7x5_LOD2_BaseColor.png",
+        "NA_ClaudiaCohenHall_7x5_LOD2_Emissive.png",
+        "NA_ClaudiaCohenHall_7x5_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_ClaudiaCohenHall_7x5_LOD2.001",
+          496,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 496,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.200001,
+          -19.948999,
+          -2e-06
+        ],
+        [
+          22.200001,
+          14.2,
+          23.000002
+        ]
+      ],
+      "pos_sha": "5d79f3f4e18838f70cf975fffeac10b95a607c9b7b9c132dec95f52254062bbb",
+      "normal_sha": "4afc0d5d89f745a7ba3279d7eb3074198eb69601573503e426fac08380952959",
+      "uv_sha": "7f731723d9447aa397b9703ebe99660f0eebdc6535da900de8ebeb175fcfaa23"
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD2_Win.fbx": {
+      "sha": "24e8fb07e609cd458bfe1e3903593e48414a4f744626e1811570ffb0a06172ca",
+      "bytes": 24604,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_ClaudiaCohenHall_7x5_LOD2_Win",
+          384,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 384,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.024,
+          -17.524,
+          0.390002
+        ],
+        [
+          22.024,
+          14.024003,
+          18.720001
+        ]
+      ],
+      "pos_sha": "d9ce1b58899a91f97f94537442751cdb348be7e350f9f03099057f9bfbad5791",
+      "normal_sha": "00cbf07e4285c5444c010692f28fec17d90f3f3e5256ecb15a571b4781158b0b",
+      "uv_sha": "8d9e8da833ea1bc5ec411f3540f7d6911a2de83618c14fa46b888a709bd5bcd8"
+    },
+    "NA_ClaudiaCohenHall_7x5_Win.fbx": {
+      "sha": "6321efe8f729e264f23d2115503f931b64e1389f09d8544cf1a53ddc93a2758a",
+      "bytes": 24956,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_ClaudiaCohenHall_7x5_Win",
+          384,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 384,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -22.024,
+          -17.524,
+          0.390002
+        ],
+        [
+          22.024,
+          14.024003,
+          18.720001
+        ]
+      ],
+      "pos_sha": "d9ce1b58899a91f97f94537442751cdb348be7e350f9f03099057f9bfbad5791",
+      "normal_sha": "0288958805db1d38bf24fdf88c3ad608d30ff21a6e535fd47a1857dcfad398f6",
+      "uv_sha": "8d9e8da833ea1bc5ec411f3540f7d6911a2de83618c14fa46b888a709bd5bcd8"
+    }
+  },
+  "Penn/CollegeHall": {
+    "NA_CollegeHall_11x7.fbx": {
+      "sha": "2d7836539c0414bbcd5e6c8505b847e9cca38eeef6e5942f125e4e03ee2ab8ff",
+      "bytes": 2028316,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_CollegeHall_11x7_BaseColor.png",
+        "NA_CollegeHall_11x7_Emissive.png",
+        "NA_CollegeHall_11x7_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_Base",
+          96699,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 96699,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -44.0,
+          -28.0,
+          -0.050007
+        ],
+        [
+          44.0,
+          28.0,
+          32.400002
+        ]
+      ],
+      "pos_sha": "825b2909138e0792887d6d04356b0c1463a250f6b4d946340df24c5501daa442",
+      "normal_sha": "f990d1033b49cf815fa2646e1e7a52023e8c78a2ab773c18e849c16587553e58",
+      "uv_sha": "048bd763a8e9d5e4c42ea8d377640e868f98afb77886d968da8d7414de083a8c"
+    },
+    "NA_CollegeHall_11x7_Gls.fbx": {
+      "sha": "614d7a987523a5549b2e03cce64ab895312d75b9dde4abc7f60c117d395b227e",
+      "bytes": 16284,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_Gls",
+          112,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 112,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.42,
+          -22.109232,
+          2.900005
+        ],
+        [
+          4.42,
+          -21.690767,
+          3.350005
+        ]
+      ],
+      "pos_sha": "5e1916610ef219bd83b7fe762145ff43945c20ff1acc1205792243105b27df49",
+      "normal_sha": "38397f7821d9f1fa49d5a2534ac47ca33618083793bea8c2a94ffd571ae6125b",
+      "uv_sha": "a67c1742a33fc0a8df25d48bca9f04fdb6f8ce679bc296fe254a48b95775375d"
+    },
+    "NA_CollegeHall_11x7_LOD1.fbx": {
+      "sha": "f4de96703ef7776bb8c143e3b0a9551f0b1a85e31f8026bf197c1fe6a9a1f23d",
+      "bytes": 1205484,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_CollegeHall_11x7_BaseColor.png",
+        "NA_CollegeHall_11x7_Emissive.png",
+        "NA_CollegeHall_11x7_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_LOD1_Base",
+          56178,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 56178,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -44.0,
+          -28.0,
+          -0.050007
+        ],
+        [
+          44.0,
+          28.0,
+          32.400002
+        ]
+      ],
+      "pos_sha": "8b2586fc7a06d1f0184242a1efcc284b19fec385c054a7c11bc480c0fdcca354",
+      "normal_sha": "09c9b555abc27769778cc4d4a4e78143fd418b9349d5c315c084bf5ae9e641dc",
+      "uv_sha": "c7f992ab2b33594dcf169e080fda59e80a15f3a762b51f315345b0d0539e181c"
+    },
+    "NA_CollegeHall_11x7_LOD1_Gls.fbx": {
+      "sha": "aa5a38629e8f182564c5a60296f2d9a766bcf2bdb636431796593116a6043708",
+      "bytes": 16284,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_LOD1_Gls",
+          112,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 112,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -4.42,
+          -22.109232,
+          2.900005
+        ],
+        [
+          4.42,
+          -21.690767,
+          3.350005
+        ]
+      ],
+      "pos_sha": "5e1916610ef219bd83b7fe762145ff43945c20ff1acc1205792243105b27df49",
+      "normal_sha": "38397f7821d9f1fa49d5a2534ac47ca33618083793bea8c2a94ffd571ae6125b",
+      "uv_sha": "a67c1742a33fc0a8df25d48bca9f04fdb6f8ce679bc296fe254a48b95775375d"
+    },
+    "NA_CollegeHall_11x7_LOD1_Win.fbx": {
+      "sha": "ee4fc9b042fbd67d1444ee9a1dea9f39b6b25b9f59d26a33d3539f3f51b0e015",
+      "bytes": 81900,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_LOD1_Win",
+          2624,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 2624,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.18,
+          -19.957994,
+          1.200004
+        ],
+        [
+          40.18,
+          15.911006,
+          25.998037
+        ]
+      ],
+      "pos_sha": "659501810982ebcd3e59095b5a371b76d590981c87cc67950ba0719dab8d227f",
+      "normal_sha": "1e4f83a06d5c9543322a9ce8bf1dbd180b1dc400cc16703a829d0c4b1108632a",
+      "uv_sha": "8d0e94a2d40c9a0f6472768f9c188dca6ef3517edbdbd0f85ddb53d61bd006ae"
+    },
+    "NA_CollegeHall_11x7_LOD2.fbx": {
+      "sha": "667eea751f203caaaff4d7075cb1db26b5e6bb191da545d5e9193c4d6df71ea9",
+      "bytes": 33964,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_CollegeHall_11x7_LOD2_BaseColor.png",
+        "NA_CollegeHall_11x7_LOD2_Emissive.png",
+        "NA_CollegeHall_11x7_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_LOD2_Base",
+          499,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 499,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -44.0,
+          -28.0,
+          -0.050005
+        ],
+        [
+          44.0,
+          28.0,
+          32.400005
+        ]
+      ],
+      "pos_sha": "6c8bd29ed68c60f26e289cd530ab7615e386865083aa0a12d7185374cc216c4b",
+      "normal_sha": "f623b36bb00cab7cbcdda6b20b102f036e30e6c5200fce7db9efc024fc225a94",
+      "uv_sha": "16a1c5f5ca94be5219624eafc248b1e412f9802731050117e69645bd1b92f8bf"
+    },
+    "NA_CollegeHall_11x7_LOD2_Win.fbx": {
+      "sha": "d91b6d741584dae7b0b8142b8a69f3451008acd06a3ae02b84ae69bebd23a251",
+      "bytes": 86556,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_LOD2_Win",
+          2615,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 2615,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.18,
+          -19.957991,
+          1.200007
+        ],
+        [
+          40.18,
+          15.91101,
+          26.100044
+        ]
+      ],
+      "pos_sha": "90d22b0ef735878e1cabb90760bc91481192665cff01e84f5ef0fc6cf385d5b8",
+      "normal_sha": "a271c6a81695122994380dd99560bc1a721753d8b6e6ee000464cfe7aba67b6e",
+      "uv_sha": "242b1493032bb10fc08915c7e063a73323ff9b11c6a0f6a2a6d3600c165b26f9"
+    },
+    "NA_CollegeHall_11x7_Win.fbx": {
+      "sha": "5d9c7dff5c9f8b850072b5464fc85e65a95b7f1a2681cd794ad7299063c09db4",
+      "bytes": 81884,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_CollegeHall_11x7_Win",
+          2624,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 2624,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.18,
+          -19.957994,
+          1.200004
+        ],
+        [
+          40.18,
+          15.911006,
+          25.998037
+        ]
+      ],
+      "pos_sha": "659501810982ebcd3e59095b5a371b76d590981c87cc67950ba0719dab8d227f",
+      "normal_sha": "1e4f83a06d5c9543322a9ce8bf1dbd180b1dc400cc16703a829d0c4b1108632a",
+      "uv_sha": "8d0e94a2d40c9a0f6472768f9c188dca6ef3517edbdbd0f85ddb53d61bd006ae"
+    }
+  },
+  "Penn/FisherFineArts": {
+    "NA_FisherFineArtsTrial_8x6.fbx": {
+      "sha": "95cb861db6b57110d2c5a35d4a21efb5909a8cd0bb699b7f3e827054dbf66af3",
+      "bytes": 823852,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_FisherFineArtsTrial_8x6_BaseColor.png",
+        "NA_FisherFineArtsTrial_8x6_Emissive.png",
+        "NA_FisherFineArtsTrial_8x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_FisherFineArtsTrial_8x6",
+          15456,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 15456,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -32.0,
+          -24.0,
+          -0.05001
+        ],
+        [
+          32.0,
+          24.0,
+          38.0
+        ]
+      ],
+      "pos_sha": "a69e17f891638b08307bec1accd76954811791dd97fec00cf42f04ee8785b7f5",
+      "normal_sha": "fe227c34f0dcca75d476d779a255363ed20173f5fcc91f3794617775fa7293da",
+      "uv_sha": "5ae6a61ebfdd90acc942ba4cc645ea5fe2875fb56f8e8f0249302295ad7b0fcf"
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD1.fbx": {
+      "sha": "c6264b879bc0f7f39fb3ff915285596a96c770268d0adb06e32e871e01d3069d",
+      "bytes": 600876,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_FisherFineArtsTrial_8x6_BaseColor.png",
+        "NA_FisherFineArtsTrial_8x6_Emissive.png",
+        "NA_FisherFineArtsTrial_8x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_FisherFineArtsTrial_8x6_LOD1",
+          9443,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 9443,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -32.0,
+          -24.0,
+          -0.05001
+        ],
+        [
+          32.0,
+          24.0,
+          38.0
+        ]
+      ],
+      "pos_sha": "59876449741e8809caae2733197c7f061d557c9dd7b4050d27f89dd040dab131",
+      "normal_sha": "9ee7f7d3d287f64338fd17d3ff74db57413aff254f477f1622659a2d50847a8b",
+      "uv_sha": "a906197f3a9b828c09abd957b22b36b6b277f8d012fd27e0217ba3f5c5a44253"
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD1_Win.fbx": {
+      "sha": "db926fa63c242e46517f09c28fa0eb61f0b21d081bf65c78c8e01c81346b4722",
+      "bytes": 22476,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_FisherFineArtsTrial_8x6_LOD1_Win",
+          311,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 311,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -27.51,
+          -12.059998,
+          0.600004
+        ],
+        [
+          27.059999,
+          15.437532,
+          28.100004
+        ]
+      ],
+      "pos_sha": "ab02b834fa49581a1eb0c888c7528845746be76ae69221b59d731c6acf7cca93",
+      "normal_sha": "6e3887e2f0f33f6bf180ccd4529ad3e9aa8eefc7aeeee7891955ddff0ca9400d",
+      "uv_sha": "35b8e0e3b7aee5a232f24139eeaec7360cf98a58c3af23b3a956814a912e5393"
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2.fbx": {
+      "sha": "fdc7ddd889c965fcdc7c80f3a1e3ac7ef6950615b9412e8dc44ff8a8b8d04e5b",
+      "bytes": 46700,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_FisherFineArtsTrial_8x6_LOD2_BaseColor.png",
+        "NA_FisherFineArtsTrial_8x6_LOD2_Emissive.png",
+        "NA_FisherFineArtsTrial_8x6_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_FisherFineArtsTrial_8x6_LOD2",
+          497,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 497,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -32.0,
+          -24.0,
+          -0.050004
+        ],
+        [
+          32.0,
+          24.0,
+          38.0
+        ]
+      ],
+      "pos_sha": "2505f39cb26c903918f071e6f323d0b1bdc597dbef73806037a82fac2271f2d1",
+      "normal_sha": "d67d4ae257f918620afde92828570ec0fa9623669adaec5c269b4f1da701b007",
+      "uv_sha": "de9b9c2fa19f673ebb82dc7d1a014393104ae8175ae0633d8644ff675b10a6e4"
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_Win.fbx": {
+      "sha": "47cddfd352447b9ce412f9fbeddb72026bed7bc666440cf0996d5ca3baa4081c",
+      "bytes": 23900,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_FisherFineArtsTrial_8x6_LOD2_Win",
+          311,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 311,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -27.383701,
+          -12.017994,
+          0.600012
+        ],
+        [
+          27.018,
+          15.312787,
+          28.100012
+        ]
+      ],
+      "pos_sha": "11734ba7e145e2813fc20f84e6cb6eae68c943f4183df80905f084f77ddd3897",
+      "normal_sha": "266b90b14d6e8037a3040cd4efd2dda01f9d4a5e96449c2e18412da0f1c09b44",
+      "uv_sha": "acf7483e55adc7afdd512aec47e1b989b42c525cb2057582c009ad0c92a697bb"
+    },
+    "NA_FisherFineArtsTrial_8x6_Win.fbx": {
+      "sha": "b6d57b8a666bf5daa1f1e2bb0f6812366ffa054654c6159f8bf6e1d11c51e6b1",
+      "bytes": 22476,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_FisherFineArtsTrial_8x6_Win",
+          311,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 311,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -27.51,
+          -12.059998,
+          0.600004
+        ],
+        [
+          27.059999,
+          15.437532,
+          28.100004
+        ]
+      ],
+      "pos_sha": "ab02b834fa49581a1eb0c888c7528845746be76ae69221b59d731c6acf7cca93",
+      "normal_sha": "6e3887e2f0f33f6bf180ccd4529ad3e9aa8eefc7aeeee7891955ddff0ca9400d",
+      "uv_sha": "35b8e0e3b7aee5a232f24139eeaec7360cf98a58c3af23b3a956814a912e5393"
+    }
+  },
+  "Penn/FranklinField": {
+    "NA_FranklinField_Trial.fbx": {
+      "sha": "f86fba1e7c606b1ab16cfea34d7008b800d755f991c05330d2f905e243ed3c7e",
+      "bytes": 689644,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_FranklinField_Trial_BaseColor.png",
+        "NA_FranklinField_Trial_Emissive.png",
+        "NA_FranklinField_Trial_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_FranklinField_Trial",
+          17652,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 17652,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -114.718506,
+          -75.040001,
+          -0.530012
+        ],
+        [
+          114.718498,
+          73.09201,
+          26.120012
+        ]
+      ],
+      "pos_sha": "52119ea581c5b227ad57c2376d24caad0161c43f4919a463753397403371faae",
+      "normal_sha": "92eae70737f2bdaa8d5422f310f517887f29758439b0a2166517d6d2a1ba29d6",
+      "uv_sha": "1adde85529180996d6d317f8ef3ced5d05ea76f7abd46c5ab0582712ba7fdecb"
+    },
+    "NA_FranklinField_Trial_LOD1.fbx": {
+      "sha": "3c3c714720e5053854aa71114709586bc0810a07d3c64e06968dcb707f6735a2",
+      "bytes": 482860,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_FranklinField_Trial_BaseColor.png",
+        "NA_FranklinField_Trial_Emissive.png",
+        "NA_FranklinField_Trial_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_FranklinField_Trial_LOD1",
+          10516,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 10516,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -114.718506,
+          -75.040001,
+          -0.530012
+        ],
+        [
+          114.718498,
+          73.09201,
+          26.120012
+        ]
+      ],
+      "pos_sha": "70b04a0709ef505cf50443ebe64ea8adfb81332bf81d410f8d458260437925ae",
+      "normal_sha": "81881af0ed4835b303d203ac5ad8c2a5ffbacba6d169c3f0de86d5d6ecf227aa",
+      "uv_sha": "a9b28ee825bfc9d6b6356163850dd1484b57f80d94a67e111345cbfcdd310cef"
+    },
+    "NA_FranklinField_Trial_LOD1_Win.fbx": {
+      "sha": "7dac7118a3e839307c4009e3f46e30fac33af5e5ce1ef07a9abc2ea9e73ce0b6",
+      "bytes": 19932,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_FranklinField_Trial_LOD1_Win",
+          286,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 286,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -46.991711,
+          72.829994,
+          -0.171993
+        ],
+        [
+          -19.259321,
+          72.829994,
+          9.205696
+        ]
+      ],
+      "pos_sha": "953e05a26a02fa5ae83c3139e79ba88dc895b1a58e7ab413f8489c4e3e2d84e8",
+      "normal_sha": "d704588fd1caacc6032a30351a1d8b4ebba1f55172a155d21564150bd8fcda0d",
+      "uv_sha": "fc9fed6742cdcdca2678b011eac9dae9192a8c92df3e37c7f122e2bb756f56e9"
+    },
+    "NA_FranklinField_Trial_LOD2.fbx": {
+      "sha": "77518cae4c172bf81f1139c796019d6b7f1d09f98570c465ce271f796bf550ea",
+      "bytes": 53484,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_FranklinField_Trial_LOD2_BaseColor.png",
+        "NA_FranklinField_Trial_LOD2_Emissive.png",
+        "NA_FranklinField_Trial_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_FranklinField_Trial_LOD2",
+          500,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 500,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -114.718506,
+          -75.040001,
+          -0.530022
+        ],
+        [
+          114.718498,
+          73.09201,
+          26.120012
+        ]
+      ],
+      "pos_sha": "9f657ed689c45144c5b40fb74c675c4c4dd90e78f3d1ae9d59cae227094fc0bd",
+      "normal_sha": "ffe6888dedb72fcfc119b6cf5691661c355abe154cdcf813d715e8f865fb5afa",
+      "uv_sha": "5aeb3c88beda3ca12ed2ec0e24b83afcb1635f8d03203dca62e0309d16742468"
+    },
+    "NA_FranklinField_Trial_LOD2_Win.fbx": {
+      "sha": "af06b9b4dfa3ba336bba5ce9be69b53ad79120e110f77a49f69d7365a3406c36",
+      "bytes": 19932,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_FranklinField_Trial_LOD2_Win",
+          286,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 286,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -46.991711,
+          73.110001,
+          -0.171993
+        ],
+        [
+          -19.259321,
+          73.110001,
+          9.205696
+        ]
+      ],
+      "pos_sha": "4cbb63080471060db201aa0c210d09c8d7a98096e32dd6f30468ffc647446945",
+      "normal_sha": "9f9df93cef267b053ff258ba443d6b53b45173962b0dfc85c530107b969f2ac7",
+      "uv_sha": "fc9fed6742cdcdca2678b011eac9dae9192a8c92df3e37c7f122e2bb756f56e9"
+    },
+    "NA_FranklinField_Trial_Win.fbx": {
+      "sha": "340500595d82e0c3575bc84f789580978d0e6b8d55fb5ffddc2ae90ca4ab9ec6",
+      "bytes": 19916,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_FranklinField_Trial_Win",
+          286,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 286,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -46.991711,
+          72.829994,
+          -0.171993
+        ],
+        [
+          -19.259321,
+          72.829994,
+          9.205696
+        ]
+      ],
+      "pos_sha": "953e05a26a02fa5ae83c3139e79ba88dc895b1a58e7ab413f8489c4e3e2d84e8",
+      "normal_sha": "d704588fd1caacc6032a30351a1d8b4ebba1f55172a155d21564150bd8fcda0d",
+      "uv_sha": "fc9fed6742cdcdca2678b011eac9dae9192a8c92df3e37c7f122e2bb756f56e9"
+    }
+  },
+  "Penn/HillCollegeHouse": {
+    "NA_HillCollegeHouse_10x6.fbx": {
+      "sha": "96a49ca03440afb66ee2d702477b39d15ce72d4ace1f59443848843b724d49c6",
+      "bytes": 747596,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_HillCollegeHouse_10x6_BaseColor.png",
+        "NA_HillCollegeHouse_10x6_Emissive.png",
+        "NA_HillCollegeHouse_10x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_HillCollegeHouse_10x6_Base",
+          34828,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 34828,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.0,
+          -24.0,
+          -0.689999
+        ],
+        [
+          40.0,
+          24.0,
+          23.950003
+        ]
+      ],
+      "pos_sha": "2d0953c6255f85a1b5c05489238dca5869ee7989916ca092dac868bda47a28ee",
+      "normal_sha": "9779680dcb14fe9bb7a16bd963c860cbe27b775ae297243732389baf74ad3fca",
+      "uv_sha": "5baed76dfc358f86f62d5649ab9954f9d2556fe6f3768d1bfced16ee26ee374a"
+    },
+    "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+      "sha": "a190a16222460425a5efd4ac1a84d09f2d30a313fde66da0e0036adb6c60f8a1",
+      "bytes": 520524,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_HillCollegeHouse_10x6_BaseColor.png",
+        "NA_HillCollegeHouse_10x6_Emissive.png",
+        "NA_HillCollegeHouse_10x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_HillCollegeHouse_10x6_LOD1_Base",
+          20134,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 20134,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.0,
+          -24.0,
+          -0.689999
+        ],
+        [
+          40.0,
+          24.0,
+          23.950003
+        ]
+      ],
+      "pos_sha": "371357642a7531f56890ba470026aaeafc802fa56bc555c94a1ce58ccb02d5be",
+      "normal_sha": "274febce7fdb82acd17b0a3d12f3e0868117e79e190109902f6c1ac95b2f602b",
+      "uv_sha": "bcfa3699758dd66f9bc022e74aad8c745a6fa6465d1b7b74055ed0198079180b"
+    },
+    "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+      "sha": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+      "bytes": 27756,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_HillCollegeHouse_10x6_LOD1_Win",
+          540,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 540,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -36.018002,
+          -18.018003,
+          4.599996
+        ],
+        [
+          36.018002,
+          18.018005,
+          21.400005
+        ]
+      ],
+      "pos_sha": "62a5d944432a814b3f0f99f29788cb1c70e0a473d2a48d774ed326edb31aa80c",
+      "normal_sha": "17128233d2bcc32414c79db593bae2f912660f4648e0cf4e1399e1aa25fe7e0e",
+      "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+      "sha": "7dbc15c71b4685f762ce0edfbc3bc5387625edcb09d8fe06114e6346892a4526",
+      "bytes": 40460,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+        "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+        "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_HillCollegeHouse_10x6_LOD2_Base",
+          480,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 480,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -40.0,
+          -24.0,
+          -0.689997
+        ],
+        [
+          40.0,
+          24.0,
+          23.950005
+        ]
+      ],
+      "pos_sha": "2ca7672a360fa02b1a9007062ccbe5602a94f71c339d683a40de997e2dfad075",
+      "normal_sha": "88fa2d830e3bff3d72ffd96b93028cbdcd76accae81069a6517d1e3a67987bb2",
+      "uv_sha": "8bc84a9d012ea5479d6faf7f863c69d9d09dc2f762f0e4726a2f77182d3552c0"
+    },
+    "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+      "sha": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+      "bytes": 28236,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_HillCollegeHouse_10x6_LOD2_Win",
+          540,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 540,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -36.018005,
+          -18.018002,
+          4.599996
+        ],
+        [
+          36.018002,
+          18.018005,
+          21.400005
+        ]
+      ],
+      "pos_sha": "b141524bd19f85309ab510a6dd1596520cbc4c404095e47b937795b339e6f208",
+      "normal_sha": "195b807d506f4acd96906b2024c5b7fbe74208ab9eaace5fca8f8a4a9f767ebe",
+      "uv_sha": "576b063336da24c67c9d778ab1a515b245799144401aaffe1c309685c29bf839"
+    },
+    "NA_HillCollegeHouse_10x6_Win.fbx": {
+      "sha": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+      "bytes": 27756,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_HillCollegeHouse_10x6_Win",
+          540,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 540,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -36.018002,
+          -18.018003,
+          4.599996
+        ],
+        [
+          36.018002,
+          18.018005,
+          21.400005
+        ]
+      ],
+      "pos_sha": "62a5d944432a814b3f0f99f29788cb1c70e0a473d2a48d774ed326edb31aa80c",
+      "normal_sha": "17128233d2bcc32414c79db593bae2f912660f4648e0cf4e1399e1aa25fe7e0e",
+      "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97"
+    }
+  },
+  "Penn/HoustonHall": {
+    "NA_HoustonHall_11x5.fbx": {
+      "sha": "f37e434a5ee7fa1063cf8c751ed70bc81dc1e1eb13e0c42d5c8544ae46ab20c6",
+      "bytes": 364124,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_HoustonHall_11x5_BaseColor.png",
+        "NA_HoustonHall_11x5_Emissive.png",
+        "NA_HoustonHall_11x5_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_HoustonHall_11x5_Base",
+          14026,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 14026,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -44.0,
+          -20.0,
+          -0.050002
+        ],
+        [
+          44.0,
+          20.0,
+          21.500002
+        ]
+      ],
+      "pos_sha": "e9e096ae20a836afaea210a8aecd9d9b21fa28164124f959bde7a3afc661dbc5",
+      "normal_sha": "83bfbd12ecae9f017bcbf8452031d64e6a2a8888e5047d02bc53976052515b73",
+      "uv_sha": "83308af56ca59ffe24b7b8edef48f1e2ef22e4345966552e5cd79ac097d29475"
+    },
+    "NA_HoustonHall_11x5_LOD1.fbx": {
+      "sha": "7995b6f6a0958ca0d161d31f3c821f9b8dfb48f61eddc12c58671886a2bf64c5",
+      "bytes": 259036,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_HoustonHall_11x5_BaseColor.png",
+        "NA_HoustonHall_11x5_Emissive.png",
+        "NA_HoustonHall_11x5_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_HoustonHall_11x5_LOD1_Base",
+          7544,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 7544,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -44.0,
+          -20.0,
+          -0.050002
+        ],
+        [
+          44.0,
+          20.0,
+          21.500002
+        ]
+      ],
+      "pos_sha": "3edbc7e65f0f522fd542b57b8c22598f47151ae425afd5c44f03cba7b3a00ead",
+      "normal_sha": "5fff5683c8e4e21f2a8dae70ecc59ea8f06b72e7a767cf236945b3f9bc6a6a7f",
+      "uv_sha": "54a8c2cf13f22e01b33ac52986fff01bb593ca4ddae9dc5c235f46e57cb61f87"
+    },
+    "NA_HoustonHall_11x5_LOD1_Win.fbx": {
+      "sha": "2e7313549f707895e8fec63c6aca7a3e608f9d1be3830a9e68aba4a735c70dca",
+      "bytes": 18428,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_HoustonHall_11x5_LOD1_Win",
+          204,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 204,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -42.060001,
+          -15.26,
+          1.599997
+        ],
+        [
+          42.060001,
+          16.260002,
+          18.200005
+        ]
+      ],
+      "pos_sha": "d4184f1b0359ea3a99b5933131596ecb4c94102982c93750b0eea088b299d03a",
+      "normal_sha": "b006d078701970bd37d5e111d9069ff2d9dbe288fb1c5b3ed15ceb880f20b53b",
+      "uv_sha": "701e20dd3446e60f37e934509dc94cd17b08c222d9be5e7a6553c82cdd39cefd"
+    },
+    "NA_HoustonHall_11x5_LOD2.fbx": {
+      "sha": "54a0ce7da4aeda925b961c599784e5c5fe1420f9cd7fd1072164ab6c34bc4f01",
+      "bytes": 34748,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_HoustonHall_11x5_LOD2_BaseColor.png",
+        "NA_HoustonHall_11x5_LOD2_Emissive.png",
+        "NA_HoustonHall_11x5_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_HoustonHall_11x5_LOD2",
+          492,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 492,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -44.0,
+          -20.0,
+          -0.050003
+        ],
+        [
+          44.0,
+          20.0,
+          21.500002
+        ]
+      ],
+      "pos_sha": "9141a6642fda6295b150f818caabbf9d52fe48f56ff0963ef78b2bdb76d0a0a2",
+      "normal_sha": "0108ff935f691bb7d91f75912926a81bfe09bbec1ec9746e4b52ca339315b4bb",
+      "uv_sha": "efd65682c6271534fcb263d9f89c815c2f9965b8166b70814c439a89f4b46e51"
+    },
+    "NA_HoustonHall_11x5_LOD2_Win.fbx": {
+      "sha": "7855693783b98c4fd8139013629a056b2e5f118438d4d5a1dfe18a12e9f730f8",
+      "bytes": 18540,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_HoustonHall_11x5_LOD2_Win",
+          204,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 204,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -42.060001,
+          -15.26,
+          1.599995
+        ],
+        [
+          42.060001,
+          16.260004,
+          18.200006
+        ]
+      ],
+      "pos_sha": "1820bc5e3de762b57f8c6c677af73153f71fd14257955179de83669e9f57ac56",
+      "normal_sha": "4f2fecdbf8bbce5febb2b4cc35971efe22ae250510544c41cee44b15bb0984bd",
+      "uv_sha": "701e20dd3446e60f37e934509dc94cd17b08c222d9be5e7a6553c82cdd39cefd"
+    },
+    "NA_HoustonHall_11x5_Win.fbx": {
+      "sha": "c355e7e79583fff30aa3b8322920e7a2828b82fe28b939de3e52c5582a8ffb0e",
+      "bytes": 18428,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_HoustonHall_11x5_Win",
+          204,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 204,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -42.060001,
+          -15.26,
+          1.599997
+        ],
+        [
+          42.060001,
+          16.260002,
+          18.200005
+        ]
+      ],
+      "pos_sha": "d4184f1b0359ea3a99b5933131596ecb4c94102982c93750b0eea088b299d03a",
+      "normal_sha": "b006d078701970bd37d5e111d9069ff2d9dbe288fb1c5b3ed15ceb880f20b53b",
+      "uv_sha": "701e20dd3446e60f37e934509dc94cd17b08c222d9be5e7a6553c82cdd39cefd"
+    }
+  },
+  "Penn/IrvineAuditorium": {
+    "NA_IrvineAuditorium_7x7.fbx": {
+      "sha": "988dc59579bb0bcf25d8b0d724c3011d896ce2f401ae25154808d86fe059b560",
+      "bytes": 799292,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_IrvineAuditorium_7x7_BaseColor.png",
+        "NA_IrvineAuditorium_7x7_Emissive.png",
+        "NA_IrvineAuditorium_7x7_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_IrvineAuditorium_7x7_Base",
+          16640,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 16640,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -28.0,
+          -28.0,
+          -0.050002
+        ],
+        [
+          28.0,
+          28.0,
+          62.279999
+        ]
+      ],
+      "pos_sha": "cc0252fa1c854af4d257ce009789ef99e3c579e9bdd8dcefed8585d5dcb4fa21",
+      "normal_sha": "6604aacdc3e26c80c910eb6527d14f09d6fb5836e6c5b464ef1550ebf82d7f03",
+      "uv_sha": "90962b73429757eafb76118ce058a8658c1ef61f1e5d3bd396aa9f854192330a"
+    },
+    "NA_IrvineAuditorium_7x7_LOD1.fbx": {
+      "sha": "ed0d2a47e70edb2265e58d63795eb3fc3e97f01f3f57c029c2942de0c050b21c",
+      "bytes": 417020,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_IrvineAuditorium_7x7_BaseColor.png",
+        "NA_IrvineAuditorium_7x7_Emissive.png",
+        "NA_IrvineAuditorium_7x7_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_IrvineAuditorium_7x7_LOD1",
+          7696,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 7696,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -28.0,
+          -28.0,
+          -0.050005
+        ],
+        [
+          28.0,
+          28.0,
+          62.279999
+        ]
+      ],
+      "pos_sha": "8e0eb20c1b25b24eefe3cac766a602b16bf353a6044245e0e1ad74816ebe1a98",
+      "normal_sha": "00493d506ee1a596f3db872e32f79168b0db6c2b6aafc92cd065bbc6e1249df0",
+      "uv_sha": "62613e0f79afb204597b20040da6ad0fce3a7afd0fcbce2ba6ae2c1638b8d55a"
+    },
+    "NA_IrvineAuditorium_7x7_LOD1_Win.fbx": {
+      "sha": "baaa2c696b7f9c6ef1e77a0ae13ea5461cd0813887370a1a29edd0f11718e789",
+      "bytes": 28476,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_IrvineAuditorium_7x7_LOD1_Win",
+          339,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 339,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -21.878757,
+          -21.53499,
+          1.589996
+        ],
+        [
+          21.925392,
+          26.205956,
+          36.445
+        ]
+      ],
+      "pos_sha": "6304abc1470f5ed10652a2ca34793ebd94ec480d98b2be38dfe53383197a00d9",
+      "normal_sha": "0e6396a874048f98d633962fd2685f33d9acb5d7f9e458d0962b2ad9acb3b03a",
+      "uv_sha": "a4d7566dafd253e816957a1ebc40d7cd0007776e2a8de590b872c6fa0c71524d"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2.fbx": {
+      "sha": "f14555368eab0c5b443b35eee0cc1359124206781e9dbc2d9de42610f5642ae5",
+      "bytes": 52892,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_IrvineAuditorium_7x7_LOD2_BaseColor.png",
+        "NA_IrvineAuditorium_7x7_LOD2_Emissive.png",
+        "NA_IrvineAuditorium_7x7_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_IrvineAuditorium_7x7_LOD2",
+          500,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 500,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -28.0,
+          -28.0,
+          -0.050005
+        ],
+        [
+          28.0,
+          28.0,
+          62.279999
+        ]
+      ],
+      "pos_sha": "afb9a55b24d8816b081cd0dd9997c3d0906b89e8ed149fbaf966fa0008d0299c",
+      "normal_sha": "fcbff3b4b7f2f10ee9d7f7985823f1c84a73d7f269f8636f7503eedd8aec4f91",
+      "uv_sha": "66170c97de06c6efae8811c1aad576a6ad5f3879ef4734117b9ce03496818881"
+    },
+    "NA_IrvineAuditorium_7x7_LOD2_Win.fbx": {
+      "sha": "368a7fc47cdc9daaba180cbc897e211292aa311189fcda755d7a39707f2a1be7",
+      "bytes": 28476,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_IrvineAuditorium_7x7_LOD2_Win",
+          339,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 339,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -21.878757,
+          -21.53499,
+          1.589996
+        ],
+        [
+          21.925392,
+          26.205956,
+          36.445
+        ]
+      ],
+      "pos_sha": "6304abc1470f5ed10652a2ca34793ebd94ec480d98b2be38dfe53383197a00d9",
+      "normal_sha": "0e6396a874048f98d633962fd2685f33d9acb5d7f9e458d0962b2ad9acb3b03a",
+      "uv_sha": "a4d7566dafd253e816957a1ebc40d7cd0007776e2a8de590b872c6fa0c71524d"
+    },
+    "NA_IrvineAuditorium_7x7_Win.fbx": {
+      "sha": "b86d26505aad75abe05eae6a211aaffd3ce581924c4c7f9f3fefc81f761b0fa2",
+      "bytes": 28476,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_IrvineAuditorium_7x7_Win",
+          339,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 339,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -21.878757,
+          -21.53499,
+          1.589996
+        ],
+        [
+          21.925392,
+          26.205956,
+          36.445
+        ]
+      ],
+      "pos_sha": "6304abc1470f5ed10652a2ca34793ebd94ec480d98b2be38dfe53383197a00d9",
+      "normal_sha": "0e6396a874048f98d633962fd2685f33d9acb5d7f9e458d0962b2ad9acb3b03a",
+      "uv_sha": "a4d7566dafd253e816957a1ebc40d7cd0007776e2a8de590b872c6fa0c71524d"
+    }
+  },
+  "Penn/PennMuseum": {
+    "NA_PennMuseum_21x15.fbx": {
+      "sha": "e2d9009097b83dc38f92cdb812b424b6a224ba7b0d03f8def5b100fc963bb430",
+      "bytes": 156988,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_PennMuseum_21x15_BaseColor.png",
+        "NA_PennMuseum_21x15_Emissive.png",
+        "NA_PennMuseum_21x15_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_PennMuseum_21x15_Base",
+          5178,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 5178,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -84.0,
+          -60.0,
+          -0.050014
+        ],
+        [
+          84.0,
+          60.0,
+          30.999994
+        ]
+      ],
+      "pos_sha": "f97a02ab5c7ac9b6025e72388324ab97f49f8ce911d0ba0e9402102b578c28a9",
+      "normal_sha": "5dd36f745ec4e4adaab4437c811403b8481c55129bc541aad6000ea3ac9ce4b9",
+      "uv_sha": "68fbd468fe5d761196c49e7a877e665e0334815db4b5bbee69096a9e564ef61e"
+    },
+    "NA_PennMuseum_21x15_LOD1.fbx": {
+      "sha": "353ba6802bdcaa3aa64ab8afd8fe128d7ddae065538e01ab56f0a8edd4ff86d0",
+      "bytes": 133980,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_PennMuseum_21x15_BaseColor.png",
+        "NA_PennMuseum_21x15_Emissive.png",
+        "NA_PennMuseum_21x15_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_PennMuseum_21x15_LOD1_Base",
+          3828,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 3828,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -84.0,
+          -60.0,
+          -0.050014
+        ],
+        [
+          84.0,
+          60.0,
+          30.999994
+        ]
+      ],
+      "pos_sha": "0c866ff210cb802e7825122f67ab9e527d2d46c0c6b179a3ab33dce449b28c17",
+      "normal_sha": "73796cf5da1b7c56794e887a77149ce4a2925eeb88b44c04e85ce1f68e279707",
+      "uv_sha": "16b40f0c7ebcf82c9aaf0356d757f7bf209f736608df52186f5398cb54f617c1"
+    },
+    "NA_PennMuseum_21x15_LOD1_Win.fbx": {
+      "sha": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+      "bytes": 16492,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_PennMuseum_21x15_LOD1_Win",
+          176,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 176,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -61.400002,
+          -40.160004,
+          2.000016
+        ],
+        [
+          61.400002,
+          -40.059994,
+          10.800016
+        ]
+      ],
+      "pos_sha": "a05e227a1fa6407c838059f97d070d18e99b0e454a10c76329aa428e546fecd4",
+      "normal_sha": "a5e1ef04c6512067a3f1a2afaa3aed8c06147f13b36087c09b0640a72b83467d",
+      "uv_sha": "fe814f90854b9f0638d9f0b104aebd80ab16dbcf227ddc401f228f1402a905b0"
+    },
+    "NA_PennMuseum_21x15_LOD2.fbx": {
+      "sha": "21b1d4eabd46df2d721f5952b769beefa2cf3a9b2f33513b939b597df4375fa5",
+      "bytes": 38268,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_PennMuseum_21x15_LOD2_BaseColor.png",
+        "NA_PennMuseum_21x15_LOD2_Emissive.png",
+        "NA_PennMuseum_21x15_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_PennMuseum_21x15_LOD2_Base",
+          498,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 498,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -84.0,
+          -60.0,
+          -0.05001
+        ],
+        [
+          84.0,
+          60.0,
+          30.999996
+        ]
+      ],
+      "pos_sha": "e2568d34f64a0dc38244ed7ff46d4d7a34bcd2853ddad1bed3ce294e5be71d95",
+      "normal_sha": "1e6dbf228a0bf2d3540b92f590e45c5d509ea90ae1be94cf10de6bef0f5ed948",
+      "uv_sha": "07ceca6d910fa298441cb2289e8dd4fd9a1efc61d3801550237946dcfb395695"
+    },
+    "NA_PennMuseum_21x15_LOD2_Win.fbx": {
+      "sha": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+      "bytes": 16412,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_PennMuseum_21x15_LOD2_Win",
+          176,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 176,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -61.400002,
+          -40.018005,
+          2.000016
+        ],
+        [
+          61.400002,
+          -40.017998,
+          10.800016
+        ]
+      ],
+      "pos_sha": "ddeef9cc1bbc7051f95c269cf4aa2314a48e8dc60ee4d46a341b6e142e8698e0",
+      "normal_sha": "9e82f4d59c030ae35604406415d9697057ae53f43359d5d0569f18eafbea4de7",
+      "uv_sha": "ff43096b7390d7dc230e2019c4e0a711b7a40fc2bd1bd2136a50b399783734c1"
+    },
+    "NA_PennMuseum_21x15_Win.fbx": {
+      "sha": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+      "bytes": 16476,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_PennMuseum_21x15_Win",
+          176,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 176,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -61.400002,
+          -40.160004,
+          2.000016
+        ],
+        [
+          61.400002,
+          -40.059994,
+          10.800016
+        ]
+      ],
+      "pos_sha": "a05e227a1fa6407c838059f97d070d18e99b0e454a10c76329aa428e546fecd4",
+      "normal_sha": "a5e1ef04c6512067a3f1a2afaa3aed8c06147f13b36087c09b0640a72b83467d",
+      "uv_sha": "fe814f90854b9f0638d9f0b104aebd80ab16dbcf227ddc401f228f1402a905b0"
+    }
+  },
+  "Penn/QuadMemorialTower": {
+    "NA_QuadMemorialTowerTrial_3x3.fbx": {
+      "sha": "0c9e6c8c8c165bd92a7b5bad09a9cca372148e8ae90af0516db3c5656791ed43",
+      "bytes": 553356,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_QuadMemorialTowerTrial_3x3_BaseColor.png",
+        "NA_QuadMemorialTowerTrial_3x3_Emissive.png",
+        "NA_QuadMemorialTowerTrial_3x3_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_QuadMemorialTowerTrial_3x3",
+          12985,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 12985,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -12.0,
+          -12.0,
+          -0.050005
+        ],
+        [
+          12.0,
+          12.0,
+          41.34
+        ]
+      ],
+      "pos_sha": "b7e0aa788a92b8d9ca19c7f8b97dbf166a2770cceb3a6487898ac31c6ed4c1ca",
+      "normal_sha": "078ca817508fb6104df386c0a84c16ea0b6d4ca07070faaf38bc881195f17350",
+      "uv_sha": "d5f6a871572b1575dfcf185e0e9f9e19caed348ec5e0da63bf349131404a6e9a"
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": {
+      "sha": "adfbee227ec169c1d47c09c4d0bf78ba16faa8c38a1b9a4bea3c5259eb8cd989",
+      "bytes": 451916,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_QuadMemorialTowerTrial_3x3_BaseColor.png",
+        "NA_QuadMemorialTowerTrial_3x3_Emissive.png",
+        "NA_QuadMemorialTowerTrial_3x3_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_QuadMemorialTowerTrial_3x3_LOD1",
+          9375,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 9375,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -12.0,
+          -12.0,
+          -0.050005
+        ],
+        [
+          12.0,
+          12.0,
+          41.34
+        ]
+      ],
+      "pos_sha": "75024096686a3ea913872cf7a8859532b3b0d33eef3403f8c7b583172cd1d648",
+      "normal_sha": "34365ff2782f8bc167f35809128d0fc580a6715f4c86fd3839b21402e0833dd0",
+      "uv_sha": "d7861fc7dd615b8ce48a964beb1d4e29c47652665e832919e14b644a5eefb5c0"
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD1_Win.fbx": {
+      "sha": "28fc1c2a87d93cd11dcc1ccad58cb0e9ab973da0c41294358f8771806c3c74c9",
+      "bytes": 14924,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_QuadMemorialTowerTrial_3x3_LOD1_Win",
+          104,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 104,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -9.85,
+          -10.817997,
+          1.249996
+        ],
+        [
+          9.85,
+          10.618005,
+          26.800003
+        ]
+      ],
+      "pos_sha": "23658ebe0d39e0c7ab5466ce54f88ce8c43d8e5662a0f457703f72afb69e3ad9",
+      "normal_sha": "bac1fd43a09688dea461d4ee27c0ef17d11b85ea6277cacad467b2f2252146e8",
+      "uv_sha": "9fd0c5840187f0848ebe6b66bd94b85b1ccdb05d346c0347109faa9b7ef9e5ac"
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": {
+      "sha": "57adc058c756927fa8736f4585afad2e19a8af7d702946751a2dbcb9bd82740e",
+      "bytes": 33244,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_BaseColor.png",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Emissive.png",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_QuadMemorialTowerTrial_3x3_LOD2_Base",
+          500,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 500,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -12.0,
+          -12.0,
+          -0.050002
+        ],
+        [
+          12.0,
+          12.0,
+          41.34
+        ]
+      ],
+      "pos_sha": "4189aae799667018066f5af48c106f306a59a2b3412c3d4832fb01592291457e",
+      "normal_sha": "fbed67413c8e28c65c15f294f410cd79cbbda55478218179bed6b99441c4d54f",
+      "uv_sha": "99db84df69f74888131f30f99b86c6a67109f0b23af06c832a4c52cae92b16a4"
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD2_Win.fbx": {
+      "sha": "79522eb08742cf78efce4a9170074e02a6cead0f3b190747853def54dacfb25c",
+      "bytes": 14620,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_QuadMemorialTowerTrial_3x3_LOD2_Win",
+          104,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 104,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -9.85,
+          -10.817996,
+          1.249994
+        ],
+        [
+          9.85,
+          10.618007,
+          26.800005
+        ]
+      ],
+      "pos_sha": "81fc4fd1dbd2489e7de04214d057ab2ab1d130e14c4630720e4cfd35e26df9cb",
+      "normal_sha": "f767f303ced0906c3eb00ec24d22e4c37eb93f421b02edb5a759e4105d2a9b15",
+      "uv_sha": "9fd0c5840187f0848ebe6b66bd94b85b1ccdb05d346c0347109faa9b7ef9e5ac"
+    },
+    "NA_QuadMemorialTowerTrial_3x3_Win.fbx": {
+      "sha": "9d320c14a3e41be8896ce02c44e1b55a426c1476c79e175f3912bf8f91c670d5",
+      "bytes": 14908,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_QuadMemorialTowerTrial_3x3_Win",
+          104,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 104,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -9.85,
+          -10.817997,
+          1.249996
+        ],
+        [
+          9.85,
+          10.618005,
+          26.800003
+        ]
+      ],
+      "pos_sha": "23658ebe0d39e0c7ab5466ce54f88ce8c43d8e5662a0f457703f72afb69e3ad9",
+      "normal_sha": "bac1fd43a09688dea461d4ee27c0ef17d11b85ea6277cacad467b2f2252146e8",
+      "uv_sha": "9fd0c5840187f0848ebe6b66bd94b85b1ccdb05d346c0347109faa9b7ef9e5ac"
+    }
+  },
+  "Penn/SteinbergDietrich": {
+    "NA_SteinbergDietrich_16x10.fbx": {
+      "sha": "e45693fb6770ddbe0e96d0f5f98b97d16c6d2781ef309209647f430c0cb39a5e",
+      "bytes": 407740,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_SteinbergDietrich_16x10_BaseColor.png",
+        "NA_SteinbergDietrich_16x10_Emissive.png",
+        "NA_SteinbergDietrich_16x10_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_SteinbergDietrich_16x10_Base",
+          21284,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 21284,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -64.0,
+          -40.0,
+          -0.050003
+        ],
+        [
+          64.0,
+          40.0,
+          22.000002
+        ]
+      ],
+      "pos_sha": "5649e08863c92129e3af29388f8491c71cf2509123d91fcea1a061733fc74001",
+      "normal_sha": "ba07d3a2670a6a37bd321400187a768fbb3cad902db214907358908b2bdfe03e",
+      "uv_sha": "1ff4503c6d5e7e8be9a992694db0fcde63a2f1eb33aad16d52faa7625e60f4e8"
+    },
+    "NA_SteinbergDietrich_16x10_LOD1.fbx": {
+      "sha": "febdd7fed188adb23bb16f73a54a7960687c8b76622183ba8b10379c72269980",
+      "bytes": 284860,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_SteinbergDietrich_16x10_BaseColor.png",
+        "NA_SteinbergDietrich_16x10_Emissive.png",
+        "NA_SteinbergDietrich_16x10_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_SteinbergDietrich_16x10_LOD1_Base",
+          10710,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 10710,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -64.0,
+          -40.0,
+          -0.050003
+        ],
+        [
+          64.0,
+          40.0,
+          22.000002
+        ]
+      ],
+      "pos_sha": "c1b76d567acec59b443f0310f83e8cbccf09158c21889b1b201f34da218df753",
+      "normal_sha": "b683d8d160f0ccceb02e4a3858da9c7499c14ae0b55f91691b7c7910518b6d49",
+      "uv_sha": "16c2093bd81cf29d0a7cc1fb342ec6571d79df6a62722bc16fde397df2290049"
+    },
+    "NA_SteinbergDietrich_16x10_LOD1_Win.fbx": {
+      "sha": "fd8c90ff524251dd6ee0da67595f0ca2f3155653f72a875eec9dda906571ce39",
+      "bytes": 21180,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_SteinbergDietrich_16x10_LOD1_Win",
+          330,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 330,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -53.799999,
+          -36.16,
+          1.199987
+        ],
+        [
+          53.799999,
+          32.160007,
+          16.500013
+        ]
+      ],
+      "pos_sha": "7e77f2e2c5fa1cc221db85cb5df58b17a61e39ffc641591931643c5755796f80",
+      "normal_sha": "ce9dfedf29889dada1a3869a91e74a2d4d21a1512b95960c854d206f9e644e83",
+      "uv_sha": "92869f4fd1d94e1e0b2e98085e17dfcd36d05a2cd3a1fe48e22680289bd6fd9c"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2.fbx": {
+      "sha": "ae0c168b4a9f5d6d82a7bfa8bf65b10b44928b755217afca3663511c83e3a4d5",
+      "bytes": 37388,
+      "version": 7400,
+      "units_cm": 1.0,
+      "images": [
+        "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+        "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+        "NA_SteinbergDietrich_16x10_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_SteinbergDietrich_16x10_LOD2",
+          500,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 500,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -64.0,
+          -40.0,
+          -0.050007
+        ],
+        [
+          64.0,
+          40.0,
+          22.000004
+        ]
+      ],
+      "pos_sha": "7fa0fe126acd006fe489a821179ed299f3bebc2facdbc90b72b5ea985ec955da",
+      "normal_sha": "dc9a25218a7779b18a07e25ec08075865a2228294d01e46094c1abd2287b0241",
+      "uv_sha": "eefbade48634b773db24076b06f307b46369cf546a87ec6d59e74398d3aa14a9"
+    },
+    "NA_SteinbergDietrich_16x10_LOD2_Win.fbx": {
+      "sha": "ec370480cfbec0bbe845ac50d6c8522f6ac17d072d99a84f33addfe6b7ea610f",
+      "bytes": 21084,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_SteinbergDietrich_16x10_LOD2_Win",
+          330,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 330,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -53.799999,
+          -36.018005,
+          1.199987
+        ],
+        [
+          53.799999,
+          32.018009,
+          16.500013
+        ]
+      ],
+      "pos_sha": "330f3f36557e98f0c80e1c81358be7078964492952ae13bf4d4ae3bc3e587c81",
+      "normal_sha": "4a07279c71407551083ff5ca939625a0965e084843d19cf7a111189b31f65a3b",
+      "uv_sha": "92869f4fd1d94e1e0b2e98085e17dfcd36d05a2cd3a1fe48e22680289bd6fd9c"
+    },
+    "NA_SteinbergDietrich_16x10_Win.fbx": {
+      "sha": "6282050305e571a8c27de869eb808ebf6e51119a9e6a99c86b23f9489b519864",
+      "bytes": 21164,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_SteinbergDietrich_16x10_Win",
+          330,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 330,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -53.799999,
+          -36.16,
+          1.199987
+        ],
+        [
+          53.799999,
+          32.160007,
+          16.500013
+        ]
+      ],
+      "pos_sha": "7e77f2e2c5fa1cc221db85cb5df58b17a61e39ffc641591931643c5755796f80",
+      "normal_sha": "ce9dfedf29889dada1a3869a91e74a2d4d21a1512b95960c854d206f9e644e83",
+      "uv_sha": "92869f4fd1d94e1e0b2e98085e17dfcd36d05a2cd3a1fe48e22680289bd6fd9c"
+    }
+  },
+  "Penn/VanPeltLibrary": {
+    "NA_VanPeltLibrary_18x6.fbx": {
+      "sha": "faa6a0dc35d2dc358ebcf0161d0e19f6a9a71b06e88c385c787b3729c64a6b25",
+      "bytes": 1994572,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_VanPeltLibrary_18x6_BaseColor.png",
+        "NA_VanPeltLibrary_18x6_Emissive.png",
+        "NA_VanPeltLibrary_18x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_VanPeltLibrary_18x6_Base",
+          97848,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 97848,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -72.0,
+          -24.0,
+          -0.050002
+        ],
+        [
+          72.0,
+          24.0,
+          28.400003
+        ]
+      ],
+      "pos_sha": "02f06eca11f62ccffa811bcb73ac1ae23ef18bbc553b55595b8954e84e1b741e",
+      "normal_sha": "b062821c5516e1cf0248f689c8da41ba98ab2f72c2e8b0804937960166d68a9e",
+      "uv_sha": "ee7ba709793de97a442ee93c3ba2f05cfd462c4b21dd4864c166656535f924d6"
+    },
+    "NA_VanPeltLibrary_18x6_LOD1.fbx": {
+      "sha": "8ec8986f3f74ddd489fb324af3337f24c1121e6b3504807008b7b1a783688fcc",
+      "bytes": 1300876,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_VanPeltLibrary_18x6_BaseColor.png",
+        "NA_VanPeltLibrary_18x6_Emissive.png",
+        "NA_VanPeltLibrary_18x6_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_VanPeltLibrary_18x6_LOD1_Base",
+          55082,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 55082,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -72.0,
+          -24.0,
+          -0.050002
+        ],
+        [
+          72.0,
+          24.0,
+          28.400003
+        ]
+      ],
+      "pos_sha": "91947ac7fcd11ad663defb719c224540879e9f2ccebeca0686eb9b8c4ff7dc00",
+      "normal_sha": "c85e6b54a8bfb12b748bce305d80c7d45c519958116812cefe491fba78927d0d",
+      "uv_sha": "cf970c087d78f34123ce827de93f8a4158a9db7d5bf62b8503c5ce151c587377"
+    },
+    "NA_VanPeltLibrary_18x6_LOD1_Win.fbx": {
+      "sha": "0ed645a84bcfd31bef5d8a960dd80526b02f92a9251070e8d2eda2ba2894bc36",
+      "bytes": 52428,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_VanPeltLibrary_18x6_LOD1_Win",
+          1444,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 1444,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -68.017998,
+          -18.518,
+          1.000004
+        ],
+        [
+          68.017998,
+          18.018005,
+          25.400003
+        ]
+      ],
+      "pos_sha": "c97e5c30d78c2f9c531ecb7ed4949bb4eabd60fc2b5415c70c55bf5218808e06",
+      "normal_sha": "1502ae9ee6b4ec73f1af5c89b9fafc091d7f9d7c050ddbd9c3ce6f86083fa01c",
+      "uv_sha": "cd6074d1209a4d92364f406970d49014cf72bee90a64bb438ed464f62f35a023"
+    },
+    "NA_VanPeltLibrary_18x6_LOD2.fbx": {
+      "sha": "98b656901d6fa8432a3da00562ea41ccffbb2cc17b3d4f19b3c499a15bbf8ab4",
+      "bytes": 41084,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [
+        "NA_VanPeltLibrary_18x6_LOD2_BaseColor.png",
+        "NA_VanPeltLibrary_18x6_LOD2_Emissive.png",
+        "NA_VanPeltLibrary_18x6_LOD2_Normal.png"
+      ],
+      "objects": [
+        [
+          "NA_VanPeltLibrary_18x6_LOD2_Base",
+          464,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 464,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -72.0,
+          -24.0,
+          -0.050004
+        ],
+        [
+          72.0,
+          24.0,
+          28.400002
+        ]
+      ],
+      "pos_sha": "071a317a5c18deaa88c31902864e1f99e698a3eeaac5b6d5802202a9ce316f17",
+      "normal_sha": "9f40216fb3be06f278cb8d869f47303c1dc72c71cae62eb9826fa93b54232917",
+      "uv_sha": "f141296d2846e2abd0fc81d6e20e1bb095cd860b25f2ff29864550d158ced7fe"
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_Win.fbx": {
+      "sha": "83d48426850579a4617e58c5091bcfa9204fa1232cbc808e6bf4f36205362fce",
+      "bytes": 51852,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_VanPeltLibrary_18x6_LOD2_Win",
+          1444,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 1444,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -68.017998,
+          -18.518,
+          1.000007
+        ],
+        [
+          68.017998,
+          18.018009,
+          25.400005
+        ]
+      ],
+      "pos_sha": "c3b5a2e98d72cd5a51442e359ae4cadb8a4966ac672ad0138a00ddc2acf1d089",
+      "normal_sha": "e58d8c0dcc56b86df4a2214d68c4395965d11781dd8f805c607d238a7610ba66",
+      "uv_sha": "cd6074d1209a4d92364f406970d49014cf72bee90a64bb438ed464f62f35a023"
+    },
+    "NA_VanPeltLibrary_18x6_Win.fbx": {
+      "sha": "42e6b814335b5aa58c7e8f9c68e62f0886808a19a9503b98f8ad75dfcffcbeca",
+      "bytes": 52412,
+      "version": 7400,
+      "units_cm": 100.0,
+      "images": [],
+      "objects": [
+        [
+          "NA_VanPeltLibrary_18x6_Win",
+          1444,
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          1
+        ]
+      ],
+      "triangles": 1444,
+      "zero": 0,
+      "bad_uv": 0,
+      "uv_1e12": 0,
+      "uv_half_zero": 0,
+      "point": 0,
+      "bounds": [
+        [
+          -68.017998,
+          -18.518,
+          1.000004
+        ],
+        [
+          68.017998,
+          18.018005,
+          25.400003
+        ]
+      ],
+      "pos_sha": "c97e5c30d78c2f9c531ecb7ed4949bb4eabd60fc2b5415c70c55bf5218808e06",
+      "normal_sha": "1502ae9ee6b4ec73f1af5c89b9fafc091d7f9d7c050ddbd9c3ce6f86083fa01c",
+      "uv_sha": "cd6074d1209a4d92364f406970d49014cf72bee90a64bb438ed464f62f35a023"
+    }
+  }
+}
