@@ -1,0 +1,51 @@
+{
+ "export": {
+  "before": 305,
+  "after": 311,
+  "removed": 0,
+  "added": 6,
+  "before_topology": {
+   "open_edges": 481,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 493,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "965da7183bcfc2f6c4d478e164183de9696de42d6272687843b3c24b026be2ff",
+  "after_sha": "f0077005f7cad6a356922977a07ec6913db9dab2cc2071c14f49dd2ddac76e3d",
+  "delta_bytes": 224
+ },
+ "restored": [
+  26,
+  32,
+  35
+ ],
+ "old_near": -2.21,
+ "plane": -2.0179951190948486,
+ "old_far_count": 305,
+ "new_edges": {
+  "probe_edges": 0,
+  "return_edges": 8,
+  "both_perimeter": 0,
+  "interior": 0,
+  "interior_over_1mm": 0,
+  "deep": 0,
+  "worst": 0.0
+ },
+ "new_support": {
+  "samples": 24,
+  "total_m2": 7.2,
+  "no_match_m2": 0.0,
+  "deeper_than_20cm_m2": 0.0,
+  "coplanar_within_1mm_m2": 0.0,
+  "behind_by_1cm_m2": 0.0,
+  "near_backing_within_5cm_m2": 7.2
+ }
+}

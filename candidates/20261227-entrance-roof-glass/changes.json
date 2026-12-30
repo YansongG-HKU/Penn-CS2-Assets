@@ -1,0 +1,284 @@
+{
+ "body": {
+  "NA_HillCollegeHouse_10x6.fbx": {
+   "source_archive": "4a7e1f8e66a442ece74bff35ffabfc91e97aaee0b163c40c3152d9eca636fee9",
+   "reference": "dbff92257d264f020a2036812e28f0e6b7bf20f56944d55b905ec4ef6a7bd236",
+   "result": "1da14daab91984c646f525658388ca3f78e7902b6e7468df2ce04acbe58626a6",
+   "details": {
+    "charts": [
+     {
+      "ids": [
+       17947,
+       35906
+      ],
+      "delta_max_texels": 0.5390625
+     },
+     {
+      "ids": [
+       17949,
+       35908
+      ],
+      "delta_max_texels": 0.41796875
+     },
+     {
+      "ids": [
+       17953,
+       35912
+      ],
+      "delta_max_texels": 1.5
+     },
+     {
+      "ids": [
+       17954,
+       35913
+      ],
+      "delta_max_texels": 0.171875
+     },
+     {
+      "ids": [
+       17955,
+       35914
+      ],
+      "delta_max_texels": 1.5
+     },
+     {
+      "ids": [
+       17956,
+       35915
+      ],
+      "delta_max_texels": 0.37109375
+     }
+    ],
+    "samples_per_role": 120,
+    "role_max_255": {
+     "BaseColor": 4.744234031239543,
+     "ControlMask": 2.842170943040401e-14,
+     "MaskMap": 1.4210854715202004e-14,
+     "Normal": 2.842170943040401e-14,
+     "Emissive": 2.842170943040401e-14
+    }
+   }
+  },
+  "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+   "source_archive": "c67f1f303bd4d6e6f7f67739fd56e8e222a55cef5a9f69bcaed2858177356820",
+   "reference": "3e49d9793bc1c542edbb38b0e020efea990e1acae1195321f3dbd656c2770776",
+   "result": "fbc0b06e496d4817fa14f4e14ead98748417daf592ee4a9b0430947b9a5bca52",
+   "details": {
+    "charts": [
+     {
+      "ids": [
+       11419,
+       22850
+      ],
+      "delta_max_texels": 0.5390625
+     },
+     {
+      "ids": [
+       11421,
+       22852
+      ],
+      "delta_max_texels": 0.41796875
+     },
+     {
+      "ids": [
+       11425,
+       22856
+      ],
+      "delta_max_texels": 1.5
+     },
+     {
+      "ids": [
+       11426,
+       22857
+      ],
+      "delta_max_texels": 0.171875
+     },
+     {
+      "ids": [
+       11427,
+       22858
+      ],
+      "delta_max_texels": 1.5
+     },
+     {
+      "ids": [
+       11428,
+       22859
+      ],
+      "delta_max_texels": 0.37109375
+     }
+    ],
+    "samples_per_role": 120,
+    "role_max_255": {
+     "BaseColor": 4.744234031239543,
+     "ControlMask": 2.842170943040401e-14,
+     "MaskMap": 1.4210854715202004e-14,
+     "Normal": 2.842170943040401e-14,
+     "Emissive": 2.842170943040401e-14
+    },
+    "metalwork": {
+     "before": 23142,
+     "after": 23886,
+     "removed": 0,
+     "added": 744,
+     "before_topology": {
+      "open_edges": 0,
+      "multiple_owners": 570,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "after_topology": {
+      "open_edges": 0,
+      "multiple_owners": 570,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "before_sha": "c67f1f303bd4d6e6f7f67739fd56e8e222a55cef5a9f69bcaed2858177356820",
+     "after_sha": "882ba813729d60a2178d23d2ac559bf47dd335d39272cb7f0a2cdbd863d7ce7b",
+     "delta_bytes": -269904
+    }
+   }
+  },
+  "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+   "source_archive": "4e386f333fbe9e548957c3b222cbfc7a7b2eda94a4102b8d5fad6988c4f80bb8",
+   "reference": "a57b6a13cd4ef42f4599f509a158173c8c9e7dfbfa278614283ad0c820e9ee6a",
+   "result": "f491b9c16f8ba460a87f95aaa36c0f3843859f3b7cb9f2f585f72c01211fddbd",
+   "details": {
+    "change": {
+     "before": 304,
+     "after": 498,
+     "removed": 60,
+     "added": 254,
+     "before_topology": {
+      "open_edges": 0,
+      "multiple_owners": 4,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "after_topology": {
+      "open_edges": 210,
+      "multiple_owners": 0,
+      "wrong_pair": 0,
+      "repeated_triangles": 0,
+      "collapsed_edges": 0
+     },
+     "before_sha": "4e386f333fbe9e548957c3b222cbfc7a7b2eda94a4102b8d5fad6988c4f80bb8",
+     "after_sha": "ecb7cae1142ed40c62056637ec6f28a64cc99ef0fb00d90ef2b01ed508ed2692",
+     "delta_bytes": 96
+    },
+    "posts": 62,
+    "post_triangles": 186,
+    "shell_triangles": 68,
+    "shell_start": 244,
+    "closed_shell": {
+     "open_edges": 0,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "interior_caps": [
+     150,
+     151,
+     162,
+     163,
+     174,
+     175,
+     198,
+     199,
+     210,
+     211,
+     222,
+     223
+    ],
+    "atlas": {
+     "slot_size": 128,
+     "gutter_exclusion": 64,
+     "texture_size": 1024,
+     "slots": 2,
+     "roles": {
+      "BaseColor": {
+       "changed_pixels": 32768,
+       "delta_bytes": -65319
+      },
+      "ControlMask": {
+       "changed_pixels": 32768,
+       "delta_bytes": -1336
+      },
+      "MaskMap": {
+       "changed_pixels": 32768,
+       "delta_bytes": -3212
+      },
+      "Normal": {
+       "changed_pixels": 15589,
+       "delta_bytes": -27517
+      },
+      "Emissive": {
+       "changed_pixels": 0,
+       "delta_bytes": 0
+      }
+     }
+    }
+   }
+  }
+ },
+ "maps": {
+  "NA_HillCollegeHouse_10x6_BaseColor.png": {
+   "n_pixels": 38752,
+   "channels": 3,
+   "size": 4096
+  },
+  "NA_HillCollegeHouse_10x6_ControlMask.png": {
+   "n_pixels": 38752,
+   "channels": 4,
+   "size": 4096
+  },
+  "NA_HillCollegeHouse_10x6_MaskMap.png": {
+   "n_pixels": 38752,
+   "channels": 4,
+   "size": 4096
+  },
+  "NA_HillCollegeHouse_10x6_Normal.png": {
+   "n_pixels": 0,
+   "channels": 3,
+   "size": 4096
+  },
+  "NA_HillCollegeHouse_10x6_Emissive.png": {
+   "n_pixels": 0,
+   "channels": 4,
+   "size": 4096
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": {
+   "n_pixels": 36858,
+   "channels": 3,
+   "size": 1024
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": {
+   "n_pixels": 35602,
+   "channels": 4,
+   "size": 1024
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": {
+   "n_pixels": 35680,
+   "channels": 4,
+   "size": 1024
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Normal.png": {
+   "negative_in_uv": 4153,
+   "negative_with_gutter": 5850,
+   "kept_outside": 56087,
+   "n_pixels": 55060,
+   "channels": 3,
+   "size": 1024
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": {
+   "nonblack_live_swatch_pixels": 0,
+   "n_pixels": 0,
+   "channels": 4,
+   "size": 1024
+  }
+ }
+}

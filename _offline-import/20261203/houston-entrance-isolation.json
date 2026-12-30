@@ -1,0 +1,75 @@
+{
+  "sha256": "7561db4c197b6d77a6ab581be4be3e1a8305ee6ae6ae900c55f686b13f17e122",
+  "charts": [
+    [
+      327,
+      883,
+      258,
+      868,
+      [
+        436,
+        437
+      ]
+    ],
+    [
+      19,
+      883,
+      258,
+      790,
+      [
+        492,
+        493
+      ]
+    ]
+  ],
+  "dimensions": [
+    44,
+    69
+  ],
+  "uv_only_corner_edits": 12,
+  "maps": {
+    "BaseColor": {
+      "sha256": "fc53324ad2ec18318a91dc2e4114e921738ed8cd3aa15f7c59f631121386b559",
+      "atlas_pixels_changed": 6037,
+      "bad_source_texels": []
+    },
+    "Normal": {
+      "sha256": "bb1113dd999f42cc1653a0f51b8e80560a81bc196a6603cd59e2fc315d29aa25",
+      "atlas_pixels_changed": 5895,
+      "bad_source_texels": [
+        3377,
+        3377
+      ]
+    },
+    "MaskMap": {
+      "sha256": "e05e552f4d8d5f298a274fc9ff94fbe188a6997c6304ba98b50570d68022b54f",
+      "atlas_pixels_changed": 5789,
+      "bad_source_texels": []
+    },
+    "ControlMask": {
+      "sha256": "1a3140dcfa6383fbbbd5d813d55eb68ee8bff1028b46eb7e989bf77c68b7e651",
+      "atlas_pixels_changed": 4382,
+      "bad_source_texels": []
+    },
+    "Emissive": {
+      "sha256": "502fc385fc5df01904328f5e40adf301d9e18491083088ec9f7c9dc5de30e06c",
+      "atlas_pixels_changed": 193,
+      "bad_source_texels": []
+    }
+  },
+  "entrance_before_after": [
+    [
+      1591,
+      1591,
+      0
+    ],
+    [
+      1601,
+      1601,
+      0
+    ]
+  ],
+  "northwest_control_pixels_changed": 61,
+  "northwest_max_rgb_delta": 1,
+  "triangle_count": 544
+}

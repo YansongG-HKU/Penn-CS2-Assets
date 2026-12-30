@@ -1,0 +1,2890 @@
+{
+ "source": "d0cdf3a9ebae7427873bd0c678e149ef553e4bab",
+ "assets": {
+  "Penn/AnnenbergCenter": {
+   "asset": "Penn/AnnenbergCenter",
+   "stage": "20261227-annenberg-plaza-and-tower",
+   "base": "NA_AnnenbergCenterTrial_10x9",
+   "ref": {
+    "NA_AnnenbergCenterTrial_10x9.fbx": {
+     "sha": "fe4e153578581ef95d1ca4c9f85376267d2d943f88861a7bef3f92cacfd3ddb7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1009292,
+     "triangles": 27222,
+     "z": [
+      -0.05002,
+      31.200006
+     ],
+     "images": [
+      "NA_AnnenbergCenterTrial_10x9_BaseColor.png",
+      "NA_AnnenbergCenterTrial_10x9_Emissive.png",
+      "NA_AnnenbergCenterTrial_10x9_Normal.png"
+     ],
+     "uv_sha": "a1f608cb74fb49929df1df3c61907adf8ceb8a744438a58c7034bb6683aa1286",
+     "uv_half_zero": 0
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD1.fbx": {
+     "sha": "84407773c4e82383327796d6ce163b1fe1d5e774cf4ebcf0a521a1968b5669e2",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 723388,
+     "triangles": 17458,
+     "z": [
+      -0.05002,
+      31.200006
+     ],
+     "images": [
+      "NA_AnnenbergCenterTrial_10x9_BaseColor.png",
+      "NA_AnnenbergCenterTrial_10x9_Emissive.png",
+      "NA_AnnenbergCenterTrial_10x9_Normal.png"
+     ],
+     "uv_sha": "a073491b4a7c52766f64f2e09a729b4f5e6f298158ca30ddbdea4f8a8fe4f8f0",
+     "uv_half_zero": 0
+    },
+    "NA_AnnenbergCenterTrial_10x9_LOD2.fbx": {
+     "sha": "9e6876f36609b21b5307b0897fddfeec319210875d8e0d86d058c5dbd862638d",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 40124,
+     "triangles": 500,
+     "z": [
+      -0.05002,
+      31.200006
+     ],
+     "images": [
+      "NA_AnnenbergCenterTrial_10x9_LOD2_BaseColor.png",
+      "NA_AnnenbergCenterTrial_10x9_LOD2_Emissive.png",
+      "NA_AnnenbergCenterTrial_10x9_LOD2_Normal.png"
+     ],
+     "uv_sha": "1f9b019c2e9535a1da937d53b5cbff8c4af82a7c92cb9fd5dace54ca10e728ac",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "00e48bc64e2c97b5e190328fb5d2b5671f78136beeed503110afa9d9f5d9156e"
+  },
+  "Penn/CollegeHall": {
+   "asset": "Penn/CollegeHall",
+   "stage": "20261227-college-green-arches-and-dormers",
+   "base": "NA_CollegeHall_11x7",
+   "ref": {
+    "NA_CollegeHall_11x7.fbx": {
+     "sha": "90412d9bfeac10f4431eab3f71d2a6147ff1ff45ca4fcf9012739f243db10ce0",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1823708,
+     "triangles": 97132,
+     "z": [
+      -0.050007,
+      32.400002
+     ],
+     "images": [
+      "NA_CollegeHall_11x7_BaseColor.png",
+      "NA_CollegeHall_11x7_Emissive.png",
+      "NA_CollegeHall_11x7_Normal.png"
+     ],
+     "uv_sha": "f864e3a87cd95093562328a0154a3ed143164e30e283d614b3d5e649c3389b81",
+     "uv_half_zero": 0
+    },
+    "NA_CollegeHall_11x7_LOD1.fbx": {
+     "sha": "4545196230243ea4d6cefbfb2bc33c27d3caac6a4e0d6d3dfa48a78a566761f7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 1254076,
+     "triangles": 66828,
+     "z": [
+      -0.050007,
+      32.400002
+     ],
+     "images": [
+      "NA_CollegeHall_11x7_BaseColor.png",
+      "NA_CollegeHall_11x7_Emissive.png",
+      "NA_CollegeHall_11x7_Normal.png"
+     ],
+     "uv_sha": "f9053b5c573d22636cb39db9758a443c7688fd16dad7a8d9a9397c523be48ff7",
+     "uv_half_zero": 0
+    },
+    "NA_CollegeHall_11x7_LOD2.fbx": {
+     "sha": "f10a151215a01b5d4bc2d0dbdb6d394fab94200369ecd674e5fce6524458d883",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 33884,
+     "triangles": 499,
+     "z": [
+      -0.050005,
+      32.400005
+     ],
+     "images": [
+      "NA_CollegeHall_11x7_LOD2_BaseColor.png",
+      "NA_CollegeHall_11x7_LOD2_Emissive.png",
+      "NA_CollegeHall_11x7_LOD2_Normal.png"
+     ],
+     "uv_sha": "16a1c5f5ca94be5219624eafc248b1e412f9802731050117e69645bd1b92f8bf",
+     "uv_half_zero": 0
+    }
+   }
+  },
+  "Penn/FisherFineArts": {
+   "asset": "Penn/FisherFineArts",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_FisherFineArtsTrial_8x6",
+   "ref": {
+    "NA_FisherFineArtsTrial_8x6.fbx": {
+     "sha": "e533d81555b93fcb7cec1e36850a9bad041065fe663a240d0caeb93e4ef50ddc",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 846588,
+     "triangles": 16108,
+     "z": [
+      -0.05001,
+      38
+     ],
+     "images": [
+      "NA_FisherFineArtsTrial_8x6_BaseColor.png",
+      "NA_FisherFineArtsTrial_8x6_Emissive.png",
+      "NA_FisherFineArtsTrial_8x6_Normal.png"
+     ],
+     "uv_sha": "1cb213093234b7e87e400186d4e4a7a837fa2d8136a7daffa1cf67168bc15af4",
+     "uv_half_zero": 0
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD1.fbx": {
+     "sha": "acc0c0b6ab617b4b9ef7f69332ed87d60142130c2e7d9612fb827db15347e879",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 750796,
+     "triangles": 12556,
+     "z": [
+      -0.05001,
+      38
+     ],
+     "images": [
+      "NA_FisherFineArtsTrial_8x6_BaseColor.png",
+      "NA_FisherFineArtsTrial_8x6_Emissive.png",
+      "NA_FisherFineArtsTrial_8x6_Normal.png"
+     ],
+     "uv_sha": "a237de6e25197896f19b0ce74434d23e2cc580c305ca3f510e0b38df516d89f6",
+     "uv_half_zero": 0
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2.fbx": {
+     "sha": "31939a97519795d5bd1bcf620b484853de87f344d8c4d9005314a30aa4c717e1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 63484,
+     "triangles": 500,
+     "z": [
+      -0.050016,
+      38
+     ],
+     "images": [
+      "NA_FisherFineArtsTrial_8x6_LOD2_BaseColor.png",
+      "NA_FisherFineArtsTrial_8x6_LOD2_Emissive.png",
+      "NA_FisherFineArtsTrial_8x6_LOD2_Normal.png"
+     ],
+     "uv_sha": "6ea05e63b371f88558fa2670d929fa5292a191500a8f788e807a769daba84b0c",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "95541ba74f49033ac9912d4400fa05a65cf27d0816b3d8dfe042b6252ffa608d"
+  },
+  "Penn/FranklinField": {
+   "asset": "Penn/FranklinField",
+   "stage": "20261227-porticos-and-distant-shells",
+   "base": "NA_FranklinField_Trial",
+   "ref": {
+    "NA_FranklinField_Trial.fbx": {
+     "sha": "f86fba1e7c606b1ab16cfea34d7008b800d755f991c05330d2f905e243ed3c7e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 689644,
+     "triangles": 17652,
+     "z": [
+      -0.530012,
+      26.120012
+     ],
+     "images": [
+      "NA_FranklinField_Trial_BaseColor.png",
+      "NA_FranklinField_Trial_Emissive.png",
+      "NA_FranklinField_Trial_Normal.png"
+     ],
+     "uv_sha": "1adde85529180996d6d317f8ef3ced5d05ea76f7abd46c5ab0582712ba7fdecb",
+     "uv_half_zero": 0
+    },
+    "NA_FranklinField_Trial_LOD1.fbx": {
+     "sha": "e163ba8baca467d9ba9dd5144dd04d3c1139142f68dbc138a9fb6021c6fafe9c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 639740,
+     "triangles": 10502,
+     "z": [
+      -0.530012,
+      26.120012
+     ],
+     "images": [
+      "NA_FranklinField_Trial_BaseColor.png",
+      "NA_FranklinField_Trial_Emissive.png",
+      "NA_FranklinField_Trial_Normal.png"
+     ],
+     "uv_sha": "83f6c73574bade6e9a1502512d82c85cfbd49dafc463a8e2a7aff836d5eb5d49",
+     "uv_half_zero": 0
+    },
+    "NA_FranklinField_Trial_LOD2.fbx": {
+     "sha": "5c0c5a2bdbb6f59e27085c41b48733255c3c462f26caacf1a8c46bf9689316a3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 53484,
+     "triangles": 500,
+     "z": [
+      -0.530022,
+      26.120012
+     ],
+     "images": [
+      "NA_FranklinField_Trial_LOD2_BaseColor.png",
+      "NA_FranklinField_Trial_LOD2_Emissive.png",
+      "NA_FranklinField_Trial_LOD2_Normal.png"
+     ],
+     "uv_sha": "93d77281184c52faab89162eca2e9a855330d6b7f815db3986a8ccb4229c7c85",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "d9992bc106e55a8dbd08acd873266b86b600771ef2c1aae9f42ef301e86a208a"
+  },
+  "Penn/HillCollegeHouse": {
+   "asset": "Penn/HillCollegeHouse",
+   "stage": "20261227-hill-court-and-north-edge",
+   "base": "NA_HillCollegeHouse_10x6",
+   "ref": {
+    "NA_HillCollegeHouse_10x6.fbx": {
+     "sha": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 871516,
+     "triangles": 36198,
+     "z": [
+      -0.689999,
+      23.950003
+     ],
+     "images": [
+      "NA_HillCollegeHouse_10x6_BaseColor.png",
+      "NA_HillCollegeHouse_10x6_Emissive.png",
+      "NA_HillCollegeHouse_10x6_Normal.png"
+     ],
+     "uv_sha": "a9f77328d115f63e2bc05e6e549e132aaf25373d6613417012201301c97d707c",
+     "uv_half_zero": 0
+    },
+    "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+     "sha": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 549612,
+     "triangles": 23886,
+     "z": [
+      -0.689999,
+      23.950003
+     ],
+     "images": [
+      "NA_HillCollegeHouse_10x6_BaseColor.png",
+      "NA_HillCollegeHouse_10x6_Emissive.png",
+      "NA_HillCollegeHouse_10x6_Normal.png"
+     ],
+     "uv_sha": "fa322a87e5c99952e47e8b51edfed74ceecc7cd7938416cfee2a3b098268f516",
+     "uv_half_zero": 0
+    },
+    "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+     "sha": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 32156,
+     "triangles": 500,
+     "z": [
+      -0.689999,
+      23.950003
+     ],
+     "images": [
+      "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+      "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+      "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+     ],
+     "uv_sha": "3ecc26c0c75288e0d73ecdd152525d9244b7ece12bbc3f5af1db2f619cc3499c",
+     "uv_half_zero": 0
+    }
+   }
+  },
+  "Penn/HoustonHall": {
+   "asset": "Penn/HoustonHall",
+   "stage": "20261227-houston-hall-wings-and-entrances",
+   "base": "NA_HoustonHall_11x5",
+   "ref": {
+    "NA_HoustonHall_11x5.fbx": {
+     "sha": "f359f6a962b87c21d1965034b0e00dadf975aa63050f685e85341d0ccc243f82",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 355148,
+     "triangles": 14060,
+     "z": [
+      -0.050002,
+      21.500002
+     ],
+     "images": [
+      "NA_HoustonHall_11x5_BaseColor.png",
+      "NA_HoustonHall_11x5_Emissive.png",
+      "NA_HoustonHall_11x5_Normal.png"
+     ],
+     "uv_sha": "a243213ae6d2b8951b2f81f3f1a4a0e5a0275587e3f3ac0243475c3caa407463",
+     "uv_half_zero": 0
+    },
+    "NA_HoustonHall_11x5_LOD1.fbx": {
+     "sha": "8670c1f093320595d7a3567fe3a51c09123419456c790fa9873e39add7948331",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 295596,
+     "triangles": 9368,
+     "z": [
+      -0.050002,
+      21.500002
+     ],
+     "images": [
+      "NA_HoustonHall_11x5_BaseColor.png",
+      "NA_HoustonHall_11x5_Emissive.png",
+      "NA_HoustonHall_11x5_Normal.png"
+     ],
+     "uv_sha": "37ed3f6b9c80e1dee2ff30320db69078bb0e9d3f43110e2d7d0d477fec6c530e",
+     "uv_half_zero": 0
+    },
+    "NA_HoustonHall_11x5_LOD2.fbx": {
+     "sha": "9c209e43e711035aad4d2a550ca54f5e49933789e7bd7210c751c44c9d7cb2bb",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 34940,
+     "triangles": 500,
+     "z": [
+      -0.050003,
+      21.500002
+     ],
+     "images": [
+      "NA_HoustonHall_11x5_LOD2_BaseColor.png",
+      "NA_HoustonHall_11x5_LOD2_Emissive.png",
+      "NA_HoustonHall_11x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "a9ccc1b742cc96838168bb6397da9f2f4089d3d202620eca613dfd59d2726d56",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "cceb51bfbd21172376409f6a3a3642fde8c5541139a5638e4351d1024a3ed82d"
+  },
+  "Penn/IrvineAuditorium": {
+   "asset": "Penn/IrvineAuditorium",
+   "stage": "20261227-penn-irvine-and-quad",
+   "base": "NA_IrvineAuditorium_7x7",
+   "ref": {
+    "NA_IrvineAuditorium_7x7.fbx": {
+     "sha": "988dc59579bb0bcf25d8b0d724c3011d896ce2f401ae25154808d86fe059b560",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 799292,
+     "triangles": 16640,
+     "z": [
+      -0.050002,
+      62.279999
+     ],
+     "images": [
+      "NA_IrvineAuditorium_7x7_BaseColor.png",
+      "NA_IrvineAuditorium_7x7_Emissive.png",
+      "NA_IrvineAuditorium_7x7_Normal.png"
+     ],
+     "uv_sha": "90962b73429757eafb76118ce058a8658c1ef61f1e5d3bd396aa9f854192330a",
+     "uv_half_zero": 0
+    },
+    "NA_IrvineAuditorium_7x7_LOD1.fbx": {
+     "sha": "c744fb8c28b8dd8b99930a39d3235dfd82825f60ebb6d14679556b0743720bfa",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 471708,
+     "triangles": 9032,
+     "z": [
+      -0.050005,
+      62.279999
+     ],
+     "images": [
+      "NA_IrvineAuditorium_7x7_BaseColor.png",
+      "NA_IrvineAuditorium_7x7_Emissive.png",
+      "NA_IrvineAuditorium_7x7_Normal.png"
+     ],
+     "uv_sha": "56d479f5e81605bb09acd47f7f3a630b47cd209a49478dadc55b1d21a3424217",
+     "uv_half_zero": 0
+    },
+    "NA_IrvineAuditorium_7x7_LOD2.fbx": {
+     "sha": "f4272b34bad4aa77470c52d1881eb0c76400e29ab3332c55030a4db28ad2ef8b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 52572,
+     "triangles": 500,
+     "z": [
+      -0.050005,
+      62.279999
+     ],
+     "images": [
+      "NA_IrvineAuditorium_7x7_LOD2_BaseColor.png",
+      "NA_IrvineAuditorium_7x7_LOD2_Emissive.png",
+      "NA_IrvineAuditorium_7x7_LOD2_Normal.png"
+     ],
+     "uv_sha": "66170c97de06c6efae8811c1aad576a6ad5f3879ef4734117b9ce03496818881",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "753d953d20e5a6e8d4375962be69ceeebf764e929538bc565ca9669e86d2c9be"
+  },
+  "Penn/PennMuseum": {
+   "asset": "Penn/PennMuseum",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_PennMuseum_21x15",
+   "ref": {
+    "NA_PennMuseum_21x15.fbx": {
+     "sha": "c60ceb075cd7f97e708557c6fdd4bd019d347108ac78c51cded264c514ec6e69",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 128380,
+     "triangles": 5408,
+     "z": [
+      -0.050014,
+      30.999994
+     ],
+     "images": [
+      "NA_PennMuseum_21x15_BaseColor.png",
+      "NA_PennMuseum_21x15_Emissive.png",
+      "NA_PennMuseum_21x15_Normal.png"
+     ],
+     "uv_sha": "873fdbb88326bfd11573e17b06bf819112d49663c92254b784485491ead4e475",
+     "uv_half_zero": 0
+    },
+    "NA_PennMuseum_21x15_LOD1.fbx": {
+     "sha": "4dbd9fc11c0ab0cc0447373d6db3fd4b9bef9ded950adfe80f6545aa9144f67c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 118604,
+     "triangles": 4376,
+     "z": [
+      -0.050014,
+      30.999994
+     ],
+     "images": [
+      "NA_PennMuseum_21x15_BaseColor.png",
+      "NA_PennMuseum_21x15_Emissive.png",
+      "NA_PennMuseum_21x15_Normal.png"
+     ],
+     "uv_sha": "87c33c169e8734c5981343bdccc15083f45884b631deaae2cb3f799c76e62011",
+     "uv_half_zero": 0
+    },
+    "NA_PennMuseum_21x15_LOD2.fbx": {
+     "sha": "f24b5780e4106ce3dd842f09acacda734b0c9e0af16d938d43b53856a5ba64a4",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 43548,
+     "triangles": 500,
+     "z": [
+      -0.050024,
+      30.99999
+     ],
+     "images": [
+      "NA_PennMuseum_21x15_LOD2_BaseColor.png",
+      "NA_PennMuseum_21x15_LOD2_Emissive.png",
+      "NA_PennMuseum_21x15_LOD2_Normal.png"
+     ],
+     "uv_sha": "f1ac2cf1781c771050adc703c903c454ccf928b061f5de2b4a4f6ae890ceca44",
+     "uv_half_zero": 0
+    }
+   }
+  },
+  "Penn/QuadBaldwinE": {
+   "asset": "Penn/QuadBaldwinE",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBaldwinE_3x3",
+   "ref": {
+    "NA_QuadBaldwinE_3x3.fbx": {
+     "sha": "6bfc68f1d653f7e7e96ee1ccb250a02417ea57a1a4e3f855acbd78a411d28ead",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 127692,
+     "triangles": 5974,
+     "z": [
+      -0.050002,
+      22.262499
+     ],
+     "images": [
+      "NA_QuadBaldwinE_3x3_BaseColor.png",
+      "NA_QuadBaldwinE_3x3_Emissive.png",
+      "NA_QuadBaldwinE_3x3_Normal.png"
+     ],
+     "uv_sha": "af1b0070ab9c649a9136e1927561aae0274c35aae946eedc623719db4c6309fa",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaldwinE_3x3_LOD1.fbx": {
+     "sha": "c4b02088d9e14dba77f5ed283456983c9eb4bf8e428cb71533cd02e8bf7c52f1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 117820,
+     "triangles": 4894,
+     "z": [
+      -0.050002,
+      22.262499
+     ],
+     "images": [
+      "NA_QuadBaldwinE_3x3_BaseColor.png",
+      "NA_QuadBaldwinE_3x3_Emissive.png",
+      "NA_QuadBaldwinE_3x3_Normal.png"
+     ],
+     "uv_sha": "b16a90edd74dd7bb087194b82f9fd83aea29e5e9357e8f060963d1bae8f15ae8",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaldwinE_3x3_LOD2.fbx": {
+     "sha": "689c45b0fb2b21c88efa0dc837bb50915ae112d21f87b6b7eeb83909e84179d0",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 25452,
+     "triangles": 226,
+     "z": [
+      -0.050002,
+      22.262501
+     ],
+     "images": [
+      "NA_QuadBaldwinE_3x3_LOD2_BaseColor.png",
+      "NA_QuadBaldwinE_3x3_LOD2_Emissive.png",
+      "NA_QuadBaldwinE_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "97457927e761ad003312ddd565c11f6ea7ff861c54cb43cba45a2889186d3e26",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "9a482e9c5a75016735cfdbe8d356bd5ed0ba41ea9e3fa098e5f51e8e427bbd23",
+   "section_check": true
+  },
+  "Penn/QuadBaldwinW": {
+   "asset": "Penn/QuadBaldwinW",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBaldwinW_3x3",
+   "ref": {
+    "NA_QuadBaldwinW_3x3.fbx": {
+     "sha": "686b0caced21f4293a10b28d29ef744a01f559afe3e1f97ccdbc2b804d436470",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 152204,
+     "triangles": 7592,
+     "z": [
+      -0.050002,
+      23.5375
+     ],
+     "images": [
+      "NA_QuadBaldwinW_3x3_BaseColor.png",
+      "NA_QuadBaldwinW_3x3_Emissive.png",
+      "NA_QuadBaldwinW_3x3_Normal.png"
+     ],
+     "uv_sha": "c3b9c3aecf46276bf0f982483ad36fd0652a7df9a6fe70c4a47b3cd2422ff386",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaldwinW_3x3_LOD1.fbx": {
+     "sha": "382aeddeebc3c6983b651eb5d1a496f0b9e6b5c2e231875a9511ffcdf4fe13c8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 138988,
+     "triangles": 6170,
+     "z": [
+      -0.050002,
+      23.5375
+     ],
+     "images": [
+      "NA_QuadBaldwinW_3x3_BaseColor.png",
+      "NA_QuadBaldwinW_3x3_Emissive.png",
+      "NA_QuadBaldwinW_3x3_Normal.png"
+     ],
+     "uv_sha": "3fff8f1ccdb976b1552f8e746bf1cc659712abd02365c94cca371e62788ccdc3",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaldwinW_3x3_LOD2.fbx": {
+     "sha": "802a4946a655824d3fe8e08978c2e467ffc04662db74d93239c122094de12725",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27116,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.5375
+     ],
+     "images": [
+      "NA_QuadBaldwinW_3x3_LOD2_BaseColor.png",
+      "NA_QuadBaldwinW_3x3_LOD2_Emissive.png",
+      "NA_QuadBaldwinW_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "29e33a1ebae76263a05be895ab003c969ff60382705a87e5cbac6af62f943786",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "043eeda82a0c42736364cf8b599bd6b35987c4e0c4f7d3567570219714e390b4",
+   "section_check": true
+  },
+  "Penn/QuadBishopWhite": {
+   "asset": "Penn/QuadBishopWhite",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBishopWhite_4x3",
+   "ref": {
+    "NA_QuadBishopWhite_4x3.fbx": {
+     "sha": "08d4b5ed1fc3d614c6cd189dfcd52b0af47a8811d98dbf0b685e71b32fd62575",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 164492,
+     "triangles": 8272,
+     "z": [
+      -0.050002,
+      22.525
+     ],
+     "images": [
+      "NA_QuadBishopWhite_4x3_BaseColor.png",
+      "NA_QuadBishopWhite_4x3_Emissive.png",
+      "NA_QuadBishopWhite_4x3_Normal.png"
+     ],
+     "uv_sha": "b84a4e62ac18bfacd8e7edd4761979c32c3b953467d5ee98a4d918f1ae3143be",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBishopWhite_4x3_LOD1.fbx": {
+     "sha": "6ff8a8cb08607a1a50bbfcee62538c2dcafc422771eb2c66c1f585442b20821a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 149340,
+     "triangles": 6706,
+     "z": [
+      -0.050002,
+      22.525
+     ],
+     "images": [
+      "NA_QuadBishopWhite_4x3_BaseColor.png",
+      "NA_QuadBishopWhite_4x3_Emissive.png",
+      "NA_QuadBishopWhite_4x3_Normal.png"
+     ],
+     "uv_sha": "0e92bcd2fa9df466c371f6c8aaaad563862873e0701a8f7d17963ab8b62672c2",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBishopWhite_4x3_LOD2.fbx": {
+     "sha": "26745a8d93965fcaec94ec0f3bbf499bee8703a78638913c3fae97f3d4de67de",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27692,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      22.525
+     ],
+     "images": [
+      "NA_QuadBishopWhite_4x3_LOD2_BaseColor.png",
+      "NA_QuadBishopWhite_4x3_LOD2_Emissive.png",
+      "NA_QuadBishopWhite_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "5a92be054113e6088f2741d31816d416ed656497a1ae60f23ae93c43ec21f0ff",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "f23c168b18b457cc9d855d235d73cd1527ed306fc7da461627c074da4c7b7781",
+   "section_check": true
+  },
+  "Penn/QuadBodine": {
+   "asset": "Penn/QuadBodine",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBodine_3x3",
+   "ref": {
+    "NA_QuadBodine_3x3.fbx": {
+     "sha": "7dae44abecac5ce3b3c760450d6b99611851af4818b2b317ef84641812c6b57c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 163356,
+     "triangles": 8272,
+     "z": [
+      -0.050002,
+      23.0875
+     ],
+     "images": [
+      "NA_QuadBodine_3x3_BaseColor.png",
+      "NA_QuadBodine_3x3_Emissive.png",
+      "NA_QuadBodine_3x3_Normal.png"
+     ],
+     "uv_sha": "b82cf566fe7d02da8a1f508eed20647fc87890d2198cc6194103868e52b45209",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBodine_3x3_LOD1.fbx": {
+     "sha": "d0576f5fc42258424b1287ca6128edfd4ef6d0be11f6a1a867c6edfb4d8e71eb",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 148700,
+     "triangles": 6706,
+     "z": [
+      -0.050002,
+      23.0875
+     ],
+     "images": [
+      "NA_QuadBodine_3x3_BaseColor.png",
+      "NA_QuadBodine_3x3_Emissive.png",
+      "NA_QuadBodine_3x3_Normal.png"
+     ],
+     "uv_sha": "7f50ec0526369eb158ab640f3f66944fc8252fe8658fcd4e43a2ee20b0b38dad",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBodine_3x3_LOD2.fbx": {
+     "sha": "ce105e83ef01f8780385215129205dc76c16ddd94fb54b8007f16ccca8c8ff27",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 30220,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.0875
+     ],
+     "images": [
+      "NA_QuadBodine_3x3_LOD2_BaseColor.png",
+      "NA_QuadBodine_3x3_LOD2_Emissive.png",
+      "NA_QuadBodine_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "aa48212c520ddf8287993b87c533693a982f2897836c5c3539f14f5a211c05d5",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "9b2ea22b78c46e07a4768adecc792ba72f853141029fe0722f6194668beb1a81",
+   "section_check": true
+  },
+  "Penn/QuadBrooks": {
+   "asset": "Penn/QuadBrooks",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBrooks_4x3",
+   "ref": {
+    "NA_QuadBrooks_4x3.fbx": {
+     "sha": "2241c5d6581e954e84b25a6dc8ed0a00cd8608d54ae8a8a7ecc5ec6573307ed1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 164044,
+     "triangles": 8272,
+     "z": [
+      -0.050002,
+      23.125
+     ],
+     "images": [
+      "NA_QuadBrooks_4x3_BaseColor.png",
+      "NA_QuadBrooks_4x3_Emissive.png",
+      "NA_QuadBrooks_4x3_Normal.png"
+     ],
+     "uv_sha": "5dcb9b6f31a83ab9347aa2550cee58a89242bea8814ae844f7f8087bfdc17c4a",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBrooks_4x3_LOD1.fbx": {
+     "sha": "efa6217fc2fa50134133b2705c364731266e7d463c6eb6b24661405a7dc54d53",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 149484,
+     "triangles": 6706,
+     "z": [
+      -0.050002,
+      23.125
+     ],
+     "images": [
+      "NA_QuadBrooks_4x3_BaseColor.png",
+      "NA_QuadBrooks_4x3_Emissive.png",
+      "NA_QuadBrooks_4x3_Normal.png"
+     ],
+     "uv_sha": "b504d1074c0cd1dad0129ebc68ec1c8cb9e0c0ec66dd49ba0d9db69bf4b718e5",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBrooks_4x3_LOD2.fbx": {
+     "sha": "f253837720576c303a3bc3b93d240d5b864f9add503c27fcab2128235115fd23",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 30268,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.125
+     ],
+     "images": [
+      "NA_QuadBrooks_4x3_LOD2_BaseColor.png",
+      "NA_QuadBrooks_4x3_LOD2_Emissive.png",
+      "NA_QuadBrooks_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "35cacdb0fe87cc188ba73f1c45f8c5b3443d4cbee0b126c50dc1967169d4ce0b",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "34faef021f1bb6df3fbc6323d1144c4fc074fb6db9d9c4bb7b35d5d57f6149bd",
+   "section_check": true
+  },
+  "Penn/QuadButcher": {
+   "asset": "Penn/QuadButcher",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadButcher_5x3",
+   "ref": {
+    "NA_QuadButcher_5x3.fbx": {
+     "sha": "0fb2f93000c6becc39bfdd2f74175ab8bec72e398efee6a1522ff630255d15c1",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 205756,
+     "triangles": 10688,
+     "z": [
+      -0.050002,
+      22.525
+     ],
+     "images": [
+      "NA_QuadButcher_5x3_BaseColor.png",
+      "NA_QuadButcher_5x3_Emissive.png",
+      "NA_QuadButcher_5x3_Normal.png"
+     ],
+     "uv_sha": "668df6f25978730f4d20b8c5c248767556681772655ca1e8a09981113064b82f",
+     "uv_half_zero": 0
+    },
+    "NA_QuadButcher_5x3_LOD1.fbx": {
+     "sha": "388e6b3bc96977f2171420c12ea96b7e3fba588213381963fc8c0d6b60bf70f6",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 185452,
+     "triangles": 8618,
+     "z": [
+      -0.050002,
+      22.525
+     ],
+     "images": [
+      "NA_QuadButcher_5x3_BaseColor.png",
+      "NA_QuadButcher_5x3_Emissive.png",
+      "NA_QuadButcher_5x3_Normal.png"
+     ],
+     "uv_sha": "09283fc69fcb8f85b81e961daf84c6ac74c744b72f61dcaef29312c1ff66d3eb",
+     "uv_half_zero": 0
+    },
+    "NA_QuadButcher_5x3_LOD2.fbx": {
+     "sha": "287673ce4016d2d48c8d1422a97366631f72412cfccf1f3e077b52aeb186564b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 33788,
+     "triangles": 426,
+     "z": [
+      -0.050002,
+      22.525
+     ],
+     "images": [
+      "NA_QuadButcher_5x3_LOD2_BaseColor.png",
+      "NA_QuadButcher_5x3_LOD2_Emissive.png",
+      "NA_QuadButcher_5x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "f8bcfb86a18b904be5a702a0ea08acbdbd82432e5855118f92b3ec46c9d32c7f",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "5d899147a8d2cb5ddc77d81bcd3e4a4de332cc292d0206e0d1f9ab03c4a9db01",
+   "section_check": true
+  },
+  "Penn/QuadCarruth": {
+   "asset": "Penn/QuadCarruth",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadCarruth_3x3",
+   "ref": {
+    "NA_QuadCarruth_3x3.fbx": {
+     "sha": "b2061801ccc14cfa8d8a39ae7211fb8a48c70e5224e5b88d688c3ca0d29b77de",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 127276,
+     "triangles": 5974,
+     "z": [
+      -0.050002,
+      22.1875
+     ],
+     "images": [
+      "NA_QuadCarruth_3x3_BaseColor.png",
+      "NA_QuadCarruth_3x3_Emissive.png",
+      "NA_QuadCarruth_3x3_Normal.png"
+     ],
+     "uv_sha": "cb84c8251191df4d2aa4b60339c8cd9dda3043f5f5778446829e982b68aaf8fd",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCarruth_3x3_LOD1.fbx": {
+     "sha": "b6f1e53b56ab9386fb9eb6b610e0cbf13b14e7a0dbc68199c08a49d30e262f1c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 117532,
+     "triangles": 4894,
+     "z": [
+      -0.050002,
+      22.1875
+     ],
+     "images": [
+      "NA_QuadCarruth_3x3_BaseColor.png",
+      "NA_QuadCarruth_3x3_Emissive.png",
+      "NA_QuadCarruth_3x3_Normal.png"
+     ],
+     "uv_sha": "c878cefbd4b0f74229e983fd1757d49d999c07c7cf60f94d16cc4240bef91bab",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCarruth_3x3_LOD2.fbx": {
+     "sha": "8ccd0fbd4ca026b5f0dd7301b47ed50d38667d0553380943682abe4e8ce14075",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 25452,
+     "triangles": 226,
+     "z": [
+      -0.050002,
+      22.1875
+     ],
+     "images": [
+      "NA_QuadCarruth_3x3_LOD2_BaseColor.png",
+      "NA_QuadCarruth_3x3_LOD2_Emissive.png",
+      "NA_QuadCarruth_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "f8874c90cce080f82e69ef49e6c926670e502123dff650b85d43a909f3f2703f",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "0bd29313f40d0147cd14106d89b3db0af81564e0729453748ee57f87abba7a5d",
+   "section_check": true
+  },
+  "Penn/QuadChestnut": {
+   "asset": "Penn/QuadChestnut",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadChestnut_3x3",
+   "ref": {
+    "NA_QuadChestnut_3x3.fbx": {
+     "sha": "bb53bb91e6e2e521bbd9eae8157a57d3fa1cc2e65611db196d2e44037c85483f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 150380,
+     "triangles": 7592,
+     "z": [
+      -0.050002,
+      23.387499
+     ],
+     "images": [
+      "NA_QuadChestnut_3x3_BaseColor.png",
+      "NA_QuadChestnut_3x3_Emissive.png",
+      "NA_QuadChestnut_3x3_Normal.png"
+     ],
+     "uv_sha": "c5464c6a7a0783eaa80cfc5fc92d0155dca9645ae4a9f561b2648216dbac5d51",
+     "uv_half_zero": 0
+    },
+    "NA_QuadChestnut_3x3_LOD1.fbx": {
+     "sha": "e3c76696acef5d062587d482dc4bee68b8a1d5fdd6cf093df6ff30c003d14b8f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 137388,
+     "triangles": 6170,
+     "z": [
+      -0.050002,
+      23.387499
+     ],
+     "images": [
+      "NA_QuadChestnut_3x3_BaseColor.png",
+      "NA_QuadChestnut_3x3_Emissive.png",
+      "NA_QuadChestnut_3x3_Normal.png"
+     ],
+     "uv_sha": "e34490297e807febb012be2382076e573929c99e830ee77e26b100a7959d5645",
+     "uv_half_zero": 0
+    },
+    "NA_QuadChestnut_3x3_LOD2.fbx": {
+     "sha": "6800d52275ec7357fe75702a5aca6ff11413472c16e88250802caf410f4c07c6",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27116,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.387501
+     ],
+     "images": [
+      "NA_QuadChestnut_3x3_LOD2_BaseColor.png",
+      "NA_QuadChestnut_3x3_LOD2_Emissive.png",
+      "NA_QuadChestnut_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "8e33c5061c8b49fcebff85bccff0eefc0cd28a0f5928904f5da239f95ae5a8e0",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "35ec0935385e6311303f1ed21ed552307e4797603497d3b8e07bd69a3206baf3",
+   "section_check": true
+  },
+  "Penn/QuadClassOf28": {
+   "asset": "Penn/QuadClassOf28",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadClassOf28_3x3",
+   "ref": {
+    "NA_QuadClassOf28_3x3.fbx": {
+     "sha": "61bde8715122b2993cb43f78eb3a62da5967681bd6a13f9550843fa0eca00e28",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 161452,
+     "triangles": 8190,
+     "z": [
+      -0.050002,
+      23.275
+     ],
+     "images": [
+      "NA_QuadClassOf28_3x3_BaseColor.png",
+      "NA_QuadClassOf28_3x3_Emissive.png",
+      "NA_QuadClassOf28_3x3_Normal.png"
+     ],
+     "uv_sha": "c0d4c4a050dc75f1be6c6e4167af6fe5dabcc77bdb563d0182b9d9419fbfeb78",
+     "uv_half_zero": 0
+    },
+    "NA_QuadClassOf28_3x3_LOD1.fbx": {
+     "sha": "243c11d8f6f255272688853b03c90210eabfd0b4d7ec324e55377012f9b075b4",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 147516,
+     "triangles": 6642,
+     "z": [
+      -0.050002,
+      23.275
+     ],
+     "images": [
+      "NA_QuadClassOf28_3x3_BaseColor.png",
+      "NA_QuadClassOf28_3x3_Emissive.png",
+      "NA_QuadClassOf28_3x3_Normal.png"
+     ],
+     "uv_sha": "54b72586fee0aaa0bea398638e01472f32948f0528be9482c480d81ac7d917e6",
+     "uv_half_zero": 0
+    },
+    "NA_QuadClassOf28_3x3_LOD2.fbx": {
+     "sha": "0d02b37bfa0df6e10aa803178bf6691b9d9eea6b1293c39f1b844081f773756f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 30396,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.275
+     ],
+     "images": [
+      "NA_QuadClassOf28_3x3_LOD2_BaseColor.png",
+      "NA_QuadClassOf28_3x3_LOD2_Emissive.png",
+      "NA_QuadClassOf28_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "93dbf22ff28737b45ebc7c696b90d14e2b720d7940245184fac2b21c7145f26f",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "83b52c6e628efc25eb2ff88be90e0258250a148267b46e371d69348c89e6ef34",
+   "section_check": true
+  },
+  "Penn/QuadCleemann": {
+   "asset": "Penn/QuadCleemann",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadCleemann_4x3",
+   "ref": {
+    "NA_QuadCleemann_4x3.fbx": {
+     "sha": "920068f6c56e9d4dd7e7d6e15c9e22f01596f69748ac3c51f3cc976412c203b8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 167612,
+     "triangles": 8414,
+     "z": [
+      -0.050002,
+      21.2125
+     ],
+     "images": [
+      "NA_QuadCleemann_4x3_BaseColor.png",
+      "NA_QuadCleemann_4x3_Emissive.png",
+      "NA_QuadCleemann_4x3_Normal.png"
+     ],
+     "uv_sha": "1e5367e67602bfebc9f3b8f46c2901dc422929dcccc5baec8d37c6f457c5f2da",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCleemann_4x3_LOD1.fbx": {
+     "sha": "06c64acc4cfa05804f9231d44d413bea804f83d5d6a1469fd926b2f159a9dbc2",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 152556,
+     "triangles": 6830,
+     "z": [
+      -0.050002,
+      21.2125
+     ],
+     "images": [
+      "NA_QuadCleemann_4x3_BaseColor.png",
+      "NA_QuadCleemann_4x3_Emissive.png",
+      "NA_QuadCleemann_4x3_Normal.png"
+     ],
+     "uv_sha": "a4863cc635adc37b4486d8d8c1ccbe74608a0f6db3dd63c7b2332804b2ab71d3",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCleemann_4x3_LOD2.fbx": {
+     "sha": "929d93b143af112f396fbe74a3e7e2c56bd27a0f584daffbdcb42ce7e4dd900f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29228,
+     "triangles": 366,
+     "z": [
+      -0.050002,
+      21.2125
+     ],
+     "images": [
+      "NA_QuadCleemann_4x3_LOD2_BaseColor.png",
+      "NA_QuadCleemann_4x3_LOD2_Emissive.png",
+      "NA_QuadCleemann_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "8ee02840450a6aaa3e8b6dcdc5fe8e78eb33bf4b9256cd59004b39e4024f9e42",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "981c5615b398fd3defcc1555221e4e1bc6d71dc2a54807371c950c7e7316b506",
+   "section_check": true
+  },
+  "Penn/QuadCoxe": {
+   "asset": "Penn/QuadCoxe",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadCoxe_4x3",
+   "ref": {
+    "NA_QuadCoxe_4x3.fbx": {
+     "sha": "57a3fd31eba21ae777816a9564c3cdd69bbf0e4dc6467309f2f86272765dc826",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 162796,
+     "triangles": 8190,
+     "z": [
+      -0.050002,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadCoxe_4x3_BaseColor.png",
+      "NA_QuadCoxe_4x3_Emissive.png",
+      "NA_QuadCoxe_4x3_Normal.png"
+     ],
+     "uv_sha": "1937d5ab8d84bcee9b554b23fc7ef9630775aee758fbecbfe8ac44f5133805d3",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCoxe_4x3_LOD1.fbx": {
+     "sha": "9c16ac1a7e17423913cfd003635e117e4d2647ed4f5d1839877e4a862b3b78ed",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 148492,
+     "triangles": 6642,
+     "z": [
+      -0.050002,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadCoxe_4x3_BaseColor.png",
+      "NA_QuadCoxe_4x3_Emissive.png",
+      "NA_QuadCoxe_4x3_Normal.png"
+     ],
+     "uv_sha": "e20f2343992bb74516e4bafae4d050cae076de324085a3011191a802c1092a45",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCoxe_4x3_LOD2.fbx": {
+     "sha": "22ae2247cc8ec8af05a3e68f37aedcd116c5a8850b1111c5c7b17d1a1a0ac3c2",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27516,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadCoxe_4x3_LOD2_BaseColor.png",
+      "NA_QuadCoxe_4x3_LOD2_Emissive.png",
+      "NA_QuadCoxe_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "1249a119474fe6bf63307b33e69c41e6f2751041a938895b9314fc23d1a109f6",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "72c127b6fc284dc966e48669a9eb5e2385f79e6bf5616978fa5ff101fcd69971",
+   "section_check": true
+  },
+  "Penn/QuadCraig": {
+   "asset": "Penn/QuadCraig",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadCraig_3x3",
+   "ref": {
+    "NA_QuadCraig_3x3.fbx": {
+     "sha": "ff36cecec1b9ff04f3b97b76cb85b8ffd57b7fa9bc5fcdc6341096b292c3a361",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 160332,
+     "triangles": 8190,
+     "z": [
+      -0.050002,
+      23.762499
+     ],
+     "images": [
+      "NA_QuadCraig_3x3_BaseColor.png",
+      "NA_QuadCraig_3x3_Emissive.png",
+      "NA_QuadCraig_3x3_Normal.png"
+     ],
+     "uv_sha": "51eceff5a0730eea49532103304a6d520c4b4879e8aa07da9841c8c9e86599ef",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCraig_3x3_LOD1.fbx": {
+     "sha": "f04f95049a7635cdb1ad3efe6ab204b5b3810d9ef75492aa30d91b61b1e7182d",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 145964,
+     "triangles": 6642,
+     "z": [
+      -0.050002,
+      23.762499
+     ],
+     "images": [
+      "NA_QuadCraig_3x3_BaseColor.png",
+      "NA_QuadCraig_3x3_Emissive.png",
+      "NA_QuadCraig_3x3_Normal.png"
+     ],
+     "uv_sha": "42fb454eca1fe338dc0a2abd0d33cf210a86c9553494714ce3d806c57bc60bc3",
+     "uv_half_zero": 0
+    },
+    "NA_QuadCraig_3x3_LOD2.fbx": {
+     "sha": "46ad4477221851cddaad78d9a7c7220d8894db9b19ca35e79bd14a12b3703d2a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27516,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.762501
+     ],
+     "images": [
+      "NA_QuadCraig_3x3_LOD2_BaseColor.png",
+      "NA_QuadCraig_3x3_LOD2_Emissive.png",
+      "NA_QuadCraig_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "5b7530c9f4958815b0512fffd61a9d8c1241454a0eb69ea62549459d3eba9a57",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "ed5d90e99b2384b25811d51336041c5d825fed6dfe3faba49c99f68d64110e9f",
+   "section_check": true
+  },
+  "Penn/QuadEFSmith": {
+   "asset": "Penn/QuadEFSmith",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadEFSmith_4x3",
+   "ref": {
+    "NA_QuadEFSmith_4x3.fbx": {
+     "sha": "4c570520a8b7aeb65d1a655d1186fff0d45d9ff7bbb5489e01f7db068d0c398a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 165084,
+     "triangles": 8272,
+     "z": [
+      -0.050002,
+      22.487499
+     ],
+     "images": [
+      "NA_QuadEFSmith_4x3_BaseColor.png",
+      "NA_QuadEFSmith_4x3_Emissive.png",
+      "NA_QuadEFSmith_4x3_Normal.png"
+     ],
+     "uv_sha": "39900dbc9658ab51a9c90962cc105972ea33252f4570fbbc76d8d923e7136b54",
+     "uv_half_zero": 0
+    },
+    "NA_QuadEFSmith_4x3_LOD1.fbx": {
+     "sha": "28cf4a177fd1633e446a41ceccd93667818df823aa23529cf85f24f2ab8f90e0",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 150028,
+     "triangles": 6706,
+     "z": [
+      -0.050002,
+      22.487499
+     ],
+     "images": [
+      "NA_QuadEFSmith_4x3_BaseColor.png",
+      "NA_QuadEFSmith_4x3_Emissive.png",
+      "NA_QuadEFSmith_4x3_Normal.png"
+     ],
+     "uv_sha": "433d42123ec2427e3300ce2dd36513f8cb22ac44418a84d00b8a4df16ed07e1a",
+     "uv_half_zero": 0
+    },
+    "NA_QuadEFSmith_4x3_LOD2.fbx": {
+     "sha": "4b9c9d2dfbbc2f295150e74928d2a446ec28581802963f3f4a32afca4a91e758",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27596,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      22.487499
+     ],
+     "images": [
+      "NA_QuadEFSmith_4x3_LOD2_BaseColor.png",
+      "NA_QuadEFSmith_4x3_LOD2_Emissive.png",
+      "NA_QuadEFSmith_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "e948d50f99c88b2c935431e021f9a0d2fe284c032076cf9a2243d73fa4ba6446",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "957dc6cab5c4acef8091252135bbc2cb5073adc296ec99a65bc3ad9e8aad804e",
+   "section_check": true
+  },
+  "Penn/QuadFitler": {
+   "asset": "Penn/QuadFitler",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadFitler_3x3",
+   "ref": {
+    "NA_QuadFitler_3x3.fbx": {
+     "sha": "2b39ac0258abf35c46ac0b0046584ad317977fed741f63968471318f8ad164ad",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 157948,
+     "triangles": 6936,
+     "z": [
+      -0.050002,
+      23.275
+     ],
+     "images": [
+      "NA_QuadFitler_3x3_BaseColor.png",
+      "NA_QuadFitler_3x3_Emissive.png",
+      "NA_QuadFitler_3x3_Normal.png"
+     ],
+     "uv_sha": "47493d813d8ed88bc7a5cb678b8c9a9b93636796603afe0b074fedd204274b86",
+     "uv_half_zero": 0
+    },
+    "NA_QuadFitler_3x3_LOD1.fbx": {
+     "sha": "6bd5247a0ddfa0e82c508def19b5ec093251fc81cc80eb73458bc7db501afbfa",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 146460,
+     "triangles": 5658,
+     "z": [
+      -0.050002,
+      23.275
+     ],
+     "images": [
+      "NA_QuadFitler_3x3_BaseColor.png",
+      "NA_QuadFitler_3x3_Emissive.png",
+      "NA_QuadFitler_3x3_Normal.png"
+     ],
+     "uv_sha": "ec1a633a913b7cbd5077080004b28fdd770c203d86d0183f6d0aeb199d27cc91",
+     "uv_half_zero": 0
+    },
+    "NA_QuadFitler_3x3_LOD2.fbx": {
+     "sha": "304621439485bca3a136ae26bbadcd9c96da447125dea28aad952123a71b03ce",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27068,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.275
+     ],
+     "images": [
+      "NA_QuadFitler_3x3_LOD2_BaseColor.png",
+      "NA_QuadFitler_3x3_LOD2_Emissive.png",
+      "NA_QuadFitler_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "ab3339b120ef090f8f7836d5a8bc881a56603d99a636e39fe3165ac3e1419f3b",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "dd438f62f68197687f709990d8bdb1b1a56f040364e1c2adf0fc41853c4c7681",
+   "section_check": true
+  },
+  "Penn/QuadFoerderer": {
+   "asset": "Penn/QuadFoerderer",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadFoerderer_4x3",
+   "ref": {
+    "NA_QuadFoerderer_4x3.fbx": {
+     "sha": "c7ac476389181046df1ce4dde23ba399b721d5b7abefe41aa0b001249bd20fab",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 165740,
+     "triangles": 8272,
+     "z": [
+      -0.050002,
+      21.699999
+     ],
+     "images": [
+      "NA_QuadFoerderer_4x3_BaseColor.png",
+      "NA_QuadFoerderer_4x3_Emissive.png",
+      "NA_QuadFoerderer_4x3_Normal.png"
+     ],
+     "uv_sha": "1c31971ce09f4a84b1e71765b7e1256c183ec8d280a28150827071c2ad54cc00",
+     "uv_half_zero": 0
+    },
+    "NA_QuadFoerderer_4x3_LOD1.fbx": {
+     "sha": "6eccaa0c6170b5f1d7d56d542350f0b0c16895c563fdce6d86c8bd34bd7aadb7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 151052,
+     "triangles": 6706,
+     "z": [
+      -0.050002,
+      21.699999
+     ],
+     "images": [
+      "NA_QuadFoerderer_4x3_BaseColor.png",
+      "NA_QuadFoerderer_4x3_Emissive.png",
+      "NA_QuadFoerderer_4x3_Normal.png"
+     ],
+     "uv_sha": "0aba91763ab5a22b73aa1ef9737f67b627a29c4d98669ea0ec7534df70247a06",
+     "uv_half_zero": 0
+    },
+    "NA_QuadFoerderer_4x3_LOD2.fbx": {
+     "sha": "a5972afb35bffdfde59bb11f4406834b97823689211745215248ff1ee6b65972",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27596,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      21.700001
+     ],
+     "images": [
+      "NA_QuadFoerderer_4x3_LOD2_BaseColor.png",
+      "NA_QuadFoerderer_4x3_LOD2_Emissive.png",
+      "NA_QuadFoerderer_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "02753f96ad27725bc5c66d01cc01ce4672917cdf6d808f8221b745fae1f82356",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "2d6bcb54b0c5ae7c0dc2211474696cf1a393a0bdcaa5003fdaaaf71e5e1249f0",
+   "section_check": true
+  },
+  "Penn/QuadFranklin": {
+   "asset": "Penn/QuadFranklin",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadFranklin_4x3",
+   "ref": {
+    "NA_QuadFranklin_4x3.fbx": {
+     "sha": "2821b5ed5e9eb3a1046fc65fa70160fdbdcebe946ea43ec59999ce5a20525b9b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 172140,
+     "triangles": 8846,
+     "z": [
+      -0.050002,
+      23.125
+     ],
+     "images": [
+      "NA_QuadFranklin_4x3_BaseColor.png",
+      "NA_QuadFranklin_4x3_Emissive.png",
+      "NA_QuadFranklin_4x3_Normal.png"
+     ],
+     "uv_sha": "ade51843328a761bf9e11638886615753eaf241712e2fc2d4aaf7f34df455318",
+     "uv_half_zero": 0
+    },
+    "NA_QuadFranklin_4x3_LOD1.fbx": {
+     "sha": "292f91015c8a8f47439b251b4ffa451fb807d423c63555ae0cf06b250a6fa073",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 156524,
+     "triangles": 7154,
+     "z": [
+      -0.050002,
+      23.125
+     ],
+     "images": [
+      "NA_QuadFranklin_4x3_BaseColor.png",
+      "NA_QuadFranklin_4x3_Emissive.png",
+      "NA_QuadFranklin_4x3_Normal.png"
+     ],
+     "uv_sha": "8501127e825314d27fa7abfae67521ef57fb010ec04061bd5e5373812ffe112e",
+     "uv_half_zero": 0
+    },
+    "NA_QuadFranklin_4x3_LOD2.fbx": {
+     "sha": "b1c6fbf88d0327c1c874af961a2473af9cc9ff089de72f9b5b21ccfd95a4e7fc",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27628,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.125
+     ],
+     "images": [
+      "NA_QuadFranklin_4x3_LOD2_BaseColor.png",
+      "NA_QuadFranklin_4x3_LOD2_Emissive.png",
+      "NA_QuadFranklin_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "50a07cb86b2119e725be90383f1c2e0db5bc331257a868b4dd1479db2b2d438c",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "66d4a2c4ef1fe25d2cf3ce73cfd2b7f2b77be60f3a6e8dc2681ec575a3421a31",
+   "section_check": true
+  },
+  "Penn/QuadHopkinson": {
+   "asset": "Penn/QuadHopkinson",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadHopkinson_3x3",
+   "ref": {
+    "NA_QuadHopkinson_3x3.fbx": {
+     "sha": "e69960ebbd6a5e1269f754f346f19c5ab9f81a11da3ea715640d04a35a4637ed",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 141628,
+     "triangles": 6936,
+     "z": [
+      -0.050002,
+      23.3125
+     ],
+     "images": [
+      "NA_QuadHopkinson_3x3_BaseColor.png",
+      "NA_QuadHopkinson_3x3_Emissive.png",
+      "NA_QuadHopkinson_3x3_Normal.png"
+     ],
+     "uv_sha": "4a01f28086d5efbae7116a4b39f41476561b2c6e5ea875144e34d2564323ef84",
+     "uv_half_zero": 0
+    },
+    "NA_QuadHopkinson_3x3_LOD1.fbx": {
+     "sha": "cbb06d5cd9ce5fcf283d73c7e951b6c9a210b33da1d5ec7b4dd83bf58b76d13e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 130204,
+     "triangles": 5658,
+     "z": [
+      -0.050002,
+      23.3125
+     ],
+     "images": [
+      "NA_QuadHopkinson_3x3_BaseColor.png",
+      "NA_QuadHopkinson_3x3_Emissive.png",
+      "NA_QuadHopkinson_3x3_Normal.png"
+     ],
+     "uv_sha": "ac764bfda31330e48040472efba7ccae9238057511e8aac2400009dda959693d",
+     "uv_half_zero": 0
+    },
+    "NA_QuadHopkinson_3x3_LOD2.fbx": {
+     "sha": "174f329941f3aff834fa56fc872ec0ec11b279a4395d83eb6c3fcaa59e46aa63",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27164,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.3125
+     ],
+     "images": [
+      "NA_QuadHopkinson_3x3_LOD2_BaseColor.png",
+      "NA_QuadHopkinson_3x3_LOD2_Emissive.png",
+      "NA_QuadHopkinson_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "7a9c4f6bdb6ddb0c1563db348d97609928e16491c7c74b3143886e39389d0a7c",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "5c1fe18cda52e103ffe8beeb815eb268fe31152c23f9a9c101005cb1f8152430",
+   "section_check": true
+  },
+  "Penn/QuadLeidy": {
+   "asset": "Penn/QuadLeidy",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadLeidy_4x3",
+   "ref": {
+    "NA_QuadLeidy_4x3.fbx": {
+     "sha": "b4b27e8a46059e98a88def23257a3dee2e2da76743368c1e43ba97b494d8223f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 173100,
+     "triangles": 8928,
+     "z": [
+      -0.050002,
+      23.0875
+     ],
+     "images": [
+      "NA_QuadLeidy_4x3_BaseColor.png",
+      "NA_QuadLeidy_4x3_Emissive.png",
+      "NA_QuadLeidy_4x3_Normal.png"
+     ],
+     "uv_sha": "d10fced6a0406e67c5c485fdac97dddc3a5f8a5946d6473eeffee2940ad2c2a0",
+     "uv_half_zero": 0
+    },
+    "NA_QuadLeidy_4x3_LOD1.fbx": {
+     "sha": "2720d12a272ceca0ed0593d247e2eac9e1d8d25287498a4b14e58b1fa38ad86e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 157164,
+     "triangles": 7218,
+     "z": [
+      -0.050002,
+      23.0875
+     ],
+     "images": [
+      "NA_QuadLeidy_4x3_BaseColor.png",
+      "NA_QuadLeidy_4x3_Emissive.png",
+      "NA_QuadLeidy_4x3_Normal.png"
+     ],
+     "uv_sha": "e9aa8e41f2d1b35e2096e5297f4da839d4c99472bee9819e9b27d78a568d3406",
+     "uv_half_zero": 0
+    },
+    "NA_QuadLeidy_4x3_LOD2.fbx": {
+     "sha": "18d10e2e4ec19e7fae1fb1a750b89b88042ee491f5c747117d76bca7f34455af",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27532,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.0875
+     ],
+     "images": [
+      "NA_QuadLeidy_4x3_LOD2_BaseColor.png",
+      "NA_QuadLeidy_4x3_LOD2_Emissive.png",
+      "NA_QuadLeidy_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "103f2742a497ee911ae2fd64e000468690255a5a9f8683ccd7d989da046bd991",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "97d1fae452c2b8615c1ad876468f922d544df052c4a491c7001343d5c78c89e5",
+   "section_check": true
+  },
+  "Penn/QuadLippincott": {
+   "asset": "Penn/QuadLippincott",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadLippincott_3x3",
+   "ref": {
+    "NA_QuadLippincott_3x3.fbx": {
+     "sha": "43495d08d78efc99abca887134a4da6d91e433354d32a99bad6139271a52e267",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 150460,
+     "triangles": 7592,
+     "z": [
+      -0.050002,
+      23.237499
+     ],
+     "images": [
+      "NA_QuadLippincott_3x3_BaseColor.png",
+      "NA_QuadLippincott_3x3_Emissive.png",
+      "NA_QuadLippincott_3x3_Normal.png"
+     ],
+     "uv_sha": "b4923ab3481d0e4d4942608489747c4d83d5a6e22b612bbf44802e11308fbb81",
+     "uv_half_zero": 0
+    },
+    "NA_QuadLippincott_3x3_LOD1.fbx": {
+     "sha": "772af90cf49c780548b1194b7b6f0364374e41ed24713e720188e9d7d5c06d18",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 137532,
+     "triangles": 6170,
+     "z": [
+      -0.050002,
+      23.237499
+     ],
+     "images": [
+      "NA_QuadLippincott_3x3_BaseColor.png",
+      "NA_QuadLippincott_3x3_Emissive.png",
+      "NA_QuadLippincott_3x3_Normal.png"
+     ],
+     "uv_sha": "c6db4a9264c3128ea33af11d26fe58bce1850ff9078eb540b7367c8d241da59d",
+     "uv_half_zero": 0
+    },
+    "NA_QuadLippincott_3x3_LOD2.fbx": {
+     "sha": "0dfbe72929b08d3b009c721e80b63518abb63f8b44de092b88ea0ddd7a3425a8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27180,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.237499
+     ],
+     "images": [
+      "NA_QuadLippincott_3x3_LOD2_BaseColor.png",
+      "NA_QuadLippincott_3x3_LOD2_Emissive.png",
+      "NA_QuadLippincott_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "a21f7dde3d0cbd4f88d6e033f81f4eded8315506f70082c508bbb10e80e082c2",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "f8d178bf978e4738beead4be5b9e0e72d96102672dcc5c9004e01db6ac0a66bc",
+   "section_check": true
+  },
+  "Penn/QuadMagee": {
+   "asset": "Penn/QuadMagee",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadMagee_4x3",
+   "ref": {
+    "NA_QuadMagee_4x3.fbx": {
+     "sha": "ee5caed126532be77378ea35c620c265778f2ee4b7524891d177736ca8dc8bfc",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 187004,
+     "triangles": 9726,
+     "z": [
+      -0.050002,
+      23.725
+     ],
+     "images": [
+      "NA_QuadMagee_4x3_BaseColor.png",
+      "NA_QuadMagee_4x3_Emissive.png",
+      "NA_QuadMagee_4x3_Normal.png"
+     ],
+     "uv_sha": "eb4bc95d9db0d7ba685db240c274b6192b54ed8523f5a0130a4701796d0ad58f",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMagee_4x3_LOD1.fbx": {
+     "sha": "0449225b97ca4caa7ad47f61d4e9b6bb91dbc17ea2bec1b49d0914e3b3c96535",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 169628,
+     "triangles": 7854,
+     "z": [
+      -0.050002,
+      23.725
+     ],
+     "images": [
+      "NA_QuadMagee_4x3_BaseColor.png",
+      "NA_QuadMagee_4x3_Emissive.png",
+      "NA_QuadMagee_4x3_Normal.png"
+     ],
+     "uv_sha": "40ca6441a7b382979bb34a3c50dcbffd90e96c233ad058f449829329b7d13308",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMagee_4x3_LOD2.fbx": {
+     "sha": "e2620a4cd6958e098b722374f77946cec4a81e7381a9a5fa8e0a9638fa9f8655",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29084,
+     "triangles": 366,
+     "z": [
+      -0.050002,
+      23.725
+     ],
+     "images": [
+      "NA_QuadMagee_4x3_LOD2_BaseColor.png",
+      "NA_QuadMagee_4x3_LOD2_Emissive.png",
+      "NA_QuadMagee_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "18d5ff8dc2b1b8f58268a39fc61267c7c707904aa4c96c2ebe65cd49dbcbb3f0",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "2eb5a5dd7df07ee49583cc27fa8068c0f68ce703fa33f6b988e3df9dd934fd55",
+   "section_check": true
+  },
+  "Penn/QuadMcClelland": {
+   "asset": "Penn/QuadMcClelland",
+   "stage": "20261227-quad-corner-and-arcade",
+   "base": "NA_QuadMcClelland_6x3",
+   "ref": {
+    "NA_QuadMcClelland_6x3.fbx": {
+     "sha": "6734b7432ac690ed261cf41d73bdf8c14dca18ef0dfb5807e55e46e5b33fc8e8",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 444988,
+     "triangles": 10818,
+     "z": [
+      -0.050005,
+      20.85
+     ],
+     "images": [
+      "NA_QuadMcClelland_6x3_BaseColor.png",
+      "NA_QuadMcClelland_6x3_Emissive.png",
+      "NA_QuadMcClelland_6x3_Normal.png"
+     ],
+     "uv_sha": "c6fd6e165d1be979b494113feb74c83e014addb6f47b3cec90e87a006ece4910",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMcClelland_6x3_LOD1.fbx": {
+     "sha": "2fa21ae0412376226d1b387e8f4db4c55a46976471de4a724e7e7e5c66bcb70b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 390108,
+     "triangles": 8928,
+     "z": [
+      -0.050005,
+      20.85
+     ],
+     "images": [
+      "NA_QuadMcClelland_6x3_BaseColor.png",
+      "NA_QuadMcClelland_6x3_Emissive.png",
+      "NA_QuadMcClelland_6x3_Normal.png"
+     ],
+     "uv_sha": "97a53def2fedcfa67e5ab7af45441347c8efe6df1e78653afb857763f6c5c153",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMcClelland_6x3_LOD2.fbx": {
+     "sha": "b4b35061118e541024c1388e3aa815edcbbece8a2daab6bb69ec31b13c63efa2",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 35324,
+     "triangles": 488,
+     "z": [
+      -0.050002,
+      20.85
+     ],
+     "images": [
+      "NA_QuadMcClelland_6x3_LOD2_BaseColor.png",
+      "NA_QuadMcClelland_6x3_LOD2_Emissive.png",
+      "NA_QuadMcClelland_6x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "76b41311012245220e168c505e00d54a04f2a8c68260aae438bab318d29038ac",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "38ef20ac086a41be522f84c625ef0be7587a6eeb8c3f06f899d485742eab1216",
+   "section_check": true
+  },
+  "Penn/QuadMcKean": {
+   "asset": "Penn/QuadMcKean",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadMcKean_5x4",
+   "ref": {
+    "NA_QuadMcKean_5x4.fbx": {
+     "sha": "b11558c3aa1c592e31ba0d8628c359a3f16f27831ca3f528a321684d84955e08",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 226876,
+     "triangles": 12350,
+     "z": [
+      -0.050003,
+      25.674999
+     ],
+     "images": [
+      "NA_QuadMcKean_5x4_BaseColor.png",
+      "NA_QuadMcKean_5x4_Emissive.png",
+      "NA_QuadMcKean_5x4_Normal.png"
+     ],
+     "uv_sha": "e7242e8614afd577ed3ffb2d59e6be032464194958f49475cf6a1d0d893b9fb6",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMcKean_5x4_LOD1.fbx": {
+     "sha": "5f4bfdcc49b50038fa59dde8786daf0320808d36fd0b474fbf243b5a9d1fbc79",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 204332,
+     "triangles": 9902,
+     "z": [
+      -0.050003,
+      25.674999
+     ],
+     "images": [
+      "NA_QuadMcKean_5x4_BaseColor.png",
+      "NA_QuadMcKean_5x4_Emissive.png",
+      "NA_QuadMcKean_5x4_Normal.png"
+     ],
+     "uv_sha": "851afecd54fe35541599cefddc568c01810d56d288457d2da7f0b53dca128025",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMcKean_5x4_LOD2.fbx": {
+     "sha": "53dbdb55528d07f5ef50833d3e3560374fa8961d3b2d5cd9442dcc9b710b5c81",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29212,
+     "triangles": 366,
+     "z": [
+      -0.050003,
+      25.674999
+     ],
+     "images": [
+      "NA_QuadMcKean_5x4_LOD2_BaseColor.png",
+      "NA_QuadMcKean_5x4_LOD2_Emissive.png",
+      "NA_QuadMcKean_5x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "6119ff9ec30771f63446cbe456a3bf7f2af0c43fc1849572c9b90cda65140db7",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "6d1ef267af3664f478884c8a1876c830d5a24270c81230219a38f054664aad94",
+   "section_check": true
+  },
+  "Penn/QuadMorgan": {
+   "asset": "Penn/QuadMorgan",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadMorgan_4x3",
+   "ref": {
+    "NA_QuadMorgan_4x3.fbx": {
+     "sha": "7d796535832741e6c070394c2b6cbfc84622c1afcc39c2605cd64e7e6b9c1fcb",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 163628,
+     "triangles": 8190,
+     "z": [
+      -0.050002,
+      21.737499
+     ],
+     "images": [
+      "NA_QuadMorgan_4x3_BaseColor.png",
+      "NA_QuadMorgan_4x3_Emissive.png",
+      "NA_QuadMorgan_4x3_Normal.png"
+     ],
+     "uv_sha": "dc8b2262fc901a6c23e88b32e2eb8d85fd2a85c6b2e070d72a13c235c3faf3d9",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMorgan_4x3_LOD1.fbx": {
+     "sha": "0ebf433b66e7c3d52741c9bbb8443ab593cb0e4fdd810d0d3b3075ca191afe8e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 149148,
+     "triangles": 6642,
+     "z": [
+      -0.050002,
+      21.737499
+     ],
+     "images": [
+      "NA_QuadMorgan_4x3_BaseColor.png",
+      "NA_QuadMorgan_4x3_Emissive.png",
+      "NA_QuadMorgan_4x3_Normal.png"
+     ],
+     "uv_sha": "b630abe9b0413b4bff0985b4ec7b13a22f3665e128ba7f9ce15964e5a953a99a",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMorgan_4x3_LOD2.fbx": {
+     "sha": "88ed6a0e76d602595f862db0bc79f935296b70a650c17440eaf246ad96e5830e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27548,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      21.737499
+     ],
+     "images": [
+      "NA_QuadMorgan_4x3_LOD2_BaseColor.png",
+      "NA_QuadMorgan_4x3_LOD2_Emissive.png",
+      "NA_QuadMorgan_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "02c215d6b6166899b41be11641c5c2aec1b35891939fbff7aade81021be88e89",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "6485622df1c0b49f6979c4b046bfe389757d197136a92416f0223a9e4ccd04a3",
+   "section_check": true
+  },
+  "Penn/QuadMorris": {
+   "asset": "Penn/QuadMorris",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadMorris_4x4",
+   "ref": {
+    "NA_QuadMorris_4x4.fbx": {
+     "sha": "3301ffed2f7879c37e07427ff0db7caa29ae37f9f24bdbdb8b9bb4a06cff729e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 207740,
+     "triangles": 11038,
+     "z": [
+      -0.050003,
+      24.5875
+     ],
+     "images": [
+      "NA_QuadMorris_4x4_BaseColor.png",
+      "NA_QuadMorris_4x4_Emissive.png",
+      "NA_QuadMorris_4x4_Normal.png"
+     ],
+     "uv_sha": "bebd352e59db7dc87f430ef79bf29f25c28141b62c4ef553910123d840c4b9da",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMorris_4x4_LOD1.fbx": {
+     "sha": "74186daa94e7a30c8efa1112344cd5a46282f8f5b184b1014fb7f3cd4b0ddbfb",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 188204,
+     "triangles": 8878,
+     "z": [
+      -0.050003,
+      24.5875
+     ],
+     "images": [
+      "NA_QuadMorris_4x4_BaseColor.png",
+      "NA_QuadMorris_4x4_Emissive.png",
+      "NA_QuadMorris_4x4_Normal.png"
+     ],
+     "uv_sha": "56ff6823071610e33743922f4b34b02502c0bfebe742453594eea2dce5461e9d",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMorris_4x4_LOD2.fbx": {
+     "sha": "2fae49ef33d754e602f09b8865b468a45809fad62fd4fa0c8845adf6c043b0cc",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29068,
+     "triangles": 366,
+     "z": [
+      -0.050003,
+      24.5875
+     ],
+     "images": [
+      "NA_QuadMorris_4x4_LOD2_BaseColor.png",
+      "NA_QuadMorris_4x4_LOD2_Emissive.png",
+      "NA_QuadMorris_4x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "4c8c215d1c13ba4f60c6e19ca54c30ed12d1ba1961b7e91843781a6bdcfc8d5d",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "cd147149ab589981a5ea23404b63278b16b517eca851d16700ab1df5c7348037",
+   "section_check": true
+  },
+  "Penn/QuadNewYorkAlumni": {
+   "asset": "Penn/QuadNewYorkAlumni",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadNewYorkAlumni_3x3",
+   "ref": {
+    "NA_QuadNewYorkAlumni_3x3.fbx": {
+     "sha": "ebd2790c68d0b1abdd683fbb6fd4913d25f1964dfb3bbc27fb5ca30454606f45",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 141164,
+     "triangles": 6854,
+     "z": [
+      -0.050002,
+      22.074999
+     ],
+     "images": [
+      "NA_QuadNewYorkAlumni_3x3_BaseColor.png",
+      "NA_QuadNewYorkAlumni_3x3_Emissive.png",
+      "NA_QuadNewYorkAlumni_3x3_Normal.png"
+     ],
+     "uv_sha": "433d4ccf1e4442a1ea84e25ebda3194eec5025896b3779a20587042cbd5afbf2",
+     "uv_half_zero": 0
+    },
+    "NA_QuadNewYorkAlumni_3x3_LOD1.fbx": {
+     "sha": "d313955925789d9d915609a4ff035b2dba3f76a6d965a75da8765057d7d3ca39",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 129804,
+     "triangles": 5594,
+     "z": [
+      -0.050002,
+      22.074999
+     ],
+     "images": [
+      "NA_QuadNewYorkAlumni_3x3_BaseColor.png",
+      "NA_QuadNewYorkAlumni_3x3_Emissive.png",
+      "NA_QuadNewYorkAlumni_3x3_Normal.png"
+     ],
+     "uv_sha": "e163f92935c88cce53eeabadd6eb8a81b97bf64a34f3f1e8e1b2f6f098115143",
+     "uv_half_zero": 0
+    },
+    "NA_QuadNewYorkAlumni_3x3_LOD2.fbx": {
+     "sha": "136346a053a29c8744cd91bc1eb0edf7c255f6c974d8a2fb7d622a4ed42ec0bb",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27180,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      22.075001
+     ],
+     "images": [
+      "NA_QuadNewYorkAlumni_3x3_LOD2_BaseColor.png",
+      "NA_QuadNewYorkAlumni_3x3_LOD2_Emissive.png",
+      "NA_QuadNewYorkAlumni_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "0a6d7d9dc32f517b48dc7c4d71ef100bab0fe62e5fbfa2210417d2d00a203df6",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "e999472abb0d66ed82a4008f242ba79eb668a4fb9ad1e17642672c7406a29477",
+   "section_check": true
+  },
+  "Penn/QuadRodney": {
+   "asset": "Penn/QuadRodney",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadRodney_4x3",
+   "ref": {
+    "NA_QuadRodney_4x3.fbx": {
+     "sha": "58644db4824e459051975baec1d6a0fd5e6412d60410837f416676f6749fb6a2",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 172700,
+     "triangles": 8846,
+     "z": [
+      -0.050002,
+      23.3125
+     ],
+     "images": [
+      "NA_QuadRodney_4x3_BaseColor.png",
+      "NA_QuadRodney_4x3_Emissive.png",
+      "NA_QuadRodney_4x3_Normal.png"
+     ],
+     "uv_sha": "37e800ed6061f08d0f50ef4da0ba8eabe8dd5b3b7f7527d3389d00d2497c451d",
+     "uv_half_zero": 0
+    },
+    "NA_QuadRodney_4x3_LOD1.fbx": {
+     "sha": "2262586e0a3b57416339cca23e202a1a77e2e6c99d46584820db6404e8f3f545",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 157212,
+     "triangles": 7154,
+     "z": [
+      -0.050002,
+      23.3125
+     ],
+     "images": [
+      "NA_QuadRodney_4x3_BaseColor.png",
+      "NA_QuadRodney_4x3_Emissive.png",
+      "NA_QuadRodney_4x3_Normal.png"
+     ],
+     "uv_sha": "4787410304588d04ae73ff960e2de7d5a9b05ccbb39ef524531de319f3d722bf",
+     "uv_half_zero": 0
+    },
+    "NA_QuadRodney_4x3_LOD2.fbx": {
+     "sha": "be1f07e78cd25d856c4a0ee4e7aa15854d2c2ba7886b0a378c0473f4f28afc18",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27580,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      23.3125
+     ],
+     "images": [
+      "NA_QuadRodney_4x3_LOD2_BaseColor.png",
+      "NA_QuadRodney_4x3_LOD2_Emissive.png",
+      "NA_QuadRodney_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "0829fd561d15115ceba8480829dbbe6155ae8be49703cfc7a6c177985bf839b6",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "c59cec291ba8d4c86e1ebe79e2575b2858f68dab1428b34a82884d4557930abe",
+   "section_check": true
+  },
+  "Penn/QuadSmith": {
+   "asset": "Penn/QuadSmith",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadSmith_3x3",
+   "ref": {
+    "NA_QuadSmith_3x3.fbx": {
+     "sha": "c12c3e1460b609f4cf6def736c5b51ced2183de2e2643d343261cd932f080075",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 140540,
+     "triangles": 6936,
+     "z": [
+      -0.050002,
+      23.1625
+     ],
+     "images": [
+      "NA_QuadSmith_3x3_BaseColor.png",
+      "NA_QuadSmith_3x3_Emissive.png",
+      "NA_QuadSmith_3x3_Normal.png"
+     ],
+     "uv_sha": "39a99d21733e0d3a5a59a6630278356112edb888223ce969e248fe49bb34403d",
+     "uv_half_zero": 0
+    },
+    "NA_QuadSmith_3x3_LOD1.fbx": {
+     "sha": "e4cf59b9b8dc3485f1c411f32d67ad7923d925115f05b4e49e28ff08287a7cb7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 129228,
+     "triangles": 5658,
+     "z": [
+      -0.050002,
+      23.1625
+     ],
+     "images": [
+      "NA_QuadSmith_3x3_BaseColor.png",
+      "NA_QuadSmith_3x3_Emissive.png",
+      "NA_QuadSmith_3x3_Normal.png"
+     ],
+     "uv_sha": "e093cb010d0fa3482d21d4cd24221387fdcb10b0344db09229c5eb53d378aaac",
+     "uv_half_zero": 0
+    },
+    "NA_QuadSmith_3x3_LOD2.fbx": {
+     "sha": "bdf085b5511fca54c2e8a9b9a22b6312b501e09a8bdbd9bbd76b91c4eb1a43c5",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27036,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.1625
+     ],
+     "images": [
+      "NA_QuadSmith_3x3_LOD2_BaseColor.png",
+      "NA_QuadSmith_3x3_LOD2_Emissive.png",
+      "NA_QuadSmith_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "0759c1ec3ac10bef5be0dfe101bf0e6b51d65abda4d9457b6bb2404ff6552346",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "5e24d91cee40db0d124a13aa9fde7a6379404e6e51d156ef0cc5036e87f31d82",
+   "section_check": true
+  },
+  "Penn/QuadSpeakman": {
+   "asset": "Penn/QuadSpeakman",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadSpeakman_7x3",
+   "ref": {
+    "NA_QuadSpeakman_7x3.fbx": {
+     "sha": "f06f0d17d4be927fe0a0736491263e0bc9fce89a5000607d3b52000d5cc035af",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 263292,
+     "triangles": 14566,
+     "z": [
+      -0.050002,
+      23.762499
+     ],
+     "images": [
+      "NA_QuadSpeakman_7x3_BaseColor.png",
+      "NA_QuadSpeakman_7x3_Emissive.png",
+      "NA_QuadSpeakman_7x3_Normal.png"
+     ],
+     "uv_sha": "c8db3e476226193d5f8a746668084b9ac3950078f7f5fbe253a29f126e736c06",
+     "uv_half_zero": 0
+    },
+    "NA_QuadSpeakman_7x3_LOD1.fbx": {
+     "sha": "d703df24f7bbc2482e1c4711989f99d4fcf4342e9f4013b849c3afe114609691",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 236332,
+     "triangles": 11650,
+     "z": [
+      -0.050002,
+      23.762499
+     ],
+     "images": [
+      "NA_QuadSpeakman_7x3_BaseColor.png",
+      "NA_QuadSpeakman_7x3_Emissive.png",
+      "NA_QuadSpeakman_7x3_Normal.png"
+     ],
+     "uv_sha": "d5119ef4e570ae2558fb8779f3ba58e06ec4da1532d61d5ccabfacec8a76c8b2",
+     "uv_half_zero": 0
+    },
+    "NA_QuadSpeakman_7x3_LOD2.fbx": {
+     "sha": "c43caaedff4bfb7f6ad2c28e7aa94e7b7e437b73af02cbbeac3778120adbd8c5",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 31116,
+     "triangles": 446,
+     "z": [
+      -0.050002,
+      23.762501
+     ],
+     "images": [
+      "NA_QuadSpeakman_7x3_LOD2_BaseColor.png",
+      "NA_QuadSpeakman_7x3_LOD2_Emissive.png",
+      "NA_QuadSpeakman_7x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "8751e922443fdc1adf0523861d3862799ead18c096b8785a8281a3bcd4d9c692",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "30590d621727e34d638efd9fc4a7da9c5c3fa3a34467f5cc1ed1b890780a6114",
+   "section_check": true
+  },
+  "Penn/QuadWard": {
+   "asset": "Penn/QuadWard",
+   "stage": "20261227-quad-corner-and-arcade",
+   "base": "NA_QuadWardTrial_4x4",
+   "ref": {
+    "NA_QuadWardTrial_4x4.fbx": {
+     "sha": "fed0c68c3287d4d5d0289e5ca5003265e266acb8e30eee2b127d391bd663fdef",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 489116,
+     "triangles": 9712,
+     "z": [
+      -0.050006,
+      25.9
+     ],
+     "images": [
+      "NA_QuadWardTrial_4x4_BaseColor.png",
+      "NA_QuadWardTrial_4x4_Emissive.png",
+      "NA_QuadWardTrial_4x4_Normal.png"
+     ],
+     "uv_sha": "f615d6aff0735cf9287102a70e5eb5ce03211413a098186294ec941181c4b008",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWardTrial_4x4_LOD1.fbx": {
+     "sha": "e4e6d843bf25deb8798240322e1c232c134e3c63a9ab5fdab7d2f05e4126ff2f",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 405724,
+     "triangles": 7786,
+     "z": [
+      -0.050006,
+      25.9
+     ],
+     "images": [
+      "NA_QuadWardTrial_4x4_BaseColor.png",
+      "NA_QuadWardTrial_4x4_Emissive.png",
+      "NA_QuadWardTrial_4x4_Normal.png"
+     ],
+     "uv_sha": "fcc8e424702a1dcff40b0873103b2e0eccb2380f5e176ac428d2480433c6ee64",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWardTrial_4x4_LOD2.fbx": {
+     "sha": "4c408f2b350c0ecc4a369ba545afa1a80cfb5cae6b43a6c946608fad6bd192e3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 32892,
+     "triangles": 350,
+     "z": [
+      -0.050003,
+      25.9
+     ],
+     "images": [
+      "NA_QuadWardTrial_4x4_LOD2_BaseColor.png",
+      "NA_QuadWardTrial_4x4_LOD2_Emissive.png",
+      "NA_QuadWardTrial_4x4_LOD2_Normal.png"
+     ],
+     "uv_sha": "5ba5441b231731af1fe31f1e781782a7e03a2c1a8fa9ed2669fa531e6dcb7688",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "36bbad1957dcd44737a3cb8e4517d82a31bd44ed3d2c0dbda3a8a0c1ec8667d8",
+   "section_check": true
+  },
+  "Penn/QuadWilson": {
+   "asset": "Penn/QuadWilson",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadWilson_3x3",
+   "ref": {
+    "NA_QuadWilson_3x3.fbx": {
+     "sha": "ff2def81a15c43bc4f9da222280547c7f1b9c84b0b7b25eacc31ac7104b60aae",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 150556,
+     "triangles": 7510,
+     "z": [
+      -0.050002,
+      22.7125
+     ],
+     "images": [
+      "NA_QuadWilson_3x3_BaseColor.png",
+      "NA_QuadWilson_3x3_Emissive.png",
+      "NA_QuadWilson_3x3_Normal.png"
+     ],
+     "uv_sha": "b0079acd576aeda8a21abfad9c69ba6b64b2b12fce595a49113aa88727774567",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWilson_3x3_LOD1.fbx": {
+     "sha": "37a9fcae595a40e53d16489e15f6e9124196c0db833441808ea234bb95e58268",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 137756,
+     "triangles": 6106,
+     "z": [
+      -0.050002,
+      22.7125
+     ],
+     "images": [
+      "NA_QuadWilson_3x3_BaseColor.png",
+      "NA_QuadWilson_3x3_Emissive.png",
+      "NA_QuadWilson_3x3_Normal.png"
+     ],
+     "uv_sha": "82f4f76c1e6d229761f44c6fd7ab90741914efa77187ed08dd7eea519392798e",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWilson_3x3_LOD2.fbx": {
+     "sha": "02b4928e2907b62052563ecac766ee662b2707425e4f32c79d9d4aa6562a3255",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 27052,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      22.7125
+     ],
+     "images": [
+      "NA_QuadWilson_3x3_LOD2_BaseColor.png",
+      "NA_QuadWilson_3x3_LOD2_Emissive.png",
+      "NA_QuadWilson_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "37cfe58d9ba350c79f31fcfbe526211df933fba2bfe70e4abc247298306d6526",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "d82a76ba4a269fa20f912fbf63d979d24153b709e8f400253131c02dd3de7bcb",
+   "section_check": true
+  },
+  "Penn/SteinbergDietrich": {
+   "asset": "Penn/SteinbergDietrich",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_SteinbergDietrich_16x10",
+   "ref": {
+    "NA_SteinbergDietrich_16x10.fbx": {
+     "sha": "c44d0f2b4ef6ae3d8ba443d01088d921008401f099ac2bffe18cc7b7823ae7c2",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 426812,
+     "triangles": 24036,
+     "z": [
+      -0.050003,
+      22.000002
+     ],
+     "images": [
+      "NA_SteinbergDietrich_16x10_BaseColor.png",
+      "NA_SteinbergDietrich_16x10_Emissive.png",
+      "NA_SteinbergDietrich_16x10_Normal.png"
+     ],
+     "uv_sha": "a442e6fc2a2d6a7c90db7fe4c77e4329c5af8be2cd99279d21c7e2baec3aad92",
+     "uv_half_zero": 0
+    },
+    "NA_SteinbergDietrich_16x10_LOD1.fbx": {
+     "sha": "79203867ad21031ba5533cd756e75b400a8b77b184db2f950c0f18aa0b1e8212",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 313244,
+     "triangles": 14028,
+     "z": [
+      -0.050003,
+      22.000002
+     ],
+     "images": [
+      "NA_SteinbergDietrich_16x10_BaseColor.png",
+      "NA_SteinbergDietrich_16x10_Emissive.png",
+      "NA_SteinbergDietrich_16x10_Normal.png"
+     ],
+     "uv_sha": "08ca113252bd2fb8988612b00680af597da467d521df2d950e14b11639982bec",
+     "uv_half_zero": 0
+    },
+    "NA_SteinbergDietrich_16x10_LOD2.fbx": {
+     "sha": "6ac193dd5b044c7366dafe2f46a25e145e7602420d8c89743f7ee6242644da9c",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 51244,
+     "triangles": 500,
+     "z": [
+      -0.050016,
+      22.00001
+     ],
+     "images": [
+      "NA_SteinbergDietrich_16x10_LOD2_BaseColor.png",
+      "NA_SteinbergDietrich_16x10_LOD2_Emissive.png",
+      "NA_SteinbergDietrich_16x10_LOD2_Normal.png"
+     ],
+     "uv_sha": "1219de8c651b0c8e9e7b644d14e16dd59092a560cab5418b0ecd09ad5c8c5195",
+     "uv_half_zero": 0
+    }
+   }
+  },
+  "Penn/WistarInstitute": {
+   "asset": "Penn/WistarInstitute",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_WistarInstituteSiteFitTrial_16x10",
+   "ref": {
+    "NA_WistarInstituteSiteFitTrial_16x10.fbx": {
+     "sha": "da3dd28bb2aba0f951009aa2ef90b90adab8f64ee0eb0788869f704423869978",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 52796,
+     "triangles": 642,
+     "z": [
+      -1.150017,
+      40.299999
+     ],
+     "images": [
+      "NA_WistarInstituteSiteFitTrial_16x10_BaseColor.png",
+      "NA_WistarInstituteSiteFitTrial_16x10_Emissive.png",
+      "NA_WistarInstituteSiteFitTrial_16x10_Normal.png"
+     ],
+     "uv_sha": "4d2b21d626aaca2ab8765e21b8ee75f4ec80a4db256a42b143ebd407e53c41f1",
+     "uv_half_zero": 0
+    },
+    "NA_WistarInstituteSiteFitTrial_16x10_LOD1.fbx": {
+     "sha": "9dcd3ab2883559ea3010a3e2056d4e4367b2c9c88d5eb9a73371eee3a9cb58c9",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 49884,
+     "triangles": 510,
+     "z": [
+      -1.150017,
+      40.299999
+     ],
+     "images": [
+      "NA_WistarInstituteSiteFitTrial_16x10_BaseColor.png",
+      "NA_WistarInstituteSiteFitTrial_16x10_Emissive.png",
+      "NA_WistarInstituteSiteFitTrial_16x10_Normal.png"
+     ],
+     "uv_sha": "0abe5db54b16e036638a8864bc8e6b69c822be85cfd0ae3b8729f5eed4be5e5e",
+     "uv_half_zero": 0
+    },
+    "NA_WistarInstituteSiteFitTrial_16x10_LOD2.fbx": {
+     "sha": "d5ca83992c0bdbda7280d2c44edab05cb4da9e38ce538d66dbfdddf498f4689e",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 48588,
+     "triangles": 486,
+     "z": [
+      -1.150017,
+      40.299999
+     ],
+     "images": [
+      "NA_WistarInstituteSiteFitTrial_16x10_LOD2_BaseColor.png",
+      "NA_WistarInstituteSiteFitTrial_16x10_LOD2_Emissive.png",
+      "NA_WistarInstituteSiteFitTrial_16x10_LOD2_Normal.png"
+     ],
+     "uv_sha": "3b2169391c3381f2d39418962125319d62d8b73a4b2d4d011291d34335f1dad8",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "055f65cec90151fa83c257c24864c4b31e8ae3c11d2b34428622e5de9be6da2e"
+  }
+ },
+ "pending": {
+  "Penn/ClaudiaCohenHall": {
+   "asset": "Penn/ClaudiaCohenHall",
+   "stage": "20261227-penn-irvine-and-quad",
+   "base": "NA_ClaudiaCohenHall_7x5",
+   "ref": {
+    "NA_ClaudiaCohenHall_7x5.fbx": {
+     "sha": "e6c203c0da23f500fd8db07ee8249574ac3aa83f74652d9362cc8355a05908f7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 535692,
+     "triangles": 18020,
+     "z": [
+      -0.000002,
+      23.000004
+     ],
+     "images": [
+      "NA_ClaudiaCohenHall_7x5_BaseColor.png",
+      "NA_ClaudiaCohenHall_7x5_Emissive.png",
+      "NA_ClaudiaCohenHall_7x5_Normal.png"
+     ],
+     "uv_sha": "b20fa33f102a68acb7ca24b55f136d07b1484f211b3428ac87d03d7b44adbee8",
+     "uv_half_zero": 0
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD1.fbx": {
+     "sha": "b9180f15e1ab812a37eb138f7011232434330e8172d7ed1590f4e270bcc83d1d",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 334876,
+     "triangles": 11404,
+     "z": [
+      -0.000002,
+      23.000004
+     ],
+     "images": [
+      "NA_ClaudiaCohenHall_7x5_BaseColor.png",
+      "NA_ClaudiaCohenHall_7x5_Emissive.png",
+      "NA_ClaudiaCohenHall_7x5_Normal.png"
+     ],
+     "uv_sha": "88a4cb1917f57c015ee72a4ef2a425419acf518321b3d1238d28ae7c27d1b140",
+     "uv_half_zero": 0
+    },
+    "NA_ClaudiaCohenHall_7x5_LOD2.fbx": {
+     "sha": "0c1fef1517fe80c67d3edec4945284e2f0766384ed9243273d45dbe9fe5385f9",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 37420,
+     "triangles": 496,
+     "z": [
+      -0.000002,
+      23.000002
+     ],
+     "images": [
+      "NA_ClaudiaCohenHall_7x5_LOD2_BaseColor.png",
+      "NA_ClaudiaCohenHall_7x5_LOD2_Emissive.png",
+      "NA_ClaudiaCohenHall_7x5_LOD2_Normal.png"
+     ],
+     "uv_sha": "7f731723d9447aa397b9703ebe99660f0eebdc6535da900de8ebeb175fcfaa23",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "3f90529ef2df6692806175d198db0491ed788c0904a991b71116ac87f1775e8b"
+  },
+  "Penn/QuadAshhurst": {
+   "asset": "Penn/QuadAshhurst",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadAshhurst_3x3",
+   "ref": {
+    "NA_QuadAshhurst_3x3.fbx": {
+     "sha": "1fe9ad687d261444b207d23f4dd3e23484dcc2e64a9cf1d01c607cd95bb6246a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 301132,
+     "triangles": 7534,
+     "z": [
+      -0.050003,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadAshhurst_3x3_BaseColor.png",
+      "NA_QuadAshhurst_3x3_Emissive.png",
+      "NA_QuadAshhurst_3x3_Normal.png"
+     ],
+     "uv_sha": "44a36a3f6a61c8fbacbed60362f166118452a2b25af6df5673af8e4f5632f843",
+     "uv_half_zero": 0
+    },
+    "NA_QuadAshhurst_3x3_LOD1.fbx": {
+     "sha": "4bc1a808b3b15178c1cf5d454ea2a52c9c433aa82bb87e4d7ec6c950fd5f3806",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 268412,
+     "triangles": 6130,
+     "z": [
+      -0.050003,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadAshhurst_3x3_BaseColor.png",
+      "NA_QuadAshhurst_3x3_Emissive.png",
+      "NA_QuadAshhurst_3x3_Normal.png"
+     ],
+     "uv_sha": "e5e6a4755fdc61a3f8f03682e02b6d051c5e9277319b9b74650a29a91beb5677",
+     "uv_half_zero": 0
+    },
+    "NA_QuadAshhurst_3x3_LOD2.fbx": {
+     "sha": "cfc1261b5ee9fb5399db874081f76119a3076d000b89dd8aaa838b4e1bd2be61",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 30396,
+     "triangles": 306,
+     "z": [
+      -0.050002,
+      22.5625
+     ],
+     "images": [
+      "NA_QuadAshhurst_3x3_LOD2_BaseColor.png",
+      "NA_QuadAshhurst_3x3_LOD2_Emissive.png",
+      "NA_QuadAshhurst_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "0c143914d2d97813a668b5b60a65810cbc78927b71cd9bf9ff6323396423b6b1",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "cf28e6cb4245fdf6a47210568d47447ef8c2811b56dd344198cb30c275650bd6",
+   "section_check": true
+  },
+  "Penn/QuadBaird": {
+   "asset": "Penn/QuadBaird",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadBaird_3x3",
+   "ref": {
+    "NA_QuadBaird_3x3.fbx": {
+     "sha": "0c5b84ada8609aaff5ceba5f5cbfecbc0a5724e3d6c989ed0a5eff5b43577b9b",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 268796,
+     "triangles": 6936,
+     "z": [
+      -0.050003,
+      23.35
+     ],
+     "images": [
+      "NA_QuadBaird_3x3_BaseColor.png",
+      "NA_QuadBaird_3x3_Emissive.png",
+      "NA_QuadBaird_3x3_Normal.png"
+     ],
+     "uv_sha": "1eecfc65a52832729c596d11ffa003dad7fd292b023194b2c58c93832bf457c3",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaird_3x3_LOD1.fbx": {
+     "sha": "330eb30f4028f7722a5c7d912cec30d37332cd7c4eba477c551519465b15a7ca",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 231052,
+     "triangles": 5658,
+     "z": [
+      -0.050003,
+      23.35
+     ],
+     "images": [
+      "NA_QuadBaird_3x3_BaseColor.png",
+      "NA_QuadBaird_3x3_Emissive.png",
+      "NA_QuadBaird_3x3_Normal.png"
+     ],
+     "uv_sha": "cd81f21233cfce0d445a3d0ba0cacf83125b56a4ab14de968a5a39da64ad1843",
+     "uv_half_zero": 0
+    },
+    "NA_QuadBaird_3x3_LOD2.fbx": {
+     "sha": "c16d4e3cebbe3add5e7de226553117b9685a57fdd3315e51b0a613a77744e1dd",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29868,
+     "triangles": 286,
+     "z": [
+      -0.050002,
+      23.35
+     ],
+     "images": [
+      "NA_QuadBaird_3x3_LOD2_BaseColor.png",
+      "NA_QuadBaird_3x3_LOD2_Emissive.png",
+      "NA_QuadBaird_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "ef5544dbf01679985e33a6fa6cc41e644cce2d773d171bd88715e8ae8bd54089",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "ff3c173c3ae7beba80c18b7497eb14fd971a3b0e014dcc41149ba21e7210a5f3",
+   "section_check": true
+  },
+  "Penn/QuadMemorialTower": {
+   "asset": "Penn/QuadMemorialTower",
+   "stage": "20261227-quad-corner-and-arcade",
+   "base": "NA_QuadMemorialTowerTrial_3x3",
+   "ref": {
+    "NA_QuadMemorialTowerTrial_3x3.fbx": {
+     "sha": "20e84ea01d1353bb91d5145d2baddc5e5aedf075d7871b325d12d9f1730ca49a",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 538140,
+     "triangles": 12985,
+     "z": [
+      -0.050005,
+      41.34
+     ],
+     "images": [
+      "NA_QuadMemorialTowerTrial_3x3_BaseColor.png",
+      "NA_QuadMemorialTowerTrial_3x3_Emissive.png",
+      "NA_QuadMemorialTowerTrial_3x3_Normal.png"
+     ],
+     "uv_sha": "d5f6a871572b1575dfcf185e0e9f9e19caed348ec5e0da63bf349131404a6e9a",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": {
+     "sha": "c95462248348066c4a0ba629cc634c340fd5f443e0845832adcfec398a51c4d7",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 496620,
+     "triangles": 11017,
+     "z": [
+      -0.050005,
+      41.34
+     ],
+     "images": [
+      "NA_QuadMemorialTowerTrial_3x3_BaseColor.png",
+      "NA_QuadMemorialTowerTrial_3x3_Emissive.png",
+      "NA_QuadMemorialTowerTrial_3x3_Normal.png"
+     ],
+     "uv_sha": "6e97b0a6e127a1de78f663e983908699e0d5c8dc716ad7cb8304e53d86e2e38e",
+     "uv_half_zero": 0
+    },
+    "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": {
+     "sha": "b23e088150a2ff01aabbf9baf39bf73df542b78d757774bed319f81c14c4bae0",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 33868,
+     "triangles": 500,
+     "z": [
+      -0.050002,
+      41.34
+     ],
+     "images": [
+      "NA_QuadMemorialTowerTrial_3x3_LOD2_BaseColor.png",
+      "NA_QuadMemorialTowerTrial_3x3_LOD2_Emissive.png",
+      "NA_QuadMemorialTowerTrial_3x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "168040ece7fd0f7cb6da188a0cff1d70cdd671fd985387bb755c7d273dc62a0e",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "672cff6f4a547bdfa91547976b2352c3865688844f3e62009069c3e52731c433",
+   "section_check": true
+  },
+  "Penn/QuadWarwick": {
+   "asset": "Penn/QuadWarwick",
+   "stage": "20261227-quad-windows-and-stairs",
+   "base": "NA_QuadWarwick_4x3",
+   "ref": {
+    "NA_QuadWarwick_4x3.fbx": {
+     "sha": "b2e3700551ab81e6dde286b114523b8354c4a8314409b58a02912a70f98a1114",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 448108,
+     "triangles": 9808,
+     "z": [
+      -0.050005,
+      22.449999
+     ],
+     "images": [
+      "NA_QuadWarwick_4x3_BaseColor.png",
+      "NA_QuadWarwick_4x3_Emissive.png",
+      "NA_QuadWarwick_4x3_Normal.png"
+     ],
+     "uv_sha": "a469df23ac66b34b420198ecacdb16afa1aec0692365dae254083f526436a494",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWarwick_4x3_LOD1.fbx": {
+     "sha": "e29f553519ddab2fc2b59211da450462cef59fca5d069c9b3d6703ef0bbfa887",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 386700,
+     "triangles": 7918,
+     "z": [
+      -0.050005,
+      22.449999
+     ],
+     "images": [
+      "NA_QuadWarwick_4x3_BaseColor.png",
+      "NA_QuadWarwick_4x3_Emissive.png",
+      "NA_QuadWarwick_4x3_Normal.png"
+     ],
+     "uv_sha": "f29b3cf12f7a187f4347e58b0a55e1108d76d930c686b67e3b2bcc1fc1313786",
+     "uv_half_zero": 0
+    },
+    "NA_QuadWarwick_4x3_LOD2.fbx": {
+     "sha": "b7760fae65289cc9f7479ef0741e10e8edf0b4001560ce1a19dd196b72f6f3e3",
+     "version": 7400,
+     "units_cm": 1,
+     "bytes": 29116,
+     "triangles": 366,
+     "z": [
+      -0.050002,
+      22.450001
+     ],
+     "images": [
+      "NA_QuadWarwick_4x3_LOD2_BaseColor.png",
+      "NA_QuadWarwick_4x3_LOD2_Emissive.png",
+      "NA_QuadWarwick_4x3_LOD2_Normal.png"
+     ],
+     "uv_sha": "ef690b6ffa44ad93647b474ce23718e18cf631c18b722b9c218ae89d1684870b",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "f67784c2c463f5a962a79baea4cf0d344e9400650ce797aa8506d4dea68d9226",
+   "section_check": true
+  },
+  "Penn/VanPeltLibrary": {
+   "asset": "Penn/VanPeltLibrary",
+   "stage": "20261227-penn-window-precision",
+   "base": "NA_VanPeltLibrary_18x6",
+   "ref": {
+    "NA_VanPeltLibrary_18x6.fbx": {
+     "sha": "faa6a0dc35d2dc358ebcf0161d0e19f6a9a71b06e88c385c787b3729c64a6b25",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1994572,
+     "triangles": 97848,
+     "z": [
+      -0.050002,
+      28.400003
+     ],
+     "images": [
+      "NA_VanPeltLibrary_18x6_BaseColor.png",
+      "NA_VanPeltLibrary_18x6_Emissive.png",
+      "NA_VanPeltLibrary_18x6_Normal.png"
+     ],
+     "uv_sha": "ee7ba709793de97a442ee93c3ba2f05cfd462c4b21dd4864c166656535f924d6",
+     "uv_half_zero": 0
+    },
+    "NA_VanPeltLibrary_18x6_LOD1.fbx": {
+     "sha": "4eaab05a511d4d44d2bce2fbe47cf5d14c82ca563e31783000c6fb8ee9ed78ae",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 1412156,
+     "triangles": 63120,
+     "z": [
+      -0.050002,
+      28.400003
+     ],
+     "images": [
+      "NA_VanPeltLibrary_18x6_BaseColor.png",
+      "NA_VanPeltLibrary_18x6_Emissive.png",
+      "NA_VanPeltLibrary_18x6_Normal.png"
+     ],
+     "uv_sha": "b99129413ffd882bbdec6762bec71ee948db6788df9128fd378688c577c2a868",
+     "uv_half_zero": 0
+    },
+    "NA_VanPeltLibrary_18x6_LOD2.fbx": {
+     "sha": "98b656901d6fa8432a3da00562ea41ccffbb2cc17b3d4f19b3c499a15bbf8ab4",
+     "version": 7400,
+     "units_cm": 100,
+     "bytes": 41084,
+     "triangles": 464,
+     "z": [
+      -0.050004,
+      28.400002
+     ],
+     "images": [
+      "NA_VanPeltLibrary_18x6_LOD2_BaseColor.png",
+      "NA_VanPeltLibrary_18x6_LOD2_Emissive.png",
+      "NA_VanPeltLibrary_18x6_LOD2_Normal.png"
+     ],
+     "uv_sha": "f141296d2846e2abd0fc81d6e20e1bb095cd860b25f2ff29864550d158ced7fe",
+     "uv_half_zero": 0
+    }
+   },
+   "alpha": "68efb15a9b9e66afad1eb9c0cfeb3fb583536b1c754bcca681732e6644e2a8de"
+  }
+ },
+ "sha256": "dcf3913a500a25e5f328a1ed56e5c8dfaa8639c22d057070121d55a3443d9d44"
+}

@@ -1,0 +1,557 @@
+{
+  "blender": "4.3.2",
+  "tier": [
+    {
+      "typed_fbx_sha256": "cfd7f74ebc80debe477257233d8dea8e5f3b3e4bc81d60e1c710b6c0dd6bd9d2",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_IrvineAuditorium_7x7_BaseColor.png",
+        "NA_IrvineAuditorium_7x7_Emissive.png",
+        "NA_IrvineAuditorium_7x7_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(930, 809)": 56,
+        "(1232, 1134)": 14,
+        "(1537, 1465)": 8,
+        "(1799, 1003)": 10658,
+        "(3214, 3697)": 4,
+        "(3216, 3866)": 4
+      },
+      "collapsed_binormal_corners_before": 8058,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_IrvineAuditorium_7x7_Base",
+          "materials": 1,
+          "vertices": 10272,
+          "triangles": 19196,
+          "bounds_m": [
+            [
+              -28.0,
+              -28.0,
+              -0.05
+            ],
+            [
+              28.0,
+              28.0,
+              56.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "7d7118280aac7a834098f4d830ea726f58169cfeb28aff050e9303a673c057df",
+          "split_normal_sha256": "f59085f918171e33dd31594307a233155efbf4e72b4d18db42959a80d0160cca",
+          "degenerate_uv": 10744,
+          "geometry_zero_area": 0,
+          "uv_sha256": "0561b3740861efdcba801ececca15804a37d15f8f19794a59744b167ce4d47d2",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_IrvineAuditorium_7x7_Base",
+          "materials": 1,
+          "vertices": 10272,
+          "triangles": 19196,
+          "bounds_m": [
+            [
+              -28.0,
+              -28.0,
+              -0.05
+            ],
+            [
+              28.0,
+              28.0,
+              56.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "7d7118280aac7a834098f4d830ea726f58169cfeb28aff050e9303a673c057df",
+          "split_normal_sha256": "f59085f918171e33dd31594307a233155efbf4e72b4d18db42959a80d0160cca",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "d47e78b2f6c1eceb36bd42605e70e67e7e37f5cf1b1fcb461f55e479ff0dc238",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_IrvineAuditorium_7x7_Win",
+          "materials": 0,
+          "vertices": 684,
+          "triangles": 518,
+          "bounds_m": [
+            [
+              -25.16,
+              -25.16,
+              1.79999
+            ],
+            [
+              25.16,
+              25.16,
+              32.40001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "f0d6769ca23ca0171ae0948f7c3af8090b9db72d0a8bb2975b7e2abfd8397a49",
+          "split_normal_sha256": "e16595ceae34dbb15ab862ce446b3976c2b791af8825feaddd46f8e730bbcde1",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "0b8f01f0294d038c2decff7b58089bc60bd60677a580f35dc000c8497b0b1d2e",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_IrvineAuditorium_7x7_Win",
+          "materials": 0,
+          "vertices": 684,
+          "triangles": 518,
+          "bounds_m": [
+            [
+              -25.16,
+              -25.16,
+              1.79999
+            ],
+            [
+              25.16,
+              25.16,
+              32.40001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "f0d6769ca23ca0171ae0948f7c3af8090b9db72d0a8bb2975b7e2abfd8397a49",
+          "split_normal_sha256": "e16595ceae34dbb15ab862ce446b3976c2b791af8825feaddd46f8e730bbcde1",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "0b8f01f0294d038c2decff7b58089bc60bd60677a580f35dc000c8497b0b1d2e",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-27,-27": 0.06001,
+        "27,27": 0.0,
+        "-27,27": 0.0,
+        "27,-27": 0.0,
+        "0,0": 56.5,
+        "-14.0,0": 34.4,
+        "14.0,0": 34.4,
+        "0,14.0": 34.4,
+        "0,-14.0": 34.4
+      },
+      "lower_ray_hits": 63,
+      "lower_hits_at_lot_top": 63,
+      "lower_z_range_m": [
+        0.0,
+        0.0
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 3626,
+      "pane_backing_m_range": [
+        0.002021,
+        0.160002
+      ]
+    },
+    {
+      "typed_fbx_sha256": "92711581b7bc4d76a33b2a836f1af32e855b6aa8094da4438570661cc9e0d801",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_IrvineAuditorium_7x7_BaseColor.png",
+        "NA_IrvineAuditorium_7x7_Emissive.png",
+        "NA_IrvineAuditorium_7x7_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(930, 809)": 8,
+        "(1232, 1134)": 14,
+        "(1537, 1465)": 8,
+        "(1799, 1003)": 6878,
+        "(3214, 3697)": 4,
+        "(3216, 3866)": 4
+      },
+      "collapsed_binormal_corners_before": 5046,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD1",
+          "materials": 1,
+          "vertices": 8200,
+          "triangles": 14504,
+          "bounds_m": [
+            [
+              -28.0,
+              -28.0,
+              -0.05001
+            ],
+            [
+              28.0,
+              28.0,
+              56.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "8ac29963ca81687632f35ec5dd535c65b04b0e25961486ccb24fb46ce489119b",
+          "split_normal_sha256": "3a221d810e50bac6d40ae05b34657a179c52a04a7071d4e4ef01c29ff8ec1f71",
+          "degenerate_uv": 6916,
+          "geometry_zero_area": 0,
+          "uv_sha256": "cca011e852efb54ca9e7cbd438ee1e81db0e2c70c7b4c91b64499b01a532d814",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD1",
+          "materials": 1,
+          "vertices": 8200,
+          "triangles": 14504,
+          "bounds_m": [
+            [
+              -28.0,
+              -28.0,
+              -0.05001
+            ],
+            [
+              28.0,
+              28.0,
+              56.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "8ac29963ca81687632f35ec5dd535c65b04b0e25961486ccb24fb46ce489119b",
+          "split_normal_sha256": "3a221d810e50bac6d40ae05b34657a179c52a04a7071d4e4ef01c29ff8ec1f71",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "3ba0c53742a2e4b01c0cd620e43967de073eaec1e8a7f1420fccdab4cf5b5222",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD1_Win",
+          "materials": 0,
+          "vertices": 684,
+          "triangles": 518,
+          "bounds_m": [
+            [
+              -25.16,
+              -25.16,
+              1.79999
+            ],
+            [
+              25.16,
+              25.16,
+              32.40001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "f0d6769ca23ca0171ae0948f7c3af8090b9db72d0a8bb2975b7e2abfd8397a49",
+          "split_normal_sha256": "e16595ceae34dbb15ab862ce446b3976c2b791af8825feaddd46f8e730bbcde1",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "0b8f01f0294d038c2decff7b58089bc60bd60677a580f35dc000c8497b0b1d2e",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD1_Win",
+          "materials": 0,
+          "vertices": 684,
+          "triangles": 518,
+          "bounds_m": [
+            [
+              -25.16,
+              -25.16,
+              1.79999
+            ],
+            [
+              25.16,
+              25.16,
+              32.40001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "f0d6769ca23ca0171ae0948f7c3af8090b9db72d0a8bb2975b7e2abfd8397a49",
+          "split_normal_sha256": "e16595ceae34dbb15ab862ce446b3976c2b791af8825feaddd46f8e730bbcde1",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "0b8f01f0294d038c2decff7b58089bc60bd60677a580f35dc000c8497b0b1d2e",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-27,-27": 0.06001,
+        "27,27": 0.0,
+        "-27,27": -1e-05,
+        "27,-27": 1e-05,
+        "0,0": 56.5,
+        "-14.0,0": 34.39999,
+        "14.0,0": 34.39999,
+        "0,14.0": 34.4,
+        "0,-14.0": 34.40001
+      },
+      "lower_ray_hits": 63,
+      "lower_hits_at_lot_top": 63,
+      "lower_z_range_m": [
+        -1e-05,
+        1e-05
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 3626,
+      "pane_backing_m_range": [
+        0.002022,
+        0.160002
+      ]
+    },
+    {
+      "typed_fbx_sha256": "842d37f75c82a451cb9650d321af6f3b90441c4d570678952a1cc3e839c3ba83",
+      "fbx_version": 7400,
+      "local_pngs": [
+        "NA_IrvineAuditorium_7x7_LOD2_BaseColor.png",
+        "NA_IrvineAuditorium_7x7_LOD2_Emissive.png",
+        "NA_IrvineAuditorium_7x7_LOD2_Normal.png"
+      ],
+      "path_fields_normalized": 9,
+      "repaired_per_source_pixel": {
+        "(1332, 1307)": 14,
+        "(1408, 1390)": 8,
+        "(1473, 1274)": 4
+      },
+      "collapsed_binormal_corners_before": 12,
+      "collapsed_binormal_corners_after": 0,
+      "new_uv_area_texels_squared": 32,
+      "body": {
+        "before": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD2",
+          "materials": 1,
+          "vertices": 676,
+          "triangles": 1040,
+          "bounds_m": [
+            [
+              -28.0,
+              -28.0,
+              -0.05004
+            ],
+            [
+              28.0,
+              28.0,
+              56.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "0380f1ceb1243f9fc47ec45f401229168f3f4ddaf3db3c01f082209b479be8cb",
+          "split_normal_sha256": "08a982f851e414a0e0315bf6ce61c5e4d51a25cdc4d1be7a2969fdb178df1220",
+          "degenerate_uv": 26,
+          "geometry_zero_area": 0,
+          "uv_sha256": "87b68552870ffd5fc25724e6b9a8662f36a356e165fe383fd1126be6508bb9d3",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD2",
+          "materials": 1,
+          "vertices": 676,
+          "triangles": 1040,
+          "bounds_m": [
+            [
+              -28.0,
+              -28.0,
+              -0.05004
+            ],
+            [
+              28.0,
+              28.0,
+              56.5
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "0380f1ceb1243f9fc47ec45f401229168f3f4ddaf3db3c01f082209b479be8cb",
+          "split_normal_sha256": "08a982f851e414a0e0315bf6ce61c5e4d51a25cdc4d1be7a2969fdb178df1220",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "25e60c4d772db7779f171829379793c00077212090e76185bf2b5e5d13171762",
+          "outside_unit_uv": 0
+        }
+      },
+      "windows": {
+        "before": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD2_Win",
+          "materials": 0,
+          "vertices": 684,
+          "triangles": 518,
+          "bounds_m": [
+            [
+              -25.018,
+              -25.018,
+              1.79999
+            ],
+            [
+              25.018,
+              25.01801,
+              32.40001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "a7df7bb8d6e9d0f0de261fb9579925827b813167e27fd1e3faf5d3c92f5a4288",
+          "split_normal_sha256": "0b5e2e7af90f4b817c1b6a6a3bf8ed8e73631b738bd81583ce451afeef87d731",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "e85668b617b6b143884bcddd9755adb9d1376cd4a62f4db5bdd2edb2e7c67cd5",
+          "outside_unit_uv": 0
+        },
+        "after": {
+          "mesh": "NA_IrvineAuditorium_7x7_LOD2_Win",
+          "materials": 0,
+          "vertices": 684,
+          "triangles": 518,
+          "bounds_m": [
+            [
+              -25.018,
+              -25.018,
+              1.79999
+            ],
+            [
+              25.018,
+              25.01801,
+              32.40001
+            ]
+          ],
+          "origin_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "geometry_sha256": "a7df7bb8d6e9d0f0de261fb9579925827b813167e27fd1e3faf5d3c92f5a4288",
+          "split_normal_sha256": "0b5e2e7af90f4b817c1b6a6a3bf8ed8e73631b738bd81583ce451afeef87d731",
+          "degenerate_uv": 0,
+          "geometry_zero_area": 0,
+          "uv_sha256": "e85668b617b6b143884bcddd9755adb9d1376cd4a62f4db5bdd2edb2e7c67cd5",
+          "outside_unit_uv": 0
+        }
+      },
+      "excluded_lot_faces": 12,
+      "sampled_top_z_m": {
+        "-27,-27": 4e-05,
+        "27,27": -3e-05,
+        "-27,27": -4e-05,
+        "27,-27": 4e-05,
+        "0,0": 56.5,
+        "-14.0,0": 34.39998,
+        "14.0,0": 34.39998,
+        "0,14.0": 34.39999,
+        "0,-14.0": 34.40002
+      },
+      "lower_ray_hits": 63,
+      "lower_hits_at_lot_top": 63,
+      "lower_z_range_m": [
+        -3e-05,
+        3e-05
+      ],
+      "misses_within_1m": 0,
+      "pane_backing_samples": 3626,
+      "pane_backing_m_range": [
+        0.002294,
+        0.018011
+      ]
+    }
+  ]
+}

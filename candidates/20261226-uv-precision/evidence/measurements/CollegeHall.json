@@ -1,0 +1,263 @@
+{
+ "files": {
+  "NA_CollegeHall_11x7_Gls.fbx": {
+   "edited": 103,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15724,
+   "after_bytes": 16284,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.1384850274207574e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 16,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 8.089600100902308e-10
+    },
+    "fp16": {
+     "zero": 102,
+     "small": 102,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  },
+  "NA_CollegeHall_11x7_LOD1_Gls.fbx": {
+   "edited": 103,
+   "before": 0,
+   "after": 0,
+   "near_zero_before": 0,
+   "near_zero_after": 0,
+   "before_bytes": 15740,
+   "after_bytes": 16284,
+   "glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 3.1384850274207574e-09
+   },
+   "fp16_glass": {
+    "zero": 0,
+    "small": 0,
+    "intersections": 0,
+    "max_overlap": 0.0,
+    "min_area": 5.960464477539061e-08
+   },
+   "original_glass": {
+    "tris": 112,
+    "actual": {
+     "zero": 0,
+     "small": 16,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 8.089600100902308e-10
+    },
+    "fp16": {
+     "zero": 102,
+     "small": 102,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0
+    }
+   }
+  }
+ },
+ "samples": null,
+ "fbx": {
+  "NA_CollegeHall_11x7_Gls.fbx": {
+   "original": {
+    "sha": "263fa865448cd78cc8ba3c7926eedb01293a8fb1446f402bf44cb6e9a2767432",
+    "bytes": 15724,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_CollegeHall_11x7_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 102,
+    "point": 0,
+    "bounds": [
+     [
+      -4.42,
+      -22.109232,
+      2.900005
+     ],
+     [
+      4.42,
+      -21.690767,
+      3.350005
+     ]
+    ],
+    "pos_sha": "5e1916610ef219bd83b7fe762145ff43945c20ff1acc1205792243105b27df49",
+    "normal_sha": "38397f7821d9f1fa49d5a2534ac47ca33618083793bea8c2a94ffd571ae6125b",
+    "uv_sha": "361c21b94b07d3ba5e6853e915689c24e2b56012ca170faef97cdc603deb4c32"
+   },
+   "after": {
+    "sha": "614d7a987523a5549b2e03cce64ab895312d75b9dde4abc7f60c117d395b227e",
+    "bytes": 16284,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_CollegeHall_11x7_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.42,
+      -22.109232,
+      2.900005
+     ],
+     [
+      4.42,
+      -21.690767,
+      3.350005
+     ]
+    ],
+    "pos_sha": "5e1916610ef219bd83b7fe762145ff43945c20ff1acc1205792243105b27df49",
+    "normal_sha": "38397f7821d9f1fa49d5a2534ac47ca33618083793bea8c2a94ffd571ae6125b",
+    "uv_sha": "a67c1742a33fc0a8df25d48bca9f04fdb6f8ce679bc296fe254a48b95775375d"
+   }
+  },
+  "NA_CollegeHall_11x7_LOD1_Gls.fbx": {
+   "original": {
+    "sha": "9497e7f7a5bc1ffee0bd243b52dadf8475c06dce188dcc236d28060521dce455",
+    "bytes": 15740,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_CollegeHall_11x7_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 102,
+    "point": 0,
+    "bounds": [
+     [
+      -4.42,
+      -22.109232,
+      2.900005
+     ],
+     [
+      4.42,
+      -21.690767,
+      3.350005
+     ]
+    ],
+    "pos_sha": "5e1916610ef219bd83b7fe762145ff43945c20ff1acc1205792243105b27df49",
+    "normal_sha": "38397f7821d9f1fa49d5a2534ac47ca33618083793bea8c2a94ffd571ae6125b",
+    "uv_sha": "361c21b94b07d3ba5e6853e915689c24e2b56012ca170faef97cdc603deb4c32"
+   },
+   "after": {
+    "sha": "aa5a38629e8f182564c5a60296f2d9a766bcf2bdb636431796593116a6043708",
+    "bytes": 16284,
+    "version": 7400,
+    "units_cm": 1.0,
+    "images": [],
+    "objects": [
+     [
+      "NA_CollegeHall_11x7_LOD1_Gls",
+      112,
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      1
+     ]
+    ],
+    "triangles": 112,
+    "zero": 0,
+    "bad_uv": 0,
+    "uv_1e12": 0,
+    "uv_half_zero": 0,
+    "point": 0,
+    "bounds": [
+     [
+      -4.42,
+      -22.109232,
+      2.900005
+     ],
+     [
+      4.42,
+      -21.690767,
+      3.350005
+     ]
+    ],
+    "pos_sha": "5e1916610ef219bd83b7fe762145ff43945c20ff1acc1205792243105b27df49",
+    "normal_sha": "38397f7821d9f1fa49d5a2534ac47ca33618083793bea8c2a94ffd571ae6125b",
+    "uv_sha": "a67c1742a33fc0a8df25d48bca9f04fdb6f8ce679bc296fe254a48b95775375d"
+   }
+  }
+ },
+ "package": {
+  "original": {
+   "zip_bytes": 8756935,
+   "zip_sha256": "fb11c35f44517c79640dc73b410173a27b7bcba665f5890c3fc6f2fd5f496751",
+   "bytes": 9646989
+  },
+  "after": {
+   "zip_bytes": 8757999,
+   "zip_sha256": "4c75474f1ae625547279d0e36bb3c0632b1174dde6ac95f7b5bc1852fb77d8dd",
+   "bytes": 9648093
+  }
+ }
+}

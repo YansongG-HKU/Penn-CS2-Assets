@@ -1,0 +1,429 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 6.1342,
+  "charts": 308,
+  "gutter_px": 5,
+  "occupied_height": 1024,
+  "texels_min": 9,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.557450377171371e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.345341145992286e-06
+  },
+  "texels_min_half": 9,
+  "continuous_gate_faces": [
+   19,
+   20,
+   27,
+   65,
+   66,
+   75,
+   77,
+   88,
+   111,
+   112,
+   115,
+   116
+  ],
+  "gate_texels_actual": [
+   24,
+   10,
+   142,
+   73,
+   30,
+   10,
+   24,
+   59,
+   73,
+   30,
+   45,
+   98
+  ],
+  "gate_texels_half": [
+   25,
+   17,
+   155,
+   69,
+   30,
+   17,
+   25,
+   67,
+   69,
+   30,
+   50,
+   90
+  ],
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.345341145992286e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.557450377171371e-06
+  },
+  "moved": 0,
+  "minimum_texels": 9,
+  "live": 609425
+ },
+ "merlons": 40,
+ "nearest": 9977,
+ "projection": {
+  "cap0": {
+   "samples": 6910,
+   "fallback": 1140,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    1.1e-05
+   ]
+  },
+  "cap1": {
+   "samples": 9982,
+   "fallback": 1529,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    1.2e-05
+   ]
+  },
+  "cap2": {
+   "samples": 6910,
+   "fallback": 1140,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    1.1e-05
+   ]
+  },
+  "chimney0": {
+   "samples": 1410,
+   "fallback": 290,
+   "m_p50_90_99": [
+    0.15,
+    0.167709,
+    0.514362
+   ]
+  },
+  "chimney1": {
+   "samples": 1410,
+   "fallback": 290,
+   "m_p50_90_99": [
+    0.15,
+    0.167709,
+    0.51436
+   ]
+  },
+  "dormer0": {
+   "samples": 2190,
+   "fallback": 96,
+   "m_p50_90_99": [
+    0.081548,
+    0.410003,
+    0.410004
+   ]
+  },
+  "dormer1": {
+   "samples": 2190,
+   "fallback": 96,
+   "m_p50_90_99": [
+    0.081548,
+    0.410003,
+    0.410004
+   ]
+  },
+  "gate": {
+   "samples": 160725,
+   "fallback": 18575,
+   "m_p50_90_99": [
+    3e-06,
+    0.050003,
+    0.250005
+   ]
+  },
+  "lintel": {
+   "samples": 812,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    5e-06,
+    0.363247
+   ]
+  },
+  "onion0": {
+   "samples": 2700,
+   "fallback": 631,
+   "m_p50_90_99": [
+    0.091134,
+    0.4,
+    0.403652
+   ]
+  },
+  "onion1": {
+   "samples": 4559,
+   "fallback": 782,
+   "m_p50_90_99": [
+    0.107088,
+    0.4,
+    0.400418
+   ]
+  },
+  "onion2": {
+   "samples": 2700,
+   "fallback": 646,
+   "m_p50_90_99": [
+    0.09086,
+    0.4,
+    0.403652
+   ]
+  },
+  "paving": {
+   "samples": 17200,
+   "fallback": 982,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    5e-06
+   ]
+  },
+  "roof": {
+   "samples": 24200,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    0.400003,
+    0.400004
+   ]
+  },
+  "row00": {
+   "samples": 3581,
+   "fallback": 1283,
+   "m_p50_90_99": [
+    0.033495,
+    0.799995,
+    0.799997
+   ]
+  },
+  "row01": {
+   "samples": 3581,
+   "fallback": 1283,
+   "m_p50_90_99": [
+    0.032524,
+    0.799999,
+    0.800001
+   ]
+  },
+  "row10": {
+   "samples": 4802,
+   "fallback": 1818,
+   "m_p50_90_99": [
+    0.040357,
+    0.799996,
+    0.799997
+   ]
+  },
+  "row11": {
+   "samples": 4802,
+   "fallback": 1818,
+   "m_p50_90_99": [
+    0.040357,
+    0.799999,
+    0.800001
+   ]
+  },
+  "row20": {
+   "samples": 3581,
+   "fallback": 1283,
+   "m_p50_90_99": [
+    0.033495,
+    0.799995,
+    0.799997
+   ]
+  },
+  "row21": {
+   "samples": 3581,
+   "fallback": 1283,
+   "m_p50_90_99": [
+    0.032524,
+    0.799999,
+    0.800001
+   ]
+  },
+  "sash0": {
+   "samples": 90805,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.064008,
+    0.093993,
+    0.193996
+   ]
+  },
+  "sash1": {
+   "samples": 32754,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.064005,
+    0.093996,
+    0.193998
+   ]
+  },
+  "sash2": {
+   "samples": 32754,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.064005,
+    0.093996,
+    0.193998
+   ]
+  },
+  "sash3": {
+   "samples": 3498,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.130994,
+    0.194007,
+    0.468227
+   ]
+  },
+  "sash4": {
+   "samples": 3498,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.130994,
+    0.194007,
+    0.468226
+   ]
+  },
+  "sash5": {
+   "samples": 83776,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.063997,
+    0.094005,
+    0.194005
+   ]
+  },
+  "sash6": {
+   "samples": 10738,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.063996,
+    0.164005,
+    0.194006
+   ]
+  },
+  "sash7": {
+   "samples": 83776,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.063998,
+    0.094005,
+    0.194005
+   ]
+  }
+ },
+ "sash0": {
+  "pixels": 90805,
+  "samples": 301316,
+  "solid": 32752
+ },
+ "sash1": {
+  "pixels": 32754,
+  "samples": 137154,
+  "solid": 14799
+ },
+ "sash2": {
+  "pixels": 32754,
+  "samples": 137154,
+  "solid": 14799
+ },
+ "sash3": {
+  "pixels": 3498,
+  "samples": 12576,
+  "solid": 1381
+ },
+ "sash4": {
+  "pixels": 3498,
+  "samples": 12576,
+  "solid": 1381
+ },
+ "sash5": {
+  "pixels": 83776,
+  "samples": 287925,
+  "solid": 31793
+ },
+ "sash6": {
+  "pixels": 10738,
+  "samples": 45455,
+  "solid": 5059
+ },
+ "sash7": {
+  "pixels": 83776,
+  "samples": 287925,
+  "solid": 31793
+ },
+ "body": {
+  "before": 498,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 0,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 60,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "f3d2f29265bc3118aa0bb758b487798050ae2b6aee382d6a68024d03c1263269",
+  "after_sha": "b23e088150a2ff01aabbf9baf39bf73df542b78d757774bed319f81c14c4bae0",
+  "delta_bytes": 192
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "672cff6f4a547bdfa91547976b2352c3865688844f3e62009069c3e52731c433",
+   "bytes": 447452,
+   "delta": -34081
+  },
+  "ControlMask": {
+   "sha": "a7de460eba2ebb892a32ede67a03263bdd00fc70ea572e9166e50f49c8a19b2e",
+   "bytes": 20611,
+   "delta": 1802
+  },
+  "MaskMap": {
+   "sha": "d4c0a029f647388332ddc044e3f49f646c18cd204bad684da6548ef9a9978608",
+   "bytes": 18597,
+   "delta": 1381
+  },
+  "Normal": {
+   "sha": "804eb9a39f0a017134df589ed00c5b5563bc39bb76205c64f764265e2c453fa2",
+   "bytes": 142474,
+   "delta": -71383
+  },
+  "Emissive": {
+   "sha": "06dd57c7d6efa1c0a9f6686e476224a4bf7bb62db1a2dda4769297c3cfbe962b",
+   "bytes": 12618,
+   "delta": 1049
+  }
+ }
+}

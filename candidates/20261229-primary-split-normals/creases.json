@@ -1,0 +1,1012 @@
+{
+ "Penn/CollegeHall/NA_CollegeHall_11x7.fbx": {
+  "sha256": "55ff43c7590d0ac155a73463f99dea50f195a8b963655ec97a24c0661db9d842",
+  "delta_bytes": 208848,
+  "points_before": 54710,
+  "points_after": 107288,
+  "affected_points": 18697,
+  "faces": 97132,
+  "new_point_ids": 52578,
+  "remapped_corners": 60961,
+  "cutoff_m2": 0.11,
+  "active_faces": 16101,
+  "normal_alerts": 266,
+  "native_loop_drift_degrees": {
+   "peak": 0.0072723,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "c4c1bfe9997d2bf516b92878999e1e806f975346b69762d2bf0431d4814b78a5",
+  "native_loop_position_sha256": "af115d64bdb5fc3445fcfdfcd689ac63d497cace763f604fdad2e2ba4ec3b304",
+  "before": {
+   "risk": 266,
+   "sha256": "734e911c365262a4ad9fb0d2437cf05d1351b61df8d62c06da8de5572ba8c96e",
+   "parts": [
+    [
+     "NA_CollegeHall_11x7_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 97132,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 14,
+    "area_m2": 869.419876,
+    "largest": [
+     47,
+     5247,
+     37867,
+     32667,
+     8142,
+     8393,
+     40762,
+     41013,
+     7073,
+     39693,
+     6938,
+     7343
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 861.299911,
+    "largest": [
+     47,
+     5247,
+     32667,
+     37867,
+     8393,
+     8142,
+     41013,
+     40762,
+     6938,
+     7343
+    ]
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 252,
+    "area_m2": 1300.549682,
+    "largest": [
+     2623,
+     35243,
+     4039,
+     1415,
+     34035,
+     36659,
+     84163,
+     69921,
+     67244,
+     83106,
+     12080,
+     11652
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "55ff43c7590d0ac155a73463f99dea50f195a8b963655ec97a24c0661db9d842",
+   "parts": [
+    [
+     "NA_CollegeHall_11x7_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 97132,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/CollegeHall/NA_CollegeHall_11x7_LOD1.fbx": {
+  "sha256": "f36f9c9258561edb385da27587089224f195bc5f105762556475d6cc1f93d52f",
+  "delta_bytes": 131280,
+  "points_before": 33482,
+  "points_after": 67596,
+  "affected_points": 11769,
+  "faces": 66828,
+  "new_point_ids": 34114,
+  "remapped_corners": 38975,
+  "cutoff_m2": 0.11,
+  "active_faces": 11937,
+  "normal_alerts": 266,
+  "native_loop_drift_degrees": {
+   "peak": 0.0072723,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "d42ef24813f74073fe653ea372e6fa7959afdd057935ee001b8bdd0bb349a936",
+  "native_loop_position_sha256": "f7c8b964acaec4ecc24305365efd7003c70dc9de540ad9f0b9e53d84694c5cc3",
+  "before": {
+   "risk": 266,
+   "sha256": "2132f924c370057749eec3338faf50c7cab51cc87537e5907f65c82de7e99159",
+   "parts": [
+    [
+     "NA_CollegeHall_11x7_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 66828,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 14,
+    "area_m2": 869.419876,
+    "largest": [
+     17,
+     189,
+     24596,
+     24424,
+     395,
+     413,
+     24802,
+     24820,
+     281,
+     24688,
+     263,
+     317
+    ]
+   },
+   "center": {
+    "count": 10,
+    "area_m2": 861.299911,
+    "largest": [
+     17,
+     189,
+     24424,
+     24596,
+     413,
+     395,
+     24820,
+     24802,
+     263,
+     317
+    ]
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 252,
+    "area_m2": 1300.549682,
+    "largest": [
+     103,
+     24510,
+     155,
+     69,
+     24476,
+     24562,
+     58503,
+     50864,
+     48523,
+     57566,
+     3867,
+     3439
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "f36f9c9258561edb385da27587089224f195bc5f105762556475d6cc1f93d52f",
+   "parts": [
+    [
+     "NA_CollegeHall_11x7_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 66828,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/HillCollegeHouse/NA_HillCollegeHouse_10x6.fbx": {
+  "sha256": "24d0bd37c4bb9a7ae9240cebe0bbc8772322cb8b56496df06b19d048ea155c73",
+  "delta_bytes": 24928,
+  "points_before": 23012,
+  "points_after": 27690,
+  "affected_points": 1228,
+  "faces": 36198,
+  "new_point_ids": 4678,
+  "remapped_corners": 7410,
+  "cutoff_m2": 1.5,
+  "active_faces": 750,
+  "normal_alerts": 550,
+  "native_loop_drift_degrees": {
+   "peak": 0.0049152,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "8b608b90b797a7f39a9f6986cfe50334f139b9def02c247764e43de19679405d",
+  "native_loop_position_sha256": "0d1df120913b56bbe42ee7c23b216bee0600586741a1176f07ee641cd20290ef",
+  "before": {
+   "risk": 550,
+   "sha256": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+   "parts": [
+    [
+     "NA_HillCollegeHouse_10x6_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 36198,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 550,
+    "area_m2": 5447.195755,
+    "largest": [
+     10,
+     17969,
+     20,
+     12,
+     17971,
+     17979,
+     43,
+     36,
+     17995,
+     18002,
+     2934,
+     33529
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "24d0bd37c4bb9a7ae9240cebe0bbc8772322cb8b56496df06b19d048ea155c73",
+   "parts": [
+    [
+     "NA_HillCollegeHouse_10x6_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 36198,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/HillCollegeHouse/NA_HillCollegeHouse_10x6_LOD1.fbx": {
+  "sha256": "f2f15df15f78a76372e76d5eb40ec17f80f90540d442dca8e2853367958b0e7e",
+  "delta_bytes": 24608,
+  "points_before": 14804,
+  "points_after": 19349,
+  "affected_points": 1228,
+  "faces": 23886,
+  "new_point_ids": 4545,
+  "remapped_corners": 7324,
+  "cutoff_m2": 1.5,
+  "active_faces": 750,
+  "normal_alerts": 550,
+  "native_loop_drift_degrees": {
+   "peak": 0.0049152,
+   "over_0p01": 0
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "92abb92ace1539df0cb7bf6ca610c2016187ff9e730cc124f720b9827da745dd",
+  "native_loop_position_sha256": "3f22f8bd732dbf7a784adb367de3aab27ec63f5f7fd17832ec13416e6488e1d8",
+  "before": {
+   "risk": 550,
+   "sha256": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+   "parts": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 23886,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 550,
+    "area_m2": 5447.195755,
+    "largest": [
+     10,
+     11441,
+     20,
+     12,
+     11443,
+     11451,
+     43,
+     36,
+     11467,
+     11474,
+     1692,
+     21313
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "f2f15df15f78a76372e76d5eb40ec17f80f90540d442dca8e2853367958b0e7e",
+   "parts": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 23886,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/PennMuseum/NA_PennMuseum_21x15.fbx": {
+  "sha256": "9b97d338e675129a0bcf7a6fb0afb07f509c2dc55d13b2dbd4342c7fb7785728",
+  "delta_bytes": 32032,
+  "points_before": 3160,
+  "points_after": 12168,
+  "affected_points": 3160,
+  "faces": 5408,
+  "new_point_ids": 9008,
+  "remapped_corners": 10298,
+  "cutoff_m2": 0.0,
+  "active_faces": 5408,
+  "normal_alerts": 36,
+  "native_loop_drift_degrees": {
+   "peak": 0.0103292,
+   "over_0p01": 1
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "a35d0f375e36d215480836f30c0161d5b7470a17a148acde7cfdd35b5145976d",
+  "native_loop_position_sha256": "2e5cb7c9e0fa9ababf96686ad8c44cffa2d05e1c1518be37b1de12c8fa52ec62",
+  "before": {
+   "risk": 36,
+   "sha256": "c60ceb075cd7f97e708557c6fdd4bd019d347108ac78c51cded264c514ec6e69",
+   "parts": [
+    [
+     "NA_PennMuseum_21x15_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 5408,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 36,
+    "area_m2": 21.513594,
+    "largest": [
+     48,
+     2666,
+     2726,
+     108,
+     473,
+     616,
+     187,
+     330,
+     1045,
+     1188,
+     1331,
+     1474
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "9b97d338e675129a0bcf7a6fb0afb07f509c2dc55d13b2dbd4342c7fb7785728",
+   "parts": [
+    [
+     "NA_PennMuseum_21x15_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 5408,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/PennMuseum/NA_PennMuseum_21x15_LOD1.fbx": {
+  "sha256": "2b7d8a8c0e8ab8df6046978622fdf6b77d8fb77b4ab6769bc1bfc9afea740c73",
+  "delta_bytes": 26704,
+  "points_before": 2472,
+  "points_after": 10072,
+  "affected_points": 2472,
+  "faces": 4376,
+  "new_point_ids": 7600,
+  "remapped_corners": 8570,
+  "cutoff_m2": 0.0,
+  "active_faces": 4376,
+  "normal_alerts": 36,
+  "native_loop_drift_degrees": {
+   "peak": 0.0103292,
+   "over_0p01": 1
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "b558b130f24a6fb3af46f5e89eb099858a90fdc7f651040ca12d99d9f179fb17",
+  "native_loop_position_sha256": "d300dc88335f08756ac8abe04a95b013a73a7596339be2a414a340c3657a04c0",
+  "before": {
+   "risk": 36,
+   "sha256": "4dbd9fc11c0ab0cc0447373d6db3fd4b9bef9ded950adfe80f6545aa9144f67c",
+   "parts": [
+    [
+     "NA_PennMuseum_21x15_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 4376,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 36,
+    "area_m2": 21.513594,
+    "largest": [
+     48,
+     2150,
+     2174,
+     72,
+     377,
+     490,
+     151,
+     264,
+     829,
+     942,
+     1055,
+     1168
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "2b7d8a8c0e8ab8df6046978622fdf6b77d8fb77b4ab6769bc1bfc9afea740c73",
+   "parts": [
+    [
+     "NA_PennMuseum_21x15_LOD1_Base",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 4376,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3.fbx": {
+  "sha256": "0c9e6c8c8c165bd92a7b5bad09a9cca372148e8ae90af0516db3c5656791ed43",
+  "delta_bytes": 15216,
+  "points_before": 8517,
+  "points_after": 11465,
+  "affected_points": 1337,
+  "faces": 12985,
+  "new_point_ids": 2948,
+  "remapped_corners": 4029,
+  "cutoff_m2": 0.44,
+  "active_faces": 1603,
+  "normal_alerts": 116,
+  "native_loop_drift_degrees": {
+   "peak": 0.0144268,
+   "over_0p01": 1
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "bf7b810cec4ebaa6edb86ee67e2b1e82760284a8b8da30a0f232b3903815776d",
+  "native_loop_position_sha256": "6d84afee50a46d6a0c08f44f6c4d25d778e70b97ae068051e31b74162b6012de",
+  "before": {
+   "risk": 116,
+   "sha256": "20e84ea01d1353bb91d5145d2baddc5e5aedf075d7871b325d12d9f1730ca49a",
+   "parts": [
+    [
+     "NA_QuadMemorialTowerTrial_3x3",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 12985,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 16,
+    "area_m2": 345.295346,
+    "largest": [
+     4624,
+     4628,
+     10869,
+     10854,
+     10846,
+     10868,
+     2946,
+     4721,
+     10095,
+     2796,
+     3727,
+     3877
+    ]
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 100,
+    "area_m2": 12.851945,
+    "largest": [
+     7329,
+     1087,
+     7004,
+     1147,
+     1716,
+     1776,
+     772,
+     1207,
+     2136,
+     2496,
+     7389,
+     7980
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "0c9e6c8c8c165bd92a7b5bad09a9cca372148e8ae90af0516db3c5656791ed43",
+   "parts": [
+    [
+     "NA_QuadMemorialTowerTrial_3x3",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 12985,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ },
+ "Penn/QuadMemorialTower/NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": {
+  "sha256": "5e8ec0487ace1af5d012b08c4599aedfb211deb216e15b151368322df4afb6d7",
+  "delta_bytes": 15504,
+  "points_before": 7692,
+  "points_after": 10640,
+  "affected_points": 1337,
+  "faces": 11017,
+  "new_point_ids": 2948,
+  "remapped_corners": 4029,
+  "cutoff_m2": 0.44,
+  "active_faces": 1603,
+  "normal_alerts": 116,
+  "native_loop_drift_degrees": {
+   "peak": 0.0144268,
+   "over_0p01": 1
+  },
+  "fbx_version": 7400,
+  "loop_position_sha256": "acea042a7fb4d1961cfb15b9dd825a3c2103abc00b5c6a717a3f2be9cb9acd32",
+  "native_loop_position_sha256": "222b6a6982cd8e4c4445172c6919c02852ef17bf4543154b5c84cb7e574eb2bc",
+  "before": {
+   "risk": 116,
+   "sha256": "c95462248348066c4a0ba629cc634c340fd5f443e0845832adcfec398a51c4d7",
+   "parts": [
+    [
+     "NA_QuadMemorialTowerTrial_3x3_LOD1",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 11017,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 16,
+    "area_m2": 345.295346,
+    "largest": [
+     3768,
+     3772,
+     8848,
+     8833,
+     8825,
+     8847,
+     2378,
+     3865,
+     8218,
+     2228,
+     3015,
+     3165
+    ]
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 100,
+    "area_m2": 12.851945,
+    "largest": [
+     6082,
+     1015,
+     5829,
+     1057,
+     1436,
+     1478,
+     772,
+     1099,
+     1730,
+     1982,
+     6124,
+     6517
+    ]
+   }
+  },
+  "after": {
+   "risk": 0,
+   "sha256": "5e8ec0487ace1af5d012b08c4599aedfb211deb216e15b151368322df4afb6d7",
+   "parts": [
+    [
+     "NA_QuadMemorialTowerTrial_3x3_LOD1",
+     "CORNER",
+     true
+    ]
+   ],
+   "triangles": 11017,
+   "authored": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "corner": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "center": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "full": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "antipodal": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   },
+   "near_zero": {
+    "count": 0,
+    "area_m2": 0.0,
+    "largest": []
+   }
+  }
+ }
+}

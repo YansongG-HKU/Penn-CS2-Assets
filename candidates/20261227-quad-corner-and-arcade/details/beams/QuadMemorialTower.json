@@ -1,0 +1,37 @@
+{
+ "asset": "Penn/QuadMemorialTower",
+ "scope": "Opaque body horizontal bar screen, 37 points, 4 directions. Does not establish a detached assembly or justify deletion.",
+ "levels": [
+  {
+   "candidates": 0,
+   "marks": []
+  },
+  {
+   "candidates": 0,
+   "marks": []
+  },
+  {
+   "candidates": 1,
+   "marks": [
+    {
+     "start_face": 134,
+     "count": 10,
+     "low": [
+      -2.7,
+      -11.5,
+      5.7
+     ],
+     "high": [
+      2.7,
+      -10.8,
+      6.0
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 5.7,
+     "matching_at_lower_z": [],
+     "span_m": 5.4
+    }
+   ]
+  }
+ ]
+}

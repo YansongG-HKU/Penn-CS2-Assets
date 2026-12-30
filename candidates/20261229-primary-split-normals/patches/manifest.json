@@ -1,0 +1,255 @@
+{
+  "zlib": "1.3.2",
+  "assets": {
+    "Penn/CollegeHall": {
+      "base": "NA_CollegeHall_11x7",
+      "original": {
+        "NA_CollegeHall_11x7.fbx": "90412d9bfeac10f4431eab3f71d2a6147ff1ff45ca4fcf9012739f243db10ce0",
+        "NA_CollegeHall_11x7_BaseColor.png": "2f450c5c302b6409119cd87d73f9dcfb3ce1047852b33e28afe3267720abc864",
+        "NA_CollegeHall_11x7_ControlMask.png": "191d1ec03311a76917eef5888225812ff7be6e2d50828ad0254b055b904c4997",
+        "NA_CollegeHall_11x7_Emissive.png": "d9b21185d237621425f48888327dddf0097e46835e11b40b46ea03c9205cbc3e",
+        "NA_CollegeHall_11x7_Gls.fbx": "614d7a987523a5549b2e03cce64ab895312d75b9dde4abc7f60c117d395b227e",
+        "NA_CollegeHall_11x7_LOD1.fbx": "4545196230243ea4d6cefbfb2bc33c27d3caac6a4e0d6d3dfa48a78a566761f7",
+        "NA_CollegeHall_11x7_LOD1_Gls.fbx": "aa5a38629e8f182564c5a60296f2d9a766bcf2bdb636431796593116a6043708",
+        "NA_CollegeHall_11x7_LOD1_Win.fbx": "634d00067ee234cfa8c541c39198ce3311274f8f2a7524d292bad6c72545afb5",
+        "NA_CollegeHall_11x7_LOD2.fbx": "f10a151215a01b5d4bc2d0dbdb6d394fab94200369ecd674e5fce6524458d883",
+        "NA_CollegeHall_11x7_LOD2_BaseColor.png": "683c9b65211c6d996dbad6c836f6c96cd51b2fa2aeca3e8c12b0cb31563923f3",
+        "NA_CollegeHall_11x7_LOD2_ControlMask.png": "44d991142ffc0db241b5d2e3da14092be02a387b04d842f72eac70023ffca19b",
+        "NA_CollegeHall_11x7_LOD2_Emissive.png": "29da3ed91e20f9229edfe6c8fe70b207e5b61b70501f192988aabf320594ce59",
+        "NA_CollegeHall_11x7_LOD2_MaskMap.png": "f1bf7342da0cf0236848f1041d305bbea54177a92fcc9ce34b7d79f3c10a1aaf",
+        "NA_CollegeHall_11x7_LOD2_Normal.png": "4e97453a4c1ce8ef7505a1211ec508ed61b0bbca2f74a03083193ca8c0a00bad",
+        "NA_CollegeHall_11x7_LOD2_Win.fbx": "cd51803a7edfef565631469ad888e70c0567becea55aa0dba8d33bde1b5fc309",
+        "NA_CollegeHall_11x7_MaskMap.png": "1f5cee6aae95bb3702121ae244e8d62fc9508045f43e0564adc9d414eafecb56",
+        "NA_CollegeHall_11x7_Normal.png": "627a201e2479126ff82a7bf52bc83b3101938e2b552a7133bcefd691df954a92",
+        "NA_CollegeHall_11x7_Win.fbx": "1fa67566ed53f5311c7612b501b1aeaacb30f3c2fe73995f644dee18770c883a",
+        "settings.json": "38f728c57f76ed7cca9c3413ec8aa21cad6d031628374bad669af1e8a982bb0a"
+      },
+      "final": {
+        "NA_CollegeHall_11x7.fbx": "55ff43c7590d0ac155a73463f99dea50f195a8b963655ec97a24c0661db9d842",
+        "NA_CollegeHall_11x7_BaseColor.png": "f1eddd81335b37d867edba6875e60bdffec4c1a96ab9331b7b6856b227aa1be7",
+        "NA_CollegeHall_11x7_ControlMask.png": "04d4f7632e90d0baa711bfc0103a44a019cfbcf3bc06078850da6baf641154f2",
+        "NA_CollegeHall_11x7_Emissive.png": "d9b21185d237621425f48888327dddf0097e46835e11b40b46ea03c9205cbc3e",
+        "NA_CollegeHall_11x7_Gls.fbx": "614d7a987523a5549b2e03cce64ab895312d75b9dde4abc7f60c117d395b227e",
+        "NA_CollegeHall_11x7_LOD1.fbx": "f36f9c9258561edb385da27587089224f195bc5f105762556475d6cc1f93d52f",
+        "NA_CollegeHall_11x7_LOD1_Gls.fbx": "aa5a38629e8f182564c5a60296f2d9a766bcf2bdb636431796593116a6043708",
+        "NA_CollegeHall_11x7_LOD1_Win.fbx": "634d00067ee234cfa8c541c39198ce3311274f8f2a7524d292bad6c72545afb5",
+        "NA_CollegeHall_11x7_LOD2.fbx": "f10a151215a01b5d4bc2d0dbdb6d394fab94200369ecd674e5fce6524458d883",
+        "NA_CollegeHall_11x7_LOD2_BaseColor.png": "683c9b65211c6d996dbad6c836f6c96cd51b2fa2aeca3e8c12b0cb31563923f3",
+        "NA_CollegeHall_11x7_LOD2_ControlMask.png": "44d991142ffc0db241b5d2e3da14092be02a387b04d842f72eac70023ffca19b",
+        "NA_CollegeHall_11x7_LOD2_Emissive.png": "29da3ed91e20f9229edfe6c8fe70b207e5b61b70501f192988aabf320594ce59",
+        "NA_CollegeHall_11x7_LOD2_MaskMap.png": "f1bf7342da0cf0236848f1041d305bbea54177a92fcc9ce34b7d79f3c10a1aaf",
+        "NA_CollegeHall_11x7_LOD2_Normal.png": "4e97453a4c1ce8ef7505a1211ec508ed61b0bbca2f74a03083193ca8c0a00bad",
+        "NA_CollegeHall_11x7_LOD2_Win.fbx": "cd51803a7edfef565631469ad888e70c0567becea55aa0dba8d33bde1b5fc309",
+        "NA_CollegeHall_11x7_MaskMap.png": "e08f2f1e56cc0053aaa527fc4d006928a2fdbc1e07b792b5e62256d9e15e5a7d",
+        "NA_CollegeHall_11x7_Normal.png": "c2f986a3481aae0c192c170865019c1547da853308702023f5a1d029737582ce",
+        "NA_CollegeHall_11x7_Win.fbx": "1fa67566ed53f5311c7612b501b1aeaacb30f3c2fe73995f644dee18770c883a",
+        "settings.json": "38f728c57f76ed7cca9c3413ec8aa21cad6d031628374bad669af1e8a982bb0a"
+      },
+      "patches": {
+        "NA_CollegeHall_11x7.fbx": {
+          "delta_bytes": 607789,
+          "delta_sha256": "1e64fa736d8a810f341998ef59c052ced43016d030f814f2c1c77e3b19628bca",
+          "bytes": 2032700
+        },
+        "NA_CollegeHall_11x7_BaseColor.png": {
+          "delta_bytes": 2329151,
+          "delta_sha256": "fe05396455f32f777ffa811e5319c801efcba590ff25dbd8edf05015bc89fa4e",
+          "bytes": 2342306
+        },
+        "NA_CollegeHall_11x7_ControlMask.png": {
+          "delta_bytes": 2132,
+          "delta_sha256": "fb415e9bfcb818b7df3668ab2c78fac6fb7f5febaed514c3016860eb4510ae21",
+          "bytes": 79885
+        },
+        "NA_CollegeHall_11x7_LOD1.fbx": {
+          "delta_bytes": 380398,
+          "delta_sha256": "a840d036128fec5fba0e25457d6e1e4464d8af844800c16f13af859e6a0a3e1d",
+          "bytes": 1385772
+        },
+        "NA_CollegeHall_11x7_MaskMap.png": {
+          "delta_bytes": 2178,
+          "delta_sha256": "72285645813456124118094d2d052522700d7afbdebde445c0ee3903073a5eb0",
+          "bytes": 107953
+        },
+        "NA_CollegeHall_11x7_Normal.png": {
+          "delta_bytes": 818087,
+          "delta_sha256": "4cd01b56be5e3cd79a5cbbbf107ae026ceec2dfc9528ee3db27cf9a811ba9d5b",
+          "bytes": 833314
+        }
+      },
+      "removed": []
+    },
+    "Penn/HillCollegeHouse": {
+      "base": "NA_HillCollegeHouse_10x6",
+      "original": {
+        "NA_HillCollegeHouse_10x6.fbx": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+        "NA_HillCollegeHouse_10x6_BaseColor.png": "e995755686d80542e79b735ad5c547f7cbb212131006ee4d368577f0b5ef9d3a",
+        "NA_HillCollegeHouse_10x6_ControlMask.png": "19eaf6d862e7f359e459ddd9a98ebc40f0bba96ba947cb4b7c59c83b417c44d9",
+        "NA_HillCollegeHouse_10x6_Emissive.png": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d",
+        "NA_HillCollegeHouse_10x6_LOD1.fbx": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+        "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+        "NA_HillCollegeHouse_10x6_LOD2.fbx": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+        "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d",
+        "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": "3ccee8a02e9092a051711bb041abbb68b5b952a8294a1c5789b2635ffccf53fa",
+        "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": "a0eafc603f9710d21d4842ffe6dd9ef4a5582052b6259cd64129a4ee37e2423c",
+        "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": "0fca567fa4f3b1000fe40684c466a1f6039de6f35bf49aa1dd815ea6ba8ca7aa",
+        "NA_HillCollegeHouse_10x6_LOD2_Normal.png": "88488ff87668257ee503fc3b99d9f444c75a109e947e67d49382e7f501b2b941",
+        "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+        "NA_HillCollegeHouse_10x6_MaskMap.png": "cef52affa02f2211e62bb4bdbf195515c3e99fbacaed6bcf241462dd7654da74",
+        "NA_HillCollegeHouse_10x6_Normal.png": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa",
+        "NA_HillCollegeHouse_10x6_Win.fbx": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+        "settings.json": "639c9bbd9412993f4c5aee5a289529508242ee548ccfa359fe857e407b9e213c"
+      },
+      "final": {
+        "NA_HillCollegeHouse_10x6.fbx": "24d0bd37c4bb9a7ae9240cebe0bbc8772322cb8b56496df06b19d048ea155c73",
+        "NA_HillCollegeHouse_10x6_BaseColor.png": "e995755686d80542e79b735ad5c547f7cbb212131006ee4d368577f0b5ef9d3a",
+        "NA_HillCollegeHouse_10x6_ControlMask.png": "19eaf6d862e7f359e459ddd9a98ebc40f0bba96ba947cb4b7c59c83b417c44d9",
+        "NA_HillCollegeHouse_10x6_Emissive.png": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d",
+        "NA_HillCollegeHouse_10x6_LOD1.fbx": "f2f15df15f78a76372e76d5eb40ec17f80f90540d442dca8e2853367958b0e7e",
+        "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+        "NA_HillCollegeHouse_10x6_LOD2.fbx": "355794ed28386e76ab38195a41ca003762c59acc23e640ae452909e16c061375",
+        "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": "b4508b4b0f0a5e8e298d219711e0699dfbeacef23aff64c4471d20c72692317d",
+        "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": "3ccee8a02e9092a051711bb041abbb68b5b952a8294a1c5789b2635ffccf53fa",
+        "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": "a0eafc603f9710d21d4842ffe6dd9ef4a5582052b6259cd64129a4ee37e2423c",
+        "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": "0fca567fa4f3b1000fe40684c466a1f6039de6f35bf49aa1dd815ea6ba8ca7aa",
+        "NA_HillCollegeHouse_10x6_LOD2_Normal.png": "88488ff87668257ee503fc3b99d9f444c75a109e947e67d49382e7f501b2b941",
+        "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+        "NA_HillCollegeHouse_10x6_MaskMap.png": "cef52affa02f2211e62bb4bdbf195515c3e99fbacaed6bcf241462dd7654da74",
+        "NA_HillCollegeHouse_10x6_Normal.png": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa",
+        "NA_HillCollegeHouse_10x6_Win.fbx": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+        "settings.json": "639c9bbd9412993f4c5aee5a289529508242ee548ccfa359fe857e407b9e213c"
+      },
+      "patches": {
+        "NA_HillCollegeHouse_10x6.fbx": {
+          "delta_bytes": 49599,
+          "delta_sha256": "5df196947abaa39c59d539ca7c81c1e419cc31b4e3f004fdc2e383491fd82af8",
+          "bytes": 896444
+        },
+        "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+          "delta_bytes": 48087,
+          "delta_sha256": "f2d5b62b5f726724cb5705ff1ae27f8030fbd68619347bb39383f14d4f91c62d",
+          "bytes": 574220
+        },
+        "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+          "delta_bytes": 16924,
+          "delta_sha256": "d862b7d114e5f57580f7ea4f3e6cb76d51ca247a9932b9ded5235645363c0121",
+          "bytes": 32012
+        }
+      },
+      "removed": []
+    },
+    "Penn/PennMuseum": {
+      "base": "NA_PennMuseum_21x15",
+      "original": {
+        "NA_PennMuseum_21x15.fbx": "c60ceb075cd7f97e708557c6fdd4bd019d347108ac78c51cded264c514ec6e69",
+        "NA_PennMuseum_21x15_BaseColor.png": "f77d980441e00bd2b9eb39b340f231f1ffcf7eea19a4b9fe5a18edf582af07db",
+        "NA_PennMuseum_21x15_ControlMask.png": "7a7a1fde28ae1133edc05bfbf65594201e6255bf0e489bce11275b8cdac0cd81",
+        "NA_PennMuseum_21x15_Emissive.png": "4f4ed296e9db00b36dd27e230f8f714cf5e4e4a56c1facada24cd274ffe83ea8",
+        "NA_PennMuseum_21x15_LOD1.fbx": "4dbd9fc11c0ab0cc0447373d6db3fd4b9bef9ded950adfe80f6545aa9144f67c",
+        "NA_PennMuseum_21x15_LOD1_Win.fbx": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+        "NA_PennMuseum_21x15_LOD2.fbx": "f24b5780e4106ce3dd842f09acacda734b0c9e0af16d938d43b53856a5ba64a4",
+        "NA_PennMuseum_21x15_LOD2_BaseColor.png": "8ec3d0560ec3850b7257c595537a6eab663b49700aabb53cec45aed1e46e9d73",
+        "NA_PennMuseum_21x15_LOD2_ControlMask.png": "03bd7aea51f3b8762795a3038c2bbcc3e71acfc41051fccb16db0139d6c7c063",
+        "NA_PennMuseum_21x15_LOD2_Emissive.png": "0ee1e10fdfa7276eb9277fc154e8fb0eea4bc6200e729ea894035fafd078b90f",
+        "NA_PennMuseum_21x15_LOD2_MaskMap.png": "7d9df67eadc50c29d5dbd7fa16faddb1dbb71ebba86273715216231746e8c470",
+        "NA_PennMuseum_21x15_LOD2_Normal.png": "afd9d98cfe53debf599ccf98323e630b59fdeccd8d091cd1e0e96848d24f8f3c",
+        "NA_PennMuseum_21x15_LOD2_Win.fbx": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+        "NA_PennMuseum_21x15_MaskMap.png": "b64143074ec8ac49b9373575eb3ec1edee7f360942db74fd1c763e51e4c1e3bd",
+        "NA_PennMuseum_21x15_Normal.png": "60e7e7e07392d3749d25af5281915cbd8ce4e19faa584d7e43de1bf098b7d81b",
+        "NA_PennMuseum_21x15_Win.fbx": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+        "settings.json": "6365937d24753adac744d131a83d9c76562d6195b8e9c63f67b58e8fdc61a953"
+      },
+      "final": {
+        "NA_PennMuseum_21x15.fbx": "9b97d338e675129a0bcf7a6fb0afb07f509c2dc55d13b2dbd4342c7fb7785728",
+        "NA_PennMuseum_21x15_BaseColor.png": "f77d980441e00bd2b9eb39b340f231f1ffcf7eea19a4b9fe5a18edf582af07db",
+        "NA_PennMuseum_21x15_ControlMask.png": "7a7a1fde28ae1133edc05bfbf65594201e6255bf0e489bce11275b8cdac0cd81",
+        "NA_PennMuseum_21x15_Emissive.png": "4f4ed296e9db00b36dd27e230f8f714cf5e4e4a56c1facada24cd274ffe83ea8",
+        "NA_PennMuseum_21x15_LOD1.fbx": "2b7d8a8c0e8ab8df6046978622fdf6b77d8fb77b4ab6769bc1bfc9afea740c73",
+        "NA_PennMuseum_21x15_LOD1_Win.fbx": "4bdcb768af558cd84ccbd2b1ce43e57deb80954abb31ab172faf6e2b185aaa86",
+        "NA_PennMuseum_21x15_LOD2.fbx": "f24b5780e4106ce3dd842f09acacda734b0c9e0af16d938d43b53856a5ba64a4",
+        "NA_PennMuseum_21x15_LOD2_BaseColor.png": "8ec3d0560ec3850b7257c595537a6eab663b49700aabb53cec45aed1e46e9d73",
+        "NA_PennMuseum_21x15_LOD2_ControlMask.png": "03bd7aea51f3b8762795a3038c2bbcc3e71acfc41051fccb16db0139d6c7c063",
+        "NA_PennMuseum_21x15_LOD2_Emissive.png": "0ee1e10fdfa7276eb9277fc154e8fb0eea4bc6200e729ea894035fafd078b90f",
+        "NA_PennMuseum_21x15_LOD2_MaskMap.png": "7d9df67eadc50c29d5dbd7fa16faddb1dbb71ebba86273715216231746e8c470",
+        "NA_PennMuseum_21x15_LOD2_Normal.png": "afd9d98cfe53debf599ccf98323e630b59fdeccd8d091cd1e0e96848d24f8f3c",
+        "NA_PennMuseum_21x15_LOD2_Win.fbx": "6114152f9555ad326e577f90c054437c14e356de3cb4b2b84722523034cd1a5d",
+        "NA_PennMuseum_21x15_MaskMap.png": "b64143074ec8ac49b9373575eb3ec1edee7f360942db74fd1c763e51e4c1e3bd",
+        "NA_PennMuseum_21x15_Normal.png": "60e7e7e07392d3749d25af5281915cbd8ce4e19faa584d7e43de1bf098b7d81b",
+        "NA_PennMuseum_21x15_Win.fbx": "8f4783783eedb5ac1db5048e23e163a02dc5494e82485f7ef5f37ae15d6691f6",
+        "settings.json": "6365937d24753adac744d131a83d9c76562d6195b8e9c63f67b58e8fdc61a953"
+      },
+      "patches": {
+        "NA_PennMuseum_21x15.fbx": {
+          "delta_bytes": 62546,
+          "delta_sha256": "fe9c2fe8badba6245c8a1fcd94824bd51894806fd139d0f5eaaab089cc0ae39d",
+          "bytes": 160412
+        },
+        "NA_PennMuseum_21x15_LOD1.fbx": {
+          "delta_bytes": 52901,
+          "delta_sha256": "6171a96ab1d862b16488bede748e1c00ca32e846fccaa76afb366ba920980665",
+          "bytes": 145308
+        }
+      },
+      "removed": []
+    },
+    "Penn/QuadMemorialTower": {
+      "base": "NA_QuadMemorialTowerTrial_3x3",
+      "original": {
+        "NA_QuadMemorialTowerTrial_3x3.fbx": "20e84ea01d1353bb91d5145d2baddc5e5aedf075d7871b325d12d9f1730ca49a",
+        "NA_QuadMemorialTowerTrial_3x3_BaseColor.png": "7428b0b0cb06f2e7391b2e49fadd875401b8ae2fc42284d68a04b23c167fcd67",
+        "NA_QuadMemorialTowerTrial_3x3_ControlMask.png": "6bab56c784d8d79165bcf8a047f9c834b47212492c6089c13d5b704071473cc3",
+        "NA_QuadMemorialTowerTrial_3x3_Emissive.png": "696b3819fd90e01953a03d47f00e6fc68d09c85eb7eb1e75d783c99fd6e98768",
+        "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": "c95462248348066c4a0ba629cc634c340fd5f443e0845832adcfec398a51c4d7",
+        "NA_QuadMemorialTowerTrial_3x3_LOD1_Win.fbx": "28fc1c2a87d93cd11dcc1ccad58cb0e9ab973da0c41294358f8771806c3c74c9",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": "b23e088150a2ff01aabbf9baf39bf73df542b78d757774bed319f81c14c4bae0",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_BaseColor.png": "672cff6f4a547bdfa91547976b2352c3865688844f3e62009069c3e52731c433",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_ControlMask.png": "a7de460eba2ebb892a32ede67a03263bdd00fc70ea572e9166e50f49c8a19b2e",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Emissive.png": "06dd57c7d6efa1c0a9f6686e476224a4bf7bb62db1a2dda4769297c3cfbe962b",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_MaskMap.png": "d4c0a029f647388332ddc044e3f49f646c18cd204bad684da6548ef9a9978608",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Normal.png": "804eb9a39f0a017134df589ed00c5b5563bc39bb76205c64f764265e2c453fa2",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Win.fbx": "79522eb08742cf78efce4a9170074e02a6cead0f3b190747853def54dacfb25c",
+        "NA_QuadMemorialTowerTrial_3x3_MaskMap.png": "6e36da89137f759ce0591b1560a46a5cda05b7efc7ce183941515124577cf3d2",
+        "NA_QuadMemorialTowerTrial_3x3_Normal.png": "3ffbbefc5a080b373b48362d96284beee44295891fac2d9c0084b581e723588c",
+        "NA_QuadMemorialTowerTrial_3x3_Win.fbx": "9d320c14a3e41be8896ce02c44e1b55a426c1476c79e175f3912bf8f91c670d5",
+        "settings.json": "0a6cf4db869abf9c646063de1fd6edad4f7f737d0b45f7d631f3344d63357245"
+      },
+      "final": {
+        "NA_QuadMemorialTowerTrial_3x3.fbx": "0c9e6c8c8c165bd92a7b5bad09a9cca372148e8ae90af0516db3c5656791ed43",
+        "NA_QuadMemorialTowerTrial_3x3_BaseColor.png": "7428b0b0cb06f2e7391b2e49fadd875401b8ae2fc42284d68a04b23c167fcd67",
+        "NA_QuadMemorialTowerTrial_3x3_ControlMask.png": "6bab56c784d8d79165bcf8a047f9c834b47212492c6089c13d5b704071473cc3",
+        "NA_QuadMemorialTowerTrial_3x3_Emissive.png": "696b3819fd90e01953a03d47f00e6fc68d09c85eb7eb1e75d783c99fd6e98768",
+        "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": "5e8ec0487ace1af5d012b08c4599aedfb211deb216e15b151368322df4afb6d7",
+        "NA_QuadMemorialTowerTrial_3x3_LOD1_Win.fbx": "28fc1c2a87d93cd11dcc1ccad58cb0e9ab973da0c41294358f8771806c3c74c9",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": "57adc058c756927fa8736f4585afad2e19a8af7d702946751a2dbcb9bd82740e",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_BaseColor.png": "672cff6f4a547bdfa91547976b2352c3865688844f3e62009069c3e52731c433",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_ControlMask.png": "a7de460eba2ebb892a32ede67a03263bdd00fc70ea572e9166e50f49c8a19b2e",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Emissive.png": "06dd57c7d6efa1c0a9f6686e476224a4bf7bb62db1a2dda4769297c3cfbe962b",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_MaskMap.png": "d4c0a029f647388332ddc044e3f49f646c18cd204bad684da6548ef9a9978608",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Normal.png": "804eb9a39f0a017134df589ed00c5b5563bc39bb76205c64f764265e2c453fa2",
+        "NA_QuadMemorialTowerTrial_3x3_LOD2_Win.fbx": "79522eb08742cf78efce4a9170074e02a6cead0f3b190747853def54dacfb25c",
+        "NA_QuadMemorialTowerTrial_3x3_MaskMap.png": "6e36da89137f759ce0591b1560a46a5cda05b7efc7ce183941515124577cf3d2",
+        "NA_QuadMemorialTowerTrial_3x3_Normal.png": "3ffbbefc5a080b373b48362d96284beee44295891fac2d9c0084b581e723588c",
+        "NA_QuadMemorialTowerTrial_3x3_Win.fbx": "9d320c14a3e41be8896ce02c44e1b55a426c1476c79e175f3912bf8f91c670d5",
+        "settings.json": "0a6cf4db869abf9c646063de1fd6edad4f7f737d0b45f7d631f3344d63357245"
+      },
+      "patches": {
+        "NA_QuadMemorialTowerTrial_3x3.fbx": {
+          "delta_bytes": 29616,
+          "delta_sha256": "ae6c788c30b0cdc08f26c84cb1e36f4f29e91c8f7782ca36a89a9f85faa23db1",
+          "bytes": 553356
+        },
+        "NA_QuadMemorialTowerTrial_3x3_LOD1.fbx": {
+          "delta_bytes": 29391,
+          "delta_sha256": "2aeb96c7c4ce51d9ebf178c4636fd87ebe87afd1b310c3e656f11ded9cd8aa25",
+          "bytes": 512124
+        },
+        "NA_QuadMemorialTowerTrial_3x3_LOD2.fbx": {
+          "delta_bytes": 33257,
+          "delta_sha256": "3d649eead67d7fe2d8c382dc8b0ee29f76f2fd4f236842649983313ee5885c88",
+          "bytes": 33244
+        }
+      },
+      "removed": []
+    }
+  }
+}

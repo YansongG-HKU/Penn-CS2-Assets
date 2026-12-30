@@ -1,0 +1,508 @@
+{
+ "previous": {
+  "asset": "Penn/QuadRodney",
+  "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+  "grid_step_m": 0.042328,
+  "body_bounds_m": [
+   [
+    [
+     -16.0,
+     -12.0,
+     -0.05
+    ],
+    [
+     16.0,
+     12.0,
+     23.3125
+    ]
+   ],
+   [
+    [
+     -16.0,
+     -12.0,
+     -0.05
+    ],
+    [
+     16.0,
+     12.0,
+     23.3125
+    ]
+   ],
+   [
+    [
+     -16.0,
+     -12.0,
+     -0.05
+    ],
+    [
+     16.0,
+     12.0,
+     23.3125
+    ]
+   ]
+  ],
+  "near_mid": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 0.0,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 680,
+      "profile_length_m": 120.2,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0651
+      ]
+     },
+     "target_to_source": {
+      "probes": 680,
+      "profile_length_m": 120.2,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0651
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 590,
+      "profile_length_m": 104.4,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0603
+      ]
+     },
+     "target_to_source": {
+      "probes": 590,
+      "profile_length_m": 104.4,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0603
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 1113,
+      "profile_length_m": 165.1799,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.21,
+      "xy": [
+       -12.51,
+       1.15
+      ]
+     },
+     "target_to_source": {
+      "probes": 1005,
+      "profile_length_m": 157.1799,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -8.07,
+       8.35
+      ]
+     }
+    }
+   ]
+  },
+  "mid_far": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 1.204,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 680,
+      "profile_length_m": 120.2,
+      "beyond_25cm_m": 23.43,
+      "beyond_1m_m": 14.8063,
+      "max_m": 2.7,
+      "xy": [
+       2.5188,
+       -10.85
+      ]
+     },
+     "target_to_source": {
+      "probes": 460,
+      "profile_length_m": 81.8,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.2785,
+       8.15
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 590,
+      "profile_length_m": 104.4,
+      "beyond_25cm_m": 13.175,
+      "beyond_1m_m": 6.225,
+      "max_m": 1.8,
+      "xy": [
+       2.2125,
+       -9.95
+      ]
+     },
+     "target_to_source": {
+      "probes": 460,
+      "profile_length_m": 81.8,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       2.1815,
+       8.15
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 1005,
+      "profile_length_m": 157.1799,
+      "beyond_25cm_m": 22.285,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.42,
+      "xy": [
+       1.4375,
+       -8.57
+      ]
+     },
+     "target_to_source": {
+      "probes": 456,
+      "profile_length_m": 81.8,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.2102,
+       -8.15
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "current": {
+  "asset": "Penn/QuadRodney",
+  "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+  "grid_step_m": 0.042328,
+  "body_bounds_m": [
+   [
+    [
+     -16.0,
+     -12.0,
+     -0.05
+    ],
+    [
+     16.0,
+     12.0,
+     23.3125
+    ]
+   ],
+   [
+    [
+     -16.0,
+     -12.0,
+     -0.05
+    ],
+    [
+     16.0,
+     12.0,
+     23.3125
+    ]
+   ],
+   [
+    [
+     -16.0,
+     -12.0,
+     -0.05
+    ],
+    [
+     16.0,
+     12.0,
+     23.3125
+    ]
+   ]
+  ],
+  "near_mid": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 0.0,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 601,
+      "profile_length_m": 106.4,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0651
+      ]
+     },
+     "target_to_source": {
+      "probes": 601,
+      "profile_length_m": 106.4,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0651
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 540,
+      "profile_length_m": 95.8,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0603
+      ]
+     },
+     "target_to_source": {
+      "probes": 540,
+      "profile_length_m": 95.8,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -12.3,
+       -8.0603
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 910,
+      "profile_length_m": 133.5839,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.045,
+      "xy": [
+       0.7593,
+       -8.275
+      ]
+     },
+     "target_to_source": {
+      "probes": 822,
+      "profile_length_m": 127.5439,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -8.07,
+       8.208
+      ]
+     }
+    }
+   ]
+  },
+  "mid_far": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 1.204,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 601,
+      "profile_length_m": 106.4,
+      "beyond_25cm_m": 12.6538,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.9,
+      "xy": [
+       1.5633,
+       -9.95
+      ]
+     },
+     "target_to_source": {
+      "probes": 982,
+      "profile_length_m": 174.2,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.086,
+      "xy": [
+       12.2779,
+       8.236
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 540,
+      "profile_length_m": 95.8,
+      "beyond_25cm_m": 5.075,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.814,
+      "xy": [
+       1.3718,
+       -9.05
+      ]
+     },
+     "target_to_source": {
+      "probes": 969,
+      "profile_length_m": 171.8,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.086,
+      "xy": [
+       12.2226,
+       8.236
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 822,
+      "profile_length_m": 127.5439,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.042,
+      "xy": [
+       -12.428,
+       -6.4864
+      ]
+     },
+     "target_to_source": {
+      "probes": 950,
+      "profile_length_m": 167.64,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.086,
+      "xy": [
+       -10.9567,
+       8.236
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

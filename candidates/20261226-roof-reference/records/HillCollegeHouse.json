@@ -1,0 +1,1073 @@
+{
+ "record": {
+  "asset": "Penn/HillCollegeHouse",
+  "fbx": 6,
+  "png": 10,
+  "body0": 36146,
+  "body1": 23018,
+  "body2": 108,
+  "all0": 36686,
+  "all1": 23558,
+  "all2": 648,
+  "changed_files": 1,
+  "source_zip_bytes": 7150912,
+  "zip_bytes": 7137009,
+  "unpacked_bytes": 7835805,
+  "zip_sha256": "b15fb5555c1e5e7d5057290561714aac6e59d1a0ff28de52e17a5402fb43488b",
+  "reversed_faces_before": 0,
+  "reversed_faces_after": 0,
+  "normal_pixels_B_lt127_before": 37992,
+  "normal_pixels_B_lt127_after": 0,
+  "zmin0": -0.3,
+  "zmin1": -0.3,
+  "zmin2": -0.05,
+  "zmax0": 23.95,
+  "zmax1": 22.95,
+  "zmax2": 22.5,
+  "plan_gt1_before_m2": 0.0,
+  "plan_gt1_after_m2": 0.0,
+  "iou_min01": 0.993597,
+  "iou_min12": 0.960461,
+  "iou_mean12": 0.981567,
+  "far_side": 1024,
+  "fp16_zero_simulated": 39124,
+  "editor": "NOT_RUN"
+ },
+ "original_zip": {
+  "zip_bytes": 7150912,
+  "zip_sha256": "a2946d9499581f1f6ce639801ab84ced19bad1166311647e2761004e5dba2128",
+  "bytes": 7849805
+ },
+ "fbx": {
+  "NA_HillCollegeHouse_10x6.fbx": {
+   "sha": "dbff92257d264f020a2036812e28f0e6b7bf20f56944d55b905ec4ef6a7bd236",
+   "bytes": 1160204,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [
+    "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_Emissive.png",
+    "NA_HillCollegeHouse_10x6_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_Base",
+     36146,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 36146,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 26114,
+   "point": 0,
+   "bounds": [
+    [
+     -40.0,
+     -24.0,
+     -0.299999
+    ],
+    [
+     40.0,
+     24.0,
+     23.950003
+    ]
+   ],
+   "pos_sha": "867d28728e776c9ecbe4fec2172e5c88d6074436075ebd6fef38023e09e133a0",
+   "normal_sha": "387353e29e233a588632d4a789dd5e8c93aebdfe675fb36efe8c582cba7a842b",
+   "uv_sha": "56ccd06d8ab293d3912e6813059f28152ab7fc4bbb1d66c8a8c2794c91765625"
+  },
+  "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+   "sha": "3e49d9793bc1c542edbb38b0e020efea990e1acae1195321f3dbd656c2770776",
+   "bytes": 830108,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [
+    "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_Emissive.png",
+    "NA_HillCollegeHouse_10x6_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD1_Base",
+     23018,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 23018,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 13010,
+   "point": 0,
+   "bounds": [
+    [
+     -40.0,
+     -24.0,
+     -0.299999
+    ],
+    [
+     40.0,
+     24.0,
+     22.950003
+    ]
+   ],
+   "pos_sha": "266035ade1408bc6d1867210278314703f2da9fee9dec4f38134741144431238",
+   "normal_sha": "00ee96f97d8d6ab33997b094807e7a42672886d6b49042a9cdf2b80cb00d6754",
+   "uv_sha": "7c1c7b9bd2ff0b80e262203ad5817f3dc2254606cc79b41ce3d4fd7baf4cc842"
+  },
+  "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+   "sha": "99f71590789c54dcd42734d173cdb3b8231a625ee8294cc9c89c50ebe260e4f5",
+   "bytes": 28940,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD1_Win",
+     540,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 540,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -36.380001,
+     -18.380003,
+     4.599996
+    ],
+    [
+     36.380001,
+     18.380005,
+     21.400005
+    ]
+   ],
+   "pos_sha": "9c16625d991f3035fcdf8fdd1b0869d98c3397dfe4de6e68b86b3be14a6cac13",
+   "normal_sha": "2158f2d26622aef4ee1d219a14b68c71e7cd6fc6b67fc160238b6b672d0c44f6",
+   "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+   "sha": "a57b6a13cd4ef42f4599f509a158173c8c9e7dfbfa278614283ad0c820e9ee6a",
+   "bytes": 25132,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [
+    "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+    "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD2_Base",
+     108,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 108,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -40.0,
+     -24.0,
+     -0.050002
+    ],
+    [
+     40.0,
+     24.0,
+     22.500002
+    ]
+   ],
+   "pos_sha": "bd22404b7cb551abb4d03c0f9fea6018d777d93cfbe31efad6be4f4105aa068d",
+   "normal_sha": "b8b8f60b7c867c7aeaa68186ca5baa9fc6d2d021b3df0a26f405ddb89ea062f7",
+   "uv_sha": "d713ad065e8aefedb4c57d6bf8c44312fe3a7750e8199578f57aa799eb524dc9"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+   "sha": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+   "bytes": 28236,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD2_Win",
+     540,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 540,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -36.018005,
+     -18.018002,
+     4.599996
+    ],
+    [
+     36.018002,
+     18.018005,
+     21.400005
+    ]
+   ],
+   "pos_sha": "b141524bd19f85309ab510a6dd1596520cbc4c404095e47b937795b339e6f208",
+   "normal_sha": "195b807d506f4acd96906b2024c5b7fbe74208ab9eaace5fca8f8a4a9f767ebe",
+   "uv_sha": "576b063336da24c67c9d778ab1a515b245799144401aaffe1c309685c29bf839"
+  },
+  "NA_HillCollegeHouse_10x6_Win.fbx": {
+   "sha": "86feaf3273d55bda2d50dce70fe66642edca0125bd525ace0d85022ee83b9383",
+   "bytes": 28940,
+   "version": 7400,
+   "units_cm": 100.0,
+   "images": [],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_Win",
+     540,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 540,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -36.380001,
+     -18.380003,
+     4.599996
+    ],
+    [
+     36.380001,
+     18.380005,
+     21.400005
+    ]
+   ],
+   "pos_sha": "9c16625d991f3035fcdf8fdd1b0869d98c3397dfe4de6e68b86b3be14a6cac13",
+   "normal_sha": "2158f2d26622aef4ee1d219a14b68c71e7cd6fc6b67fc160238b6b672d0c44f6",
+   "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97"
+  }
+ },
+ "png": {
+  "NA_HillCollegeHouse_10x6_BaseColor.png": {
+   "mode": "RGB",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "fc1c7dd5ee50d6c16249318f4c6e445d667bffee6d5a17b2e435f58fa94b7219"
+  },
+  "NA_HillCollegeHouse_10x6_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "7ed5c9a54496672222d6697052466c9b104f797af42b95a1bf9053df0f273e35"
+  },
+  "NA_HillCollegeHouse_10x6_Emissive.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "107e712d2b28aa65a4a216b7e2d7eb1e30f5aa6e6d60d3d2b951249ef7db424c"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "3bd608bafa06b0f562c90eb9c7270e8f62afa06bd5d6bb857baa0ea0b1ae3797"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Emissive.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "a0eafc603f9710d21d4842ffe6dd9ef4a5582052b6259cd64129a4ee37e2423c"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "01265d95463a44d5e4e4847aa770812d030a4d6811f71f169588eef69896b538"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Normal.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "769f8c14da206c14b43560b82c09eed4e7e42ae7251fe7a0fac069e72c977cf1"
+  },
+  "NA_HillCollegeHouse_10x6_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "763d647487a1a4c90c913f35498089b53d034aeafb793259995d704d1a63c7e4"
+  },
+  "NA_HillCollegeHouse_10x6_Normal.png": {
+   "mode": "RGB",
+   "width": 4096,
+   "height": 4096,
+   "sha256": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+  }
+ },
+ "shading": {
+  "NA_HillCollegeHouse_10x6.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 36146
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 36146
+   }
+  },
+  "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 23018
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 23018
+   }
+  },
+  "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 540
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 540
+   }
+  },
+  "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+   "before": {
+    "min_cosine": 0.57733,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 108
+   },
+   "after": {
+    "min_cosine": 0.57733,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 108
+   }
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 540
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 540
+   }
+  },
+  "NA_HillCollegeHouse_10x6_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 540
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 540
+   }
+  }
+ },
+ "normals": {
+  "NA_HillCollegeHouse_10x6_LOD2_Normal.png": {
+   "before": {
+    "size": 1024,
+    "minimum_blue": 0,
+    "negative_possible": 61825,
+    "covered_neg": 37992,
+    "covered_total": 913629,
+    "covered_blue0": 28672,
+    "near_axis": 30762,
+    "neutral_black": 0,
+    "within_004": 34471,
+    "examples": [
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      139,
+      128,
+      1
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      128,
+      128,
+      0
+     ],
+     [
+      108,
+      128,
+      1
+     ]
+    ],
+    "source_sha": "bfbca9d3513258d71caedec714815ca03c34aa1849eb940291e1ee509d6f3566"
+   },
+   "after": {
+    "size": 1024,
+    "minimum_blue": 0,
+    "negative_possible": 19939,
+    "covered_neg": 0,
+    "covered_total": 913629,
+    "covered_blue0": 0,
+    "near_axis": 0,
+    "neutral_black": 0,
+    "within_004": 0,
+    "source_sha": "769f8c14da206c14b43560b82c09eed4e7e42ae7251fe7a0fac069e72c977cf1"
+   }
+  },
+  "NA_HillCollegeHouse_10x6_Normal.png": {
+   "before": {
+    "size": 4096,
+    "minimum_blue": 250,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+   },
+   "after": {
+    "size": 4096,
+    "minimum_blue": 250,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "41284d361e82c3d0e58f59c2c39a816335c0fb10201200ee37ce206c6c44a9aa"
+   }
+  }
+ },
+ "prior": {
+  "plan_step_m": 0.10582,
+  "bounds_m": [
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.3
+    ],
+    [
+     40.0,
+     24.0,
+     23.95
+    ]
+   ],
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.3
+    ],
+    [
+     40.0,
+     24.0,
+     22.95
+    ]
+   ],
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.05
+    ],
+    [
+     40.0,
+     24.0,
+     22.5
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -0.3,
+    "top_m": 23.95,
+    "roof_above_2m_m2": 2621.472,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 2311.156
+   },
+   {
+    "bottom_m": -0.3,
+    "top_m": 22.95,
+    "roof_above_2m_m2": 2621.472,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 2311.156
+   },
+   {
+    "bottom_m": -0.05,
+    "top_m": 22.5,
+    "roof_above_2m_m2": 1540.83,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 1921.693
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 2621.47,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 1540.83,
+    "roof_iou_above_2m": 0.587773,
+    "roof_abs_p90_m": 0.45,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 1080.64,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 1540.83,
+    "roof_iou_above_2m": 0.587773,
+    "roof_abs_p90_m": 0.45,
+    "delta_gt_1m_m2": 0.76,
+    "only_first_m2": 1080.64,
+    "only_second_m2": 0.0
+   }
+  ],
+  "silhouette_min": [
+   0.993597,
+   0.960461
+  ],
+  "silhouette_mean": [
+   0.997756,
+   0.981567
+  ]
+ },
+ "body": {
+  "plan_step_m": 0.10582,
+  "bounds_m": [
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.3
+    ],
+    [
+     40.0,
+     24.0,
+     23.95
+    ]
+   ],
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.3
+    ],
+    [
+     40.0,
+     24.0,
+     22.95
+    ]
+   ],
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.05
+    ],
+    [
+     40.0,
+     24.0,
+     22.5
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -0.3,
+    "top_m": 23.95,
+    "roof_above_2m_m2": 2621.472,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 2311.156
+   },
+   {
+    "bottom_m": -0.3,
+    "top_m": 22.95,
+    "roof_above_2m_m2": 2621.472,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 2311.156
+   },
+   {
+    "bottom_m": -0.05,
+    "top_m": 22.5,
+    "roof_above_2m_m2": 1540.83,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 1921.693
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 2621.47,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 1540.83,
+    "roof_iou_above_2m": 0.587773,
+    "roof_abs_p90_m": 0.45,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 1080.64,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 1540.83,
+    "roof_iou_above_2m": 0.587773,
+    "roof_abs_p90_m": 0.45,
+    "delta_gt_1m_m2": 0.76,
+    "only_first_m2": 1080.64,
+    "only_second_m2": 0.0
+   }
+  ],
+  "silhouette_min": [
+   0.993597,
+   0.960461
+  ],
+  "silhouette_mean": [
+   0.997756,
+   0.981567
+  ]
+ },
+ "complete": {
+  "bounds_m": [
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.3
+    ],
+    [
+     40.0,
+     24.0,
+     23.95
+    ]
+   ],
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.3
+    ],
+    [
+     40.0,
+     24.0,
+     22.95
+    ]
+   ],
+   [
+    [
+     -40.0,
+     -24.0,
+     -0.05
+    ],
+    [
+     40.0,
+     24.0,
+     22.5
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.16,
+    "iou": [
+     0.998277,
+     0.960461
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.425
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.181019,
+    "iou": [
+     0.993597,
+     0.978333
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.6223
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.096,
+    "iou": [
+     0.998492,
+     0.961206
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.432
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.181019,
+    "iou": [
+     0.993597,
+     0.978333
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.6138
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.16,
+    "iou": [
+     0.998277,
+     0.960461
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.362
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.181019,
+    "iou": [
+     0.993597,
+     0.978333
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.6109
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.096,
+    "iou": [
+     0.998492,
+     0.960969
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.432
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.181019,
+    "iou": [
+     0.993597,
+     0.978333
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.6279
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.16,
+    "iou": [
+     0.999324,
+     0.990489
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8492
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.181019,
+    "iou": [
+     0.998994,
+     0.990957
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8492
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.120947,
+    "iou": [
+     0.999638,
+     0.992705
+    ],
+    "depth_p90_m": [
+     0.0,
+     2.1098
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.181019,
+    "iou": [
+     0.999004,
+     0.990957
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8492
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.16,
+    "iou": [
+     0.999324,
+     0.990489
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8492
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.181019,
+    "iou": [
+     0.999004,
+     0.990957
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8492
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.120947,
+    "iou": [
+     0.999638,
+     0.992705
+    ],
+    "depth_p90_m": [
+     0.0,
+     2.1098
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.181019,
+    "iou": [
+     0.998994,
+     0.990957
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.8492
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.16,
+    "iou": [
+     1.0,
+     1.0
+    ],
+    "depth_p90_m": [
+     0.0,
+     3.6
+    ]
+   }
+  ],
+  "plan_step_m": 0.10582,
+  "ground": [
+   {
+    "bottom_m": -0.3,
+    "top_m": 23.95,
+    "roof_above_2m_m2": 2621.472,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 2311.156
+   },
+   {
+    "bottom_m": -0.3,
+    "top_m": 22.95,
+    "roof_above_2m_m2": 2621.472,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 2311.156
+   },
+   {
+    "bottom_m": -0.05,
+    "top_m": 22.5,
+    "roof_above_2m_m2": 1540.83,
+    "observed_bottom_at_or_below_5cm_m2": 3843.386,
+    "observed_bottom_below_minus_5cm_m2": 1921.693
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 2621.47,
+    "roof_iou_above_2m": 1.0,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 0.0,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 1540.83,
+    "roof_iou_above_2m": 0.587773,
+    "roof_abs_p90_m": 0.45,
+    "delta_gt_1m_m2": 0.0,
+    "only_first_m2": 1080.64,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 1540.83,
+    "roof_iou_above_2m": 0.587773,
+    "roof_abs_p90_m": 0.45,
+    "delta_gt_1m_m2": 0.76,
+    "only_first_m2": 1080.64,
+    "only_second_m2": 0.0
+   }
+  ]
+ }
+}

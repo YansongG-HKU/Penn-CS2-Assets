@@ -1,0 +1,9 @@
+# Irvine Auditorium — isolate the far central roof chart
+
+In the prior trial, northwest strong residual pixels (mean RGB change >16 against the fully bypassed render) were concentrated on unedited/guarded roof regions (591) and the upper trim/accessories (679), rather than the edited roof core (84). The comparison is an offline pixel diagnostic, not game shader evidence.
+
+Moved the 16 main roof UV faces together into an unused 256×256 tile with at least 26 source texels to legacy chart occupancy; preserved the original chart and kept all UV islands outside those 16 faces unchanged. Translated the other far maps with the same integer offset (emissive pixels unchanged). Corrected excessive tangent-normal slopes in the new tile only. Fresh Blender readback preserved all 562 geometric triangles exactly; the sixteen UV faces alone moved by the specified offset. Raw FBX sections outside UVs remained unchanged.
+
+The deterministic matched UV probes do not see changes on the other faces in the five channels through 16× synthetic filters. Roof BaseColor, ControlMask, Emissive, and MaskMap probe values were identical through 8×. At 16× it is not a byte-for-byte render match on the shifted roof: max differences are 0.624/255 BaseColor, 6.019/255 ControlMask and 2.223/255 MaskMap, with emissive unchanged. Roof normal samples above 35° dropped 1190→0 at native and 232→0 at 16×. These box-downsample plus bilinear diagnostics do not predict Editor/game mips.
+
+[Original, first local correction, and isolated chart under matching views](irvine-roof-isolated-chart.jpg). Major roof stripes and normal speckles fade, with the original roof shape, spire and low wing retained. Some shading remains at upper trim and dormer interfaces; do not label the full model accepted yet. Only evidence enters this draft, no source binaries, Editor, game or release.

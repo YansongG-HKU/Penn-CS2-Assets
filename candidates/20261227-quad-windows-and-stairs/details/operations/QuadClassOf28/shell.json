@@ -1,0 +1,142 @@
+{
+ "detail": {
+  "ground": {
+   "start": 0,
+   "triangles": 12,
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "main": {
+   "start": 12,
+   "triangles": 8,
+   "topology": {
+    "open_edges": 8,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "course": {
+   "start": 20,
+   "triangles": 16,
+   "topology": {
+    "open_edges": 8,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "roof": {
+   "start": 36,
+   "triangles": 8,
+   "topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "rake": {
+   "start": 44,
+   "triangles": 40,
+   "topology": {
+    "open_edges": 24,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "dormer": {
+   "start": 84,
+   "triangles": 112,
+   "topology": {
+    "open_edges": 48,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "chimney": {
+   "start": 196,
+   "triangles": 40,
+   "topology": {
+    "open_edges": 16,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "portal": {
+   "start": 236,
+   "triangles": 30,
+   "topology": {
+    "open_edges": 22,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "step": {
+   "start": 266,
+   "triangles": 24,
+   "topology": {
+    "open_edges": 18,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "sash": {
+   "start": 290,
+   "triangles": 8,
+   "topology": {
+    "open_edges": 16,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  },
+  "hood": {
+   "start": 298,
+   "triangles": 8,
+   "topology": {
+    "open_edges": 16,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   }
+  }
+ },
+ "surface": {
+  "samples": 656,
+  "total_m2": 249.9432,
+  "no_match_m2": 0.0,
+  "deeper_than_20cm_m2": 0.0,
+  "coplanar_within_1mm_m2": 0.0,
+  "behind_by_1cm_m2": 0.0,
+  "near_backing_within_5cm_m2": 249.9432
+ },
+ "triangles": 306,
+ "topology": {
+  "open_edges": 168,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ }
+}

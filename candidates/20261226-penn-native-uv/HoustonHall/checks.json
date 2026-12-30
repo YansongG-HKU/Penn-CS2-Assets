@@ -1,0 +1,265 @@
+{
+  "settings_aliases": 5,
+  "png": {
+    "NA_HoustonHall_11x5_BaseColor.png": {
+      "mode": "RGB",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "1452811cc3d07d3bb7be2bd18d7791bf324dfb9d1acf167ced9534de07678bfb"
+    },
+    "NA_HoustonHall_11x5_Normal.png": {
+      "mode": "RGB",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "5d17e44a523c797b195791bb726599f1e476b9709189f1e83db0d95467a2e5af"
+    },
+    "NA_HoustonHall_11x5_MaskMap.png": {
+      "mode": "RGBA",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "6229a7766822f5d7380924f89877dd5959417922e694c303a0555b2243bcb8c1"
+    },
+    "NA_HoustonHall_11x5_Emissive.png": {
+      "mode": "RGBA",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "4d7cd28460b9a0b3d471afda89be93c5fed1f52f7fbc74011e5528d16087e73d"
+    },
+    "NA_HoustonHall_11x5_ControlMask.png": {
+      "mode": "RGBA",
+      "size": [
+        4096,
+        4096
+      ],
+      "decoded_sha256": "c48dd7cfda14c4f78f988cbb52416f7b972c1ca05c1a3606ccc9c73ac1ef0cdc"
+    },
+    "NA_HoustonHall_11x5_LOD2_BaseColor.png": {
+      "mode": "RGB",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "243563eb2e15cf96d5e0fadcae6e9cbae8739bf6ad8922e866fe8fb87253a6a6"
+    },
+    "NA_HoustonHall_11x5_LOD2_Normal.png": {
+      "mode": "RGB",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "93f97686b1a19ef14123ec950a3a804a006e6a1b7699e2d9ad35f1eea45b7307"
+    },
+    "NA_HoustonHall_11x5_LOD2_MaskMap.png": {
+      "mode": "RGBA",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "81972a4c67ae9a385e0343fddaee93c76c9c4dd3036f2ba68e857820922b2a38"
+    },
+    "NA_HoustonHall_11x5_LOD2_Emissive.png": {
+      "mode": "RGBA",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "f62233d9063bc515381ff96d0dde6cbdbc33f3bd27cbfb8ba99481706f5e1579"
+    },
+    "NA_HoustonHall_11x5_LOD2_ControlMask.png": {
+      "mode": "RGBA",
+      "size": [
+        2048,
+        2048
+      ],
+      "decoded_sha256": "f15b595466817367a67042b3235996b2bc9b5aa8452603650070236df0848cee"
+    }
+  },
+  "tiers": [
+    {
+      "repaired_uv_faces": 9498,
+      "role_max_abs_bilinear_delta8": {
+        "BaseColor": 0.200238,
+        "Normal": 0.0,
+        "MaskMap": 0.0,
+        "Emissive": 0.0,
+        "ControlMask": 0.0
+      },
+      "main": {
+        "visible_body_samples": 42153,
+        "visible_collapsed_uv_before_after": [
+          1663,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.200238,
+        "mean_abs_base_rgb8_change_without_overlay": 0.002342
+      },
+      "detail": {
+        "visible_body_samples": 140187,
+        "visible_collapsed_uv_before_after": [
+          7644,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.059326,
+        "mean_abs_base_rgb8_change_without_overlay": 0.003235
+      },
+      "backing_samples": 1428,
+      "backing_nonzero_rgb": 0,
+      "nearest_nonzero_rgb": 0
+    },
+    {
+      "repaired_uv_faces": 4902,
+      "role_max_abs_bilinear_delta8": {
+        "BaseColor": 0.200238,
+        "Normal": 0.0,
+        "MaskMap": 0.0,
+        "Emissive": 0.0,
+        "ControlMask": 0.0
+      },
+      "main": {
+        "visible_body_samples": 41594,
+        "visible_collapsed_uv_before_after": [
+          1103,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.059326,
+        "mean_abs_base_rgb8_change_without_overlay": 0.001573
+      },
+      "detail": {
+        "visible_body_samples": 137285,
+        "visible_collapsed_uv_before_after": [
+          4742,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.059326,
+        "mean_abs_base_rgb8_change_without_overlay": 0.002049
+      },
+      "backing_samples": 1428,
+      "backing_nonzero_rgb": 0,
+      "nearest_nonzero_rgb": 0
+    },
+    {
+      "repaired_uv_faces": 0,
+      "role_max_abs_bilinear_delta8": {},
+      "main": {
+        "visible_body_samples": 40825,
+        "visible_collapsed_uv_before_after": [
+          0,
+          0
+        ],
+        "max_base_rgb8_change_without_overlay": 0.0,
+        "mean_abs_base_rgb8_change_without_overlay": 0.0
+      },
+      "backing_samples": 1428,
+      "backing_nonzero_rgb": 0,
+      "nearest_nonzero_rgb": 0
+    }
+  ],
+  "lod0_to_1": [
+    {
+      "azimuth_deg": 0,
+      "silhouette_iou": 1.0,
+      "shared_rays": 9476,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 45,
+      "silhouette_iou": 1.0,
+      "shared_rays": 9393,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 90,
+      "silhouette_iou": 1.0,
+      "shared_rays": 6569,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 135,
+      "silhouette_iou": 1.0,
+      "shared_rays": 8914,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 180,
+      "silhouette_iou": 1.0,
+      "shared_rays": 8960,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 225,
+      "silhouette_iou": 1.0,
+      "shared_rays": 8914,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 270,
+      "silhouette_iou": 1.0,
+      "shared_rays": 6569,
+      "depth_change_gt1m": 0
+    },
+    {
+      "azimuth_deg": 315,
+      "silhouette_iou": 1.0,
+      "shared_rays": 9393,
+      "depth_change_gt1m": 0
+    }
+  ],
+  "lod1_to_2": [
+    {
+      "azimuth_deg": 0,
+      "silhouette_iou": 0.91642,
+      "shared_rays": 8684,
+      "depth_change_gt1m": 1978
+    },
+    {
+      "azimuth_deg": 45,
+      "silhouette_iou": 0.921963,
+      "shared_rays": 8660,
+      "depth_change_gt1m": 542
+    },
+    {
+      "azimuth_deg": 90,
+      "silhouette_iou": 0.906378,
+      "shared_rays": 5954,
+      "depth_change_gt1m": 29
+    },
+    {
+      "azimuth_deg": 135,
+      "silhouette_iou": 0.982387,
+      "shared_rays": 8757,
+      "depth_change_gt1m": 504
+    },
+    {
+      "azimuth_deg": 180,
+      "silhouette_iou": 0.985268,
+      "shared_rays": 8828,
+      "depth_change_gt1m": 1946
+    },
+    {
+      "azimuth_deg": 225,
+      "silhouette_iou": 0.982387,
+      "shared_rays": 8757,
+      "depth_change_gt1m": 504
+    },
+    {
+      "azimuth_deg": 270,
+      "silhouette_iou": 0.906378,
+      "shared_rays": 5954,
+      "depth_change_gt1m": 29
+    },
+    {
+      "azimuth_deg": 315,
+      "silhouette_iou": 0.921963,
+      "shared_rays": 8660,
+      "depth_change_gt1m": 542
+    }
+  ]
+}

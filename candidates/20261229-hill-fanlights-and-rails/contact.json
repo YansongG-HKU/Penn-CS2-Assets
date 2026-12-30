@@ -1,0 +1,647 @@
+{
+ "before": {
+  "pad": [
+   {
+    "inner_samples": 78147,
+    "rim_samples": 14447,
+    "inner_m": [
+     0.0799982,
+     0.0799984,
+     0.0799985
+    ],
+    "rim_m": [
+     0.0599982,
+     0.0599984,
+     0.0599985
+    ],
+    "delta_vs_near_max_mm": 0.0
+   },
+   {
+    "inner_samples": 78147,
+    "rim_samples": 14447,
+    "inner_m": [
+     0.0799982,
+     0.0799984,
+     0.0799985
+    ],
+    "rim_m": [
+     0.0599982,
+     0.0599984,
+     0.0599985
+    ],
+    "delta_vs_near_max_mm": 0.0
+   },
+   {
+    "inner_samples": 78147,
+    "rim_samples": 14447,
+    "inner_m": [
+     0.0799983,
+     0.0799984,
+     0.0799985
+    ],
+    "rim_m": [
+     0.0599982,
+     0.0599984,
+     0.0599985
+    ],
+    "delta_vs_near_max_mm": 1.1e-05
+   }
+  ],
+  "section_0_0751_m": {
+   "paired": 2682,
+   "absent": 0,
+   "extra": 0,
+   "over_5cm": 0,
+   "peak_m": 0.0
+  },
+  "bands": [
+   {
+    "height_m": 0.0157,
+    "paired": 2710,
+    "absent": 0,
+    "extra": 0,
+    "over_5cm": 0,
+    "peak_m": 0.0
+   },
+   {
+    "height_m": 0.2503,
+    "paired": 2530,
+    "absent": 0,
+    "extra": 0,
+    "over_5cm": 0,
+    "peak_m": 0.0
+   },
+   {
+    "height_m": 1.2001,
+    "paired": 2522,
+    "absent": 0,
+    "extra": 0,
+    "over_5cm": 0,
+    "peak_m": 1e-07
+   }
+  ],
+  "0": {
+   "triangles": 36198,
+   "bounds_m": [
+    [
+     -40.0,
+     -24.0,
+     -0.689999
+    ],
+    [
+     40.0,
+     24.0,
+     23.950003
+    ]
+   ],
+   "off_grade_islands": 0,
+   "off_grade_faces": 0,
+   "sides": {
+    "resolution": 472,
+    "views": 64,
+    "hits": 5193917,
+    "raw": 2,
+    "edge_ties": 0,
+    "backs": 0,
+    "examples": []
+   },
+   "planes": {
+    "same": [
+     0,
+     0.0
+    ],
+    "opposed": [
+     14510,
+     5196.223722
+    ]
+   },
+   "window": {
+    "edges": {
+     "probe_edges": 15758,
+     "return_edges": 1103,
+     "both_perimeter": 10574,
+     "interior": 5184,
+     "interior_over_1mm": 5184,
+     "deep": 5184,
+     "worst": 0.28266984407392004
+    },
+    "samples": 2160,
+    "miss_or_over_1m": 0,
+    "rear_within_0_3mm": 9,
+    "front_under_9mm": 9
+   }
+  },
+  "1": {
+   "triangles": 23886,
+   "bounds_m": [
+    [
+     -40.0,
+     -24.0,
+     -0.689999
+    ],
+    [
+     40.0,
+     24.0,
+     23.950003
+    ]
+   ],
+   "off_grade_islands": 0,
+   "off_grade_faces": 0,
+   "sides": {
+    "resolution": 472,
+    "views": 64,
+    "hits": 5193917,
+    "raw": 2,
+    "edge_ties": 0,
+    "backs": 0,
+    "examples": []
+   },
+   "planes": {
+    "same": [
+     0,
+     0.0
+    ],
+    "opposed": [
+     7724,
+     5186.146725
+    ]
+   },
+   "window": {
+    "edges": {
+     "probe_edges": 4490,
+     "return_edges": 802,
+     "both_perimeter": 3410,
+     "interior": 1080,
+     "interior_over_1mm": 1080,
+     "deep": 1080,
+     "worst": 0.28762479195586593
+    },
+    "samples": 2160,
+    "miss_or_over_1m": 0,
+    "rear_within_0_3mm": 0,
+    "front_under_9mm": 0
+   }
+  },
+  "2": {
+   "triangles": 486,
+   "bounds_m": [
+    [
+     -40.0,
+     -24.0,
+     -0.689999
+    ],
+    [
+     40.0,
+     24.0,
+     23.950003
+    ]
+   ],
+   "off_grade_islands": 0,
+   "off_grade_faces": 0,
+   "sides": {
+    "resolution": 472,
+    "views": 64,
+    "hits": 5180721,
+    "raw": 166,
+    "edge_ties": 0,
+    "backs": 0,
+    "examples": []
+   },
+   "planes": {
+    "same": [
+     0,
+     0.0
+    ],
+    "opposed": [
+     14,
+     2592.657
+    ]
+   },
+   "window": {
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    },
+    "samples": 2160,
+    "miss_or_over_1m": 0,
+    "rear_within_0_3mm": 0,
+    "front_under_9mm": 0
+   }
+  },
+  "transition": {
+   "key": "Penn/HillCollegeHouse",
+   "triangles": 62190,
+   "nm_body_iou": 1.0,
+   "nm_body_max1": 0.0,
+   "nm_body_roof": 0.0,
+   "nm_body_lost": 0.0,
+   "nm_body_new": 0.0,
+   "nm_body_integral": 0.0,
+   "nm_full_iou": 1.0,
+   "nm_full_max1": 0.0,
+   "nm_full_roof": 0.0,
+   "nm_full_lost": 0.0,
+   "nm_full_new": 0.0,
+   "nm_full_integral": 0.0,
+   "mf_body_iou": 0.9863043,
+   "mf_body_max1": 26.616963,
+   "mf_body_roof": 38.167276,
+   "mf_body_lost": 0.0,
+   "mf_body_new": 0.0,
+   "mf_body_integral": 711.61795,
+   "mf_full_iou": 0.9863043,
+   "mf_full_max1": 26.616963,
+   "mf_full_roof": 38.167276,
+   "mf_full_lost": 0.0,
+   "mf_full_new": 0.0,
+   "mf_full_integral": 711.61795
+  }
+ },
+ "after": {
+  "pad": [
+   {
+    "inner_samples": 78147,
+    "rim_samples": 14447,
+    "inner_m": [
+     0.0799982,
+     0.0799984,
+     0.0799985
+    ],
+    "rim_m": [
+     0.0599982,
+     0.0599984,
+     0.0599985
+    ],
+    "delta_vs_near_max_mm": 0.0
+   },
+   {
+    "inner_samples": 78147,
+    "rim_samples": 14447,
+    "inner_m": [
+     0.0799982,
+     0.0799984,
+     0.0799985
+    ],
+    "rim_m": [
+     0.0599982,
+     0.0599984,
+     0.0599985
+    ],
+    "delta_vs_near_max_mm": 0.0
+   },
+   {
+    "inner_samples": 78147,
+    "rim_samples": 14447,
+    "inner_m": [
+     0.0799965,
+     0.0799967,
+     0.079997
+    ],
+    "rim_m": [
+     0.0599965,
+     0.0599967,
+     0.059997
+    ],
+    "delta_vs_near_max_mm": 0.001773
+   }
+  ],
+  "section_0_0751_m": {
+   "paired": 2682,
+   "absent": 0,
+   "extra": 0,
+   "over_5cm": 0,
+   "peak_m": 0.0
+  },
+  "bands": [
+   {
+    "height_m": 0.0157,
+    "paired": 2710,
+    "absent": 0,
+    "extra": 0,
+    "over_5cm": 0,
+    "peak_m": 0.0
+   },
+   {
+    "height_m": 0.2503,
+    "paired": 2530,
+    "absent": 0,
+    "extra": 0,
+    "over_5cm": 0,
+    "peak_m": 0.0
+   },
+   {
+    "height_m": 1.2001,
+    "paired": 2522,
+    "absent": 0,
+    "extra": 0,
+    "over_5cm": 0,
+    "peak_m": 2e-07
+   }
+  ],
+  "0": {
+   "triangles": 34828,
+   "bounds_m": [
+    [
+     -40.0,
+     -24.0,
+     -0.689999
+    ],
+    [
+     40.0,
+     24.0,
+     23.950003
+    ]
+   ],
+   "off_grade_islands": 0,
+   "off_grade_faces": 0,
+   "sides": {
+    "resolution": 472,
+    "views": 64,
+    "hits": 5193917,
+    "raw": 2,
+    "edge_ties": 0,
+    "backs": 0,
+    "examples": []
+   },
+   "planes": {
+    "same": [
+     0,
+     0.0
+    ],
+    "opposed": [
+     12134,
+     5135.143661
+    ]
+   },
+   "window": {
+    "edges": {
+     "probe_edges": 1700,
+     "return_edges": 7,
+     "both_perimeter": 1700,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 3.93190770890305e-06
+    },
+    "samples": 2160,
+    "miss_or_over_1m": 0,
+    "rear_within_0_3mm": 0,
+    "front_under_9mm": 776
+   },
+   "section": {
+    "rows": [
+     [
+      111,
+      20.570004,
+      0.0,
+      0.0
+     ],
+     [
+      116,
+      20.57,
+      0.0,
+      0.0
+     ],
+     [
+      141,
+      20.570004,
+      0.0,
+      0.0
+     ],
+     [
+      143,
+      13.576001,
+      0.0,
+      0.0
+     ],
+     [
+      148,
+      13.576002,
+      0.0,
+      0.0
+     ],
+     [
+      158,
+      13.576012,
+      0.0,
+      0.0
+     ]
+    ],
+    "nonplanar": [],
+    "new_length_m": 0.0,
+    "measured": 6
+   }
+  },
+  "1": {
+   "triangles": 23116,
+   "bounds_m": [
+    [
+     -40.0,
+     -24.0,
+     -0.689999
+    ],
+    [
+     40.0,
+     24.0,
+     23.950003
+    ]
+   ],
+   "off_grade_islands": 0,
+   "off_grade_faces": 0,
+   "sides": {
+    "resolution": 472,
+    "views": 64,
+    "hits": 5193917,
+    "raw": 2,
+    "edge_ties": 0,
+    "backs": 0,
+    "examples": []
+   },
+   "planes": {
+    "same": [
+     0,
+     0.0
+    ],
+    "opposed": [
+     6248,
+     5127.551225
+    ]
+   },
+   "window": {
+    "edges": {
+     "probe_edges": 1700,
+     "return_edges": 7,
+     "both_perimeter": 1700,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 3.93190770890305e-06
+    },
+    "samples": 2160,
+    "miss_or_over_1m": 0,
+    "rear_within_0_3mm": 0,
+    "front_under_9mm": 0
+   },
+   "section": {
+    "rows": [
+     [
+      111,
+      4.594,
+      0.0,
+      0.0
+     ],
+     [
+      116,
+      4.594,
+      0.0,
+      0.0
+     ],
+     [
+      141,
+      4.594,
+      0.0,
+      0.0
+     ],
+     [
+      143,
+      3.194,
+      0.0,
+      0.0
+     ],
+     [
+      148,
+      3.194,
+      0.0,
+      0.0
+     ],
+     [
+      158,
+      3.194004,
+      0.0,
+      0.0
+     ]
+    ],
+    "nonplanar": [],
+    "new_length_m": 0.0,
+    "measured": 6
+   }
+  },
+  "2": {
+   "triangles": 480,
+   "bounds_m": [
+    [
+     -40.0,
+     -24.0,
+     -0.689997
+    ],
+    [
+     40.0,
+     24.0,
+     23.950005
+    ]
+   ],
+   "off_grade_islands": 0,
+   "off_grade_faces": 0,
+   "sides": {
+    "resolution": 472,
+    "views": 64,
+    "hits": 5180632,
+    "raw": 125,
+    "edge_ties": 0,
+    "backs": 0,
+    "examples": []
+   },
+   "planes": {
+    "same": [
+     0,
+     0.0
+    ],
+    "opposed": [
+     2,
+     0.657
+    ]
+   },
+   "window": {
+    "edges": {
+     "probe_edges": 0,
+     "return_edges": 0,
+     "both_perimeter": 0,
+     "interior": 0,
+     "interior_over_1mm": 0,
+     "deep": 0,
+     "worst": 0.0
+    },
+    "samples": 2160,
+    "miss_or_over_1m": 0,
+    "rear_within_0_3mm": 0,
+    "front_under_9mm": 0
+   },
+   "section": {
+    "rows": [],
+    "nonplanar": [],
+    "new_length_m": 0,
+    "measured": 0
+   }
+  },
+  "transition": {
+   "key": "Penn/HillCollegeHouse",
+   "triangles": 60044,
+   "nm_body_iou": 1.0,
+   "nm_body_max1": 0.0,
+   "nm_body_roof": 0.0,
+   "nm_body_lost": 0.0,
+   "nm_body_new": 0.0,
+   "nm_body_integral": 0.0,
+   "nm_full_iou": 1.0,
+   "nm_full_max1": 0.0,
+   "nm_full_roof": 0.0,
+   "nm_full_lost": 0.0,
+   "nm_full_new": 0.0,
+   "nm_full_integral": 0.0,
+   "mf_body_iou": 0.9863043,
+   "mf_body_max1": 26.616965,
+   "mf_body_roof": 38.103898,
+   "mf_body_lost": 0.0,
+   "mf_body_new": 0.0,
+   "mf_body_integral": 711.62113,
+   "mf_full_iou": 0.9863043,
+   "mf_full_max1": 26.616965,
+   "mf_full_roof": 38.103898,
+   "mf_full_lost": 0.0,
+   "mf_full_new": 0.0,
+   "mf_full_integral": 711.62113
+  }
+ },
+ "far": {
+  "only_faces_removed": [
+   200,
+   201,
+   202,
+   203,
+   204,
+   205
+  ],
+  "max_corner_um": 2.697398,
+  "top_and_bottom": [
+   {
+    "common": 1613760,
+    "changed": 18,
+    "lost": 0,
+    "added": 0,
+    "max_mm": 0.06485
+   },
+   {
+    "common": 1613760,
+    "changed": 0,
+    "lost": 0,
+    "added": 0,
+    "max_mm": 0.00181
+   }
+  ]
+ }
+}

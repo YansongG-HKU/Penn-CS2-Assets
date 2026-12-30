@@ -1,0 +1,183 @@
+{
+ "zlib": "1.3.2",
+ "assets": {
+  "Penn/VanPeltLibrary": {
+   "base": "NA_VanPeltLibrary_18x6",
+   "original": {
+    "NA_VanPeltLibrary_18x6.fbx": "c8fc140da4d92aa50101f64da08b6473821f7a7c621235828a45c2f95052e782",
+    "NA_VanPeltLibrary_18x6_BaseColor.png": "fa9fdf23e13d6ce9e64e5ac7e03c5bc2f0f196289fc6b2fe1233011a0ca4510c",
+    "NA_VanPeltLibrary_18x6_ControlMask.png": "ddb00507e891830aced3fea20b07c1a274639e03cb2bfe3002d7e0fce90ea0f0",
+    "NA_VanPeltLibrary_18x6_Emissive.png": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d",
+    "NA_VanPeltLibrary_18x6_LOD1.fbx": "bfae2cd0ef5c45647da4a89933ddc43993123aab782b78d759c5a9ed3c49ed52",
+    "NA_VanPeltLibrary_18x6_LOD1_Win.fbx": "4ddc7515b1e13db5d6d647124827ec4b713e5554f80e48fe9f16f7e01647d9db",
+    "NA_VanPeltLibrary_18x6_LOD2.fbx": "7020b505f24dca7410f8d551144e1fbae516033aaf00f67c21aa32599dd8edaa",
+    "NA_VanPeltLibrary_18x6_LOD2_BaseColor.png": "cc6455509be261ddf630524de262610d8eb055a95dfc56e783bb027f8b378b24",
+    "NA_VanPeltLibrary_18x6_LOD2_ControlMask.png": "4ff64126cb7c331549dc9fcd4c20e343c27c648c245a5c979096631bd02e3723",
+    "NA_VanPeltLibrary_18x6_LOD2_Emissive.png": "dab403e7a41c4f1ecccb2c2a600269dd6be6e4669fdf75ae4a14f7f6ba8154e0",
+    "NA_VanPeltLibrary_18x6_LOD2_MaskMap.png": "6aa4a00065c909594e37fbfe4ae9c4113e5b6516e98a012030e3020d671cd3a8",
+    "NA_VanPeltLibrary_18x6_LOD2_Normal.png": "acc7f7ee7914bfea0f013cc7771710ab5a139dba81c7040ea52db1da6fc984ba",
+    "NA_VanPeltLibrary_18x6_LOD2_Win.fbx": "a70dcbf7e17d64e34ba9690eb4f392a408f30f83e0731d156f6abfbb61168607",
+    "NA_VanPeltLibrary_18x6_MaskMap.png": "409af3fa6241e397dcc6f6251635c104547afaa15ef3da27a289b5790b35a29e",
+    "NA_VanPeltLibrary_18x6_Normal.png": "ccbb2b2c2a7464e37934814343707f5c1ea507d863f73cad578d40ec8a5ff4db",
+    "NA_VanPeltLibrary_18x6_Win.fbx": "6e4b3227feb48c41788b1ba853576a9be567637a25c10c88d2677cb81b842924",
+    "settings.json": "8d8fda3b36b72c323a456d805c02c81ea60eea51b1f5816a1e49a1214aa60f2b"
+   },
+   "final": {
+    "NA_VanPeltLibrary_18x6.fbx": "90cacb4275a6c393771631e16c88e4397e8f7bb94609dfff059fabb7b10d7b40",
+    "NA_VanPeltLibrary_18x6_BaseColor.png": "fa9fdf23e13d6ce9e64e5ac7e03c5bc2f0f196289fc6b2fe1233011a0ca4510c",
+    "NA_VanPeltLibrary_18x6_ControlMask.png": "ddb00507e891830aced3fea20b07c1a274639e03cb2bfe3002d7e0fce90ea0f0",
+    "NA_VanPeltLibrary_18x6_Emissive.png": "68f028a9cbe78332d8f630159050584c00c2d06261bb8ec8a7feaeceb221291d",
+    "NA_VanPeltLibrary_18x6_LOD1.fbx": "9c6a6e225df37627e8d92a4c2cb2a8628d4ca5c7955b3e808d837a29c706c21e",
+    "NA_VanPeltLibrary_18x6_LOD1_Win.fbx": "0ed645a84bcfd31bef5d8a960dd80526b02f92a9251070e8d2eda2ba2894bc36",
+    "NA_VanPeltLibrary_18x6_LOD2.fbx": "98b656901d6fa8432a3da00562ea41ccffbb2cc17b3d4f19b3c499a15bbf8ab4",
+    "NA_VanPeltLibrary_18x6_LOD2_BaseColor.png": "68efb15a9b9e66afad1eb9c0cfeb3fb583536b1c754bcca681732e6644e2a8de",
+    "NA_VanPeltLibrary_18x6_LOD2_ControlMask.png": "3ab653c06af7f1c6af038da8eef398344b46875a43367d1bd9d7a336d3ec6060",
+    "NA_VanPeltLibrary_18x6_LOD2_Emissive.png": "ac93b3e9b96f22d3e69e09f41d505dccfe51945f6baf22471a97b58588a4d0ee",
+    "NA_VanPeltLibrary_18x6_LOD2_MaskMap.png": "7490c64c20f5ef52330950b20d336a707254b64b131b330e35cd584a128b4fdc",
+    "NA_VanPeltLibrary_18x6_LOD2_Normal.png": "d88788c5cac7f96ddc413ebf628781e8385c134ce8445a5db1f90fc546c05ab0",
+    "NA_VanPeltLibrary_18x6_LOD2_Win.fbx": "83d48426850579a4617e58c5091bcfa9204fa1232cbc808e6bf4f36205362fce",
+    "NA_VanPeltLibrary_18x6_MaskMap.png": "409af3fa6241e397dcc6f6251635c104547afaa15ef3da27a289b5790b35a29e",
+    "NA_VanPeltLibrary_18x6_Normal.png": "ccbb2b2c2a7464e37934814343707f5c1ea507d863f73cad578d40ec8a5ff4db",
+    "NA_VanPeltLibrary_18x6_Win.fbx": "42e6b814335b5aa58c7e8f9c68e62f0886808a19a9503b98f8ad75dfcffcbeca",
+    "settings.json": "8d8fda3b36b72c323a456d805c02c81ea60eea51b1f5816a1e49a1214aa60f2b"
+   },
+   "patches": {
+    "NA_VanPeltLibrary_18x6.fbx": {
+     "delta_sha256": "9a162f7084f3addedc89d6a2e81223ce417f41dba4210c18da3a655602e9eb5d",
+     "delta_bytes": 952233,
+     "bytes": 1940380
+    },
+    "NA_VanPeltLibrary_18x6_LOD1.fbx": {
+     "delta_sha256": "57e8f137284cde2ccd4ed523d96cec8370043f7239097a4d5daf7dbe347ef770",
+     "delta_bytes": 917069,
+     "bytes": 1357276
+    },
+    "NA_VanPeltLibrary_18x6_LOD1_Win.fbx": {
+     "delta_sha256": "67ec217afa4493251f88c128b58c37cda64e99ddd634a7cc0488486915c6f3ed",
+     "delta_bytes": 3562,
+     "bytes": 52428
+    },
+    "NA_VanPeltLibrary_18x6_LOD2.fbx": {
+     "delta_sha256": "a04d483ff44c3009a153c84355af5df383f2ada1da310b3fe8044ba686d876ca",
+     "delta_bytes": 27959,
+     "bytes": 41084
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_BaseColor.png": {
+     "delta_sha256": "ebfe42922e4853ca7b4a7c2f66d8e90826caee22a28b9370c27991fcd1b9874e",
+     "delta_bytes": 1313972,
+     "bytes": 577321
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_ControlMask.png": {
+     "delta_sha256": "5fd9ca46f4ba1474301f23ffe7c8c1684633be9eea0f633b03f5e021c5b89dc3",
+     "delta_bytes": 38507,
+     "bytes": 36180
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_Emissive.png": {
+     "delta_sha256": "48a97886701919d4ec0329425d2cdf3d3fabbe0645fc0d6c62492a06aa661700",
+     "delta_bytes": 15013,
+     "bytes": 16644
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_MaskMap.png": {
+     "delta_sha256": "c825dd17b3730850382ac131da3da3f844a4f660cf6b3744f8283106ff9b0a39",
+     "delta_bytes": 42688,
+     "bytes": 33563
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_Normal.png": {
+     "delta_sha256": "0970f9138fcf0d266e724c6f7ae7485e8e313b2a46479bc4b38b653dff56393b",
+     "delta_bytes": 462819,
+     "bytes": 150588
+    },
+    "NA_VanPeltLibrary_18x6_LOD2_Win.fbx": {
+     "delta_sha256": "b32ba3b7eb3642145f351238589c6ec352e5f974f5e8d8ee8b6dda0bb0435772",
+     "delta_bytes": 46708,
+     "bytes": 51852
+    },
+    "NA_VanPeltLibrary_18x6_Win.fbx": {
+     "delta_sha256": "def7f1f59c0ff3dbd9953c29aad25599696fdd4a5b77b41159c15aac6750a17e",
+     "delta_bytes": 3561,
+     "bytes": 52412
+    }
+   },
+   "removed": []
+  },
+  "Penn/FisherFineArts": {
+   "base": "NA_FisherFineArtsTrial_8x6",
+   "original": {
+    "NA_FisherFineArtsTrial_8x6.fbx": "35a3f7439fa1abcdea5c060d7a539ca35df53a4976b865267e0630484a9a992e",
+    "NA_FisherFineArtsTrial_8x6_BaseColor.png": "0e68f46ed8044ef01e90c6556308fcb296a3fe7c1deafee8a7b922d2b8d90355",
+    "NA_FisherFineArtsTrial_8x6_ControlMask.png": "3409d587a654d393d260f08c6308c004732594959fcb883aa1f36b844719e029",
+    "NA_FisherFineArtsTrial_8x6_Emissive.png": "6d56c2ff0d3936a973a58bb8ebfe764cb87c0b34de67c48a8c35fb560efa049e",
+    "NA_FisherFineArtsTrial_8x6_LOD1.fbx": "f3344a199ccac2fb9424b6809e5e1bf8bb1fc2efb8fdec7a6b862366c409f84e",
+    "NA_FisherFineArtsTrial_8x6_LOD1_Win.fbx": "59ace845c69e7e12fb6b6ae74b536786cb384c7cdb2e82de368cc981269128e6",
+    "NA_FisherFineArtsTrial_8x6_LOD2.fbx": "461e06a296805a458f74c7a917b1023cd8b569b4be9a8733fdda69d52e94409d",
+    "NA_FisherFineArtsTrial_8x6_LOD2_BaseColor.png": "0f177face911a3c50b520f5d97317bc502ecafb670e6aa93136883dd5e1dbc90",
+    "NA_FisherFineArtsTrial_8x6_LOD2_ControlMask.png": "73b43e2f58718992309e98635653a4b6ba43c39f5b049308047572e0b5841884",
+    "NA_FisherFineArtsTrial_8x6_LOD2_Emissive.png": "4ced6c12b9b764c1d0e31c8cee4238ce617acbbbd21f9010b1ea7cacab991c9a",
+    "NA_FisherFineArtsTrial_8x6_LOD2_MaskMap.png": "fda5a0863a7b1a7f8d1fa94620a4737fa897bcac834dd46e3c38c70b0e503cda",
+    "NA_FisherFineArtsTrial_8x6_LOD2_Normal.png": "485dfa7f0b5e5a9d6ffe4ac48d55bea7a49ae384af9c4d41c48d5e488f226609",
+    "NA_FisherFineArtsTrial_8x6_LOD2_Win.fbx": "c35241b3dd002406584a1abb1f8ebea3b9c919939b24233c972eb10e75bc382b",
+    "NA_FisherFineArtsTrial_8x6_MaskMap.png": "92c096471c19b280a94d5724bd4fb4ae14d4a6598910d6ce27756bd860625ec0",
+    "NA_FisherFineArtsTrial_8x6_Normal.png": "cd3984cc00bbeed5cfbb06d7173f437c8b8df2d1edd93b06b0be13b385615e67",
+    "NA_FisherFineArtsTrial_8x6_Win.fbx": "507dc77964166961d39263996196b9118bb11de2813b2ad14c357a8859d6f3ca",
+    "settings.json": "220c6bd009b47067d9ec32918598c7bfe360cb11bb4f57ff4a8f6880d4cfaac1"
+   },
+   "final": {
+    "NA_FisherFineArtsTrial_8x6.fbx": "35a3f7439fa1abcdea5c060d7a539ca35df53a4976b865267e0630484a9a992e",
+    "NA_FisherFineArtsTrial_8x6_BaseColor.png": "0e68f46ed8044ef01e90c6556308fcb296a3fe7c1deafee8a7b922d2b8d90355",
+    "NA_FisherFineArtsTrial_8x6_ControlMask.png": "3409d587a654d393d260f08c6308c004732594959fcb883aa1f36b844719e029",
+    "NA_FisherFineArtsTrial_8x6_Emissive.png": "6d56c2ff0d3936a973a58bb8ebfe764cb87c0b34de67c48a8c35fb560efa049e",
+    "NA_FisherFineArtsTrial_8x6_LOD1.fbx": "f3344a199ccac2fb9424b6809e5e1bf8bb1fc2efb8fdec7a6b862366c409f84e",
+    "NA_FisherFineArtsTrial_8x6_LOD1_Win.fbx": "59ace845c69e7e12fb6b6ae74b536786cb384c7cdb2e82de368cc981269128e6",
+    "NA_FisherFineArtsTrial_8x6_LOD2.fbx": "31939a97519795d5bd1bcf620b484853de87f344d8c4d9005314a30aa4c717e1",
+    "NA_FisherFineArtsTrial_8x6_LOD2_BaseColor.png": "95541ba74f49033ac9912d4400fa05a65cf27d0816b3d8dfe042b6252ffa608d",
+    "NA_FisherFineArtsTrial_8x6_LOD2_ControlMask.png": "c83f5ac91e2b222b7a0902b3aabca88c5f482cbb58129386bec10f6fb1c92e73",
+    "NA_FisherFineArtsTrial_8x6_LOD2_Emissive.png": "697adbcbff887e3250fbbcc24b8de36e7ca2fbdb539a0aee9d213ae7d40f03dd",
+    "NA_FisherFineArtsTrial_8x6_LOD2_MaskMap.png": "913a5f0bf4562728e14e9b8e0bda8bdbe7998c7aa3588083682ee91982ff7944",
+    "NA_FisherFineArtsTrial_8x6_LOD2_Normal.png": "1d76acf2bbb6bb397efe258fcacb4653a82f41c31afe5894941652fdf323cdd2",
+    "NA_FisherFineArtsTrial_8x6_LOD2_Win.fbx": "965da7183bcfc2f6c4d478e164183de9696de42d6272687843b3c24b026be2ff",
+    "NA_FisherFineArtsTrial_8x6_MaskMap.png": "92c096471c19b280a94d5724bd4fb4ae14d4a6598910d6ce27756bd860625ec0",
+    "NA_FisherFineArtsTrial_8x6_Normal.png": "cd3984cc00bbeed5cfbb06d7173f437c8b8df2d1edd93b06b0be13b385615e67",
+    "NA_FisherFineArtsTrial_8x6_Win.fbx": "507dc77964166961d39263996196b9118bb11de2813b2ad14c357a8859d6f3ca",
+    "settings.json": "220c6bd009b47067d9ec32918598c7bfe360cb11bb4f57ff4a8f6880d4cfaac1"
+   },
+   "patches": {
+    "NA_FisherFineArtsTrial_8x6_LOD2.fbx": {
+     "delta_sha256": "5b7108b7d91758bd0e05a73a4730ff21690988dd9dc80acc71e31716224d406a",
+     "delta_bytes": 69093,
+     "bytes": 63484
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_BaseColor.png": {
+     "delta_sha256": "bab08c3ae4d22a1967aa2913fc22d8d098b0ba41c0c8191d1f24ebf29092077a",
+     "delta_bytes": 873927,
+     "bytes": 648251
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_ControlMask.png": {
+     "delta_sha256": "88203c63569a5a97ee0b2f33b3106f5ec1a721bea083729ad68ff72f05b5cbab",
+     "delta_bytes": 237235,
+     "bytes": 191485
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_Emissive.png": {
+     "delta_sha256": "884e13f80698938731349d543d83600cd45c839c7f2413e95640f774e1f646fc",
+     "delta_bytes": 15536,
+     "bytes": 19120
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_MaskMap.png": {
+     "delta_sha256": "578fd4bd3d6f16011677ccc10a5e1d95d75eb61b31819fd4ed08580eb9c4fd71",
+     "delta_bytes": 153363,
+     "bytes": 120203
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_Normal.png": {
+     "delta_sha256": "1e407157a1ff4f99cd47a603dc71f4032398713097bfa4b8c8245915b6b44abd",
+     "delta_bytes": 656754,
+     "bytes": 475048
+    },
+    "NA_FisherFineArtsTrial_8x6_LOD2_Win.fbx": {
+     "delta_sha256": "2d04b3a4c5173eb6285e5229df56546fe85e7de63c08fbc8027b906179554c4a",
+     "delta_bytes": 18406,
+     "bytes": 23388
+    }
+   },
+   "removed": []
+  }
+ }
+}

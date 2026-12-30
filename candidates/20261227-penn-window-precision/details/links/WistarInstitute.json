@@ -1,0 +1,212 @@
+{
+ "body_only": true,
+ "note": "Broad phase + triangle separating axes. Above z=0.01 in local metres. Includes unsupported trim, contained surfaces, deliberate offsets, and touching only through auxiliary layers. Areas count both visible and hidden triangle surfaces.",
+ "levels": [
+  [
+   {
+    "projected_separation_m": 0.001,
+    "groups": 5,
+    "above": 3,
+    "high_big": 1,
+    "high_summed_m2": 20.1956,
+    "largest": [
+     {
+      "first": 536,
+      "faces": 12,
+      "area_m2": 20.19559,
+      "lo": [
+       35.34,
+       -31.90999,
+       6.50001
+      ],
+      "hi": [
+       37.32,
+       -27.42999,
+       6.69002
+      ]
+     },
+     {
+      "first": 356,
+      "faces": 132,
+      "area_m2": 10.51206,
+      "lo": [
+       35.268,
+       -27.39,
+       0.16001
+      ],
+      "hi": [
+       37.392,
+       -27.33999,
+       8.85001
+      ]
+     },
+     {
+      "first": 488,
+      "faces": 48,
+      "area_m2": 2.63359,
+      "lo": [
+       35.53,
+       -27.47,
+       0.16001
+      ],
+      "hi": [
+       37.13,
+       -27.4,
+       2.73001
+      ]
+     }
+    ]
+   },
+   {
+    "projected_separation_m": 0.055,
+    "groups": 1,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   }
+  ],
+  [
+   {
+    "projected_separation_m": 0.001,
+    "groups": 9,
+    "above": 7,
+    "high_big": 1,
+    "high_summed_m2": 20.7202,
+    "largest": [
+     {
+      "first": 428,
+      "faces": 12,
+      "area_m2": 20.19559,
+      "lo": [
+       35.34,
+       -31.90999,
+       6.50001
+      ],
+      "hi": [
+       37.32,
+       -27.42999,
+       6.69002
+      ]
+     },
+     {
+      "first": 368,
+      "faces": 12,
+      "area_m2": 1.63815,
+      "lo": [
+       35.488,
+       -27.39,
+       0.16001
+      ],
+      "hi": [
+       35.532,
+       -27.33999,
+       8.85001
+      ]
+     },
+     {
+      "first": 392,
+      "faces": 12,
+      "area_m2": 1.63815,
+      "lo": [
+       37.128,
+       -27.39,
+       0.16001
+      ],
+      "hi": [
+       37.172,
+       -27.33999,
+       8.85001
+      ]
+     },
+     {
+      "first": 356,
+      "faces": 12,
+      "area_m2": 1.63808,
+      "lo": [
+       35.268,
+       -27.39,
+       0.16001
+      ],
+      "hi": [
+       35.312,
+       -27.33999,
+       8.85001
+      ]
+     },
+     {
+      "first": 380,
+      "faces": 12,
+      "area_m2": 1.63808,
+      "lo": [
+       36.028,
+       -27.39,
+       0.16001
+      ],
+      "hi": [
+       36.072,
+       -27.33999,
+       8.85001
+      ]
+     },
+     {
+      "first": 404,
+      "faces": 12,
+      "area_m2": 1.63808,
+      "lo": [
+       37.348,
+       -27.39,
+       0.16001
+      ],
+      "hi": [
+       37.392,
+       -27.33999,
+       8.85001
+      ]
+     },
+     {
+      "first": 416,
+      "faces": 12,
+      "area_m2": 0.5246,
+      "lo": [
+       35.53,
+       -27.47,
+       2.64001
+      ],
+      "hi": [
+       37.13,
+       -27.4,
+       2.73001
+      ]
+     }
+    ]
+   },
+   {
+    "projected_separation_m": 0.055,
+    "groups": 2,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   }
+  ],
+  [
+   {
+    "projected_separation_m": 0.001,
+    "groups": 2,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   },
+   {
+    "projected_separation_m": 0.055,
+    "groups": 2,
+    "above": 0,
+    "high_big": 0,
+    "high_summed_m2": 0.0,
+    "largest": []
+   }
+  ]
+ ]
+}

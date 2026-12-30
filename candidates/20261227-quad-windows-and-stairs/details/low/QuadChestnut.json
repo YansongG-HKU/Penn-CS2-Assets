@@ -1,0 +1,171 @@
+{
+ "asset": "Penn/QuadChestnut",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 41120,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 21.7744,
+   "after_m": 21.7744,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.135,
+   "before_m": 21.7744,
+   "after_m": 21.7744,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.35,
+   "before_m": 21.6256,
+   "after_m": 21.6256,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 1.25,
+   "before_m": 21.5075,
+   "after_m": 21.5075,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 2.5,
+   "before_m": 21.49,
+   "after_m": 21.49,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 21.7744,
+   "after_m": 21.8619,
+   "lost_m": 0.0,
+   "gained_m": 0.0875,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0088,
+   "over_25cm_m": 0.0088,
+   "changed_m": 0.0963,
+   "worst_view_example": {
+    "az_deg": 22.5,
+    "run_m": 0.07,
+    "from_xy": null,
+    "to_xy": [
+     -8.836,
+     -8.2246
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 21.7744,
+   "after_m": 21.8619,
+   "lost_m": 0.0,
+   "gained_m": 0.0875,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0088,
+   "over_25cm_m": 0.0088,
+   "changed_m": 0.0963,
+   "worst_view_example": {
+    "az_deg": 22.5,
+    "run_m": 0.07,
+    "from_xy": null,
+    "to_xy": [
+     -8.836,
+     -8.2246
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 21.6256,
+   "after_m": 21.7306,
+   "lost_m": 0.0,
+   "gained_m": 0.105,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.105,
+   "worst_view_example": {
+    "az_deg": 22.5,
+    "run_m": 0.07,
+    "from_xy": null,
+    "to_xy": [
+     -8.836,
+     -8.2246
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 21.5075,
+   "after_m": 21.5425,
+   "lost_m": 0.0525,
+   "gained_m": 0.0875,
+   "receded_over_1m": 0.0175,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0175,
+   "changed_m": 0.1575,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 0.14,
+    "from_xy": [
+     -8.7908,
+     -8.25
+    ],
+    "to_xy": null
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 21.49,
+   "after_m": 21.5425,
+   "lost_m": 0.0525,
+   "gained_m": 0.105,
+   "receded_over_1m": 0.0175,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0175,
+   "changed_m": 0.175,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 0.14,
+    "from_xy": [
+     -8.7908,
+     -6.67
+    ],
+    "to_xy": null
+   }
+  }
+ ]
+}

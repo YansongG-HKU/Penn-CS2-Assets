@@ -1,0 +1,108 @@
+[
+ {
+  "body": {
+   "before": 13908,
+   "after": 14060,
+   "removed": 13178,
+   "added": 13330,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 209,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 213,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "600f0a027eaa5f2f8788c9abddc2812af3d5799bca21bd0d23715630d99f1441",
+   "after_sha": "891bd25d1fe85898cbad14180d08915c102a85b9ac0ade82b784f8f4776493f2",
+   "delta_bytes": 50560
+  },
+  "windows": {
+   "before": 204,
+   "after": 204,
+   "removed": 204,
+   "added": 204,
+   "before_topology": {
+    "open_edges": 408,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 408,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "f1c4ac2cc5946d03fd988f246b03d1a7186dd22bb8e8e372c07dc329b8aac7e6",
+   "after_sha": "c355e7e79583fff30aa3b8322920e7a2828b82fe28b939de3e52c5582a8ffb0e",
+   "delta_bytes": -464
+  },
+  "adjustments": {
+   "recessed": 34,
+   "casements": 102,
+   "bays": 4
+  }
+ },
+ {
+  "body": {
+   "before": 9288,
+   "after": 9368,
+   "removed": 8640,
+   "added": 8720,
+   "before_topology": {
+    "open_edges": 0,
+    "multiple_owners": 209,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 0,
+    "multiple_owners": 213,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "bf75553fffa99d16aaeb49dc5d6e8fd0def8fd3f4dfe76b76cf621ed04ec955c",
+   "after_sha": "161f1dd1adcf925f047aa36d86e76b5fd985ceb57c9c5133e4b81cf0e5fda86b",
+   "delta_bytes": 41936
+  },
+  "windows": {
+   "before": 204,
+   "after": 204,
+   "removed": 204,
+   "added": 204,
+   "before_topology": {
+    "open_edges": 408,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "after_topology": {
+    "open_edges": 408,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "before_sha": "96bde1947260a257ea94d46993e226c42668f3c592729eb50d6077c67c2ecf11",
+   "after_sha": "2e7313549f707895e8fec63c6aca7a3e608f9d1be3830a9e68aba4a735c70dca",
+   "delta_bytes": -480
+  },
+  "adjustments": {
+   "recessed": 34,
+   "casements": 102,
+   "bays": 4
+  }
+ }
+]

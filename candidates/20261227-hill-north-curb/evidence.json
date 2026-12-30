@@ -1,0 +1,1174 @@
+{
+ "replay": [
+  [
+   "NA_HillCollegeHouse_10x6.fbx",
+   "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+   36198,
+   871516
+  ],
+  [
+   "NA_HillCollegeHouse_10x6_LOD1.fbx",
+   "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+   23886,
+   549612
+  ],
+  [
+   "NA_HillCollegeHouse_10x6_LOD1_Win.fbx",
+   "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+   540,
+   27756
+  ],
+  [
+   "NA_HillCollegeHouse_10x6_LOD2.fbx",
+   "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+   500,
+   32156
+  ],
+  [
+   "NA_HillCollegeHouse_10x6_LOD2_Win.fbx",
+   "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+   540,
+   28236
+  ],
+  [
+   "NA_HillCollegeHouse_10x6_Win.fbx",
+   "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+   540,
+   27756
+  ]
+ ],
+ "raw": {
+  "name": "NA_HillCollegeHouse_10x6_LOD2.fbx",
+  "sha256": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+  "bytes": 32156,
+  "version": 7400,
+  "units_cm": 100,
+  "triangles": 500,
+  "vertices": 468,
+  "bounds_m": [
+   [
+    -40,
+    -24,
+    -0.69
+   ],
+   [
+    40,
+    24,
+    23.950001
+   ]
+  ],
+  "area_m2": [
+   0.00561,
+   0.067777077,
+   1576.5871
+  ],
+  "normal_dot": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "duplicates": 0,
+  "edges": [
+   889,
+   278,
+   0,
+   0
+  ],
+  "geometric_edges": [
+   889,
+   278,
+   0,
+   0
+  ],
+  "uv": [
+   {
+    "zero": 0,
+    "tiny": 0,
+    "flips": 0
+   },
+   {
+    "zero": 0,
+    "tiny": 0,
+    "flips": 0
+   }
+  ],
+  "uv_sha256": "3ecc26c0c75288e0d73ecdd152525d9244b7ece12bbc3f5af1db2f619cc3499c",
+  "basis_1e3": 0,
+  "basis_max": 1e-7
+ },
+ "trial": {
+  "name": "NA_HillCollegeHouse_10x6_LOD2.fbx",
+  "sha256": "355794ed28386e76ab38195a41ca003762c59acc23e640ae452909e16c061375",
+  "bytes": 32012,
+  "version": 7400,
+  "units_cm": 100,
+  "triangles": 486,
+  "vertices": 460,
+  "bounds_m": [
+   [
+    -40,
+    -24,
+    -0.69
+   ],
+   [
+    40,
+    24,
+    23.950001
+   ]
+  ],
+  "area_m2": [
+   0.00561,
+   0.067777077,
+   1704
+  ],
+  "normal_dot": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "duplicates": 0,
+  "edges": [
+   866,
+   274,
+   0,
+   0
+  ],
+  "geometric_edges": [
+   866,
+   274,
+   0,
+   0
+  ],
+  "uv": [
+   {
+    "zero": 0,
+    "tiny": 0,
+    "flips": 0
+   },
+   {
+    "zero": 0,
+    "tiny": 0,
+    "flips": 0
+   }
+  ],
+  "uv_sha256": "aec6f2d062f24fad3971c0a6b61a6c4461b7b2dfffdd04e02574358c1fe28663",
+  "basis_1e3": 0,
+  "basis_max": 1e-7
+ },
+ "open_edges_before": {
+  "abutment_-22.2": 4,
+  "abutment_-18.6": 4,
+  "door": 4,
+  "jambs": 12,
+  "rooftop_tips": 186,
+  "north_bed": 4,
+  "baluster_feet": 32,
+  "baluster_tops": 32
+ },
+ "open_edges_after": {
+  "abutment_-22.2": 4,
+  "abutment_-18.6": 4,
+  "door": 4,
+  "jambs": 12,
+  "rooftop_tips": 186,
+  "baluster_feet": 32,
+  "baluster_tops": 32
+ },
+ "landmarks": [
+  {
+   "bridge": {
+    "n": 1955,
+    "target": 0,
+    "interval_m": [
+     0,
+     0
+    ],
+    "worst_error_m": 0
+   },
+   "trough": {
+    "n": 120,
+    "target": -0.62,
+    "interval_m": [
+     -0.62,
+     -0.62
+    ],
+    "worst_error_m": 0
+   },
+   "entrance": {
+    "n": 16,
+    "target": -18.402,
+    "interval_m": [
+     -18.402,
+     -18.402
+    ],
+    "worst_error_m": 0
+   },
+   "court": {
+    "n": 243,
+    "target": 3.6,
+    "interval_m": [
+     3.5999999,
+     3.5999999
+    ],
+    "worst_error_m": 1e-7
+   },
+   "deck": {
+    "n": 20,
+    "target": 22.95,
+    "interval_m": [
+     22.9500008,
+     22.9500008
+    ],
+    "worst_error_m": 7.6e-7
+   },
+   "rooftop_seats": {
+    "n": 62,
+    "target": 22.95,
+    "interval_m": [
+     22.9500008,
+     22.9500008
+    ],
+    "worst_error_m": 7.6e-7
+   },
+   "tips": [
+    248,
+    [
+     23.9500008,
+     23.9500008
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "bridge_posts_xy_m": [
+    [
+     -2.57,
+     -22.2
+    ],
+    [
+     -2.57,
+     -21.05
+    ],
+    [
+     -2.57,
+     -19.75
+    ],
+    [
+     -2.57,
+     -18.6
+    ],
+    [
+     2.57,
+     -22.2
+    ],
+    [
+     2.57,
+     -21.05
+    ],
+    [
+     2.57,
+     -19.75
+    ],
+    [
+     2.57,
+     -18.6
+    ]
+   ],
+   "windows": {
+    "shell_first": 0,
+    "groups": 270,
+    "samples": 26730,
+    "range_m": [
+     0.0179989,
+     0.0180011
+    ]
+   }
+  },
+  {
+   "bridge": {
+    "n": 1955,
+    "target": 0,
+    "interval_m": [
+     0,
+     0
+    ],
+    "worst_error_m": 0
+   },
+   "trough": {
+    "n": 120,
+    "target": -0.62,
+    "interval_m": [
+     -0.62,
+     -0.62
+    ],
+    "worst_error_m": 0
+   },
+   "entrance": {
+    "n": 16,
+    "target": -18.402,
+    "interval_m": [
+     -18.402,
+     -18.402
+    ],
+    "worst_error_m": 0
+   },
+   "court": {
+    "n": 243,
+    "target": 3.6,
+    "interval_m": [
+     3.5999999,
+     3.5999999
+    ],
+    "worst_error_m": 1e-7
+   },
+   "deck": {
+    "n": 20,
+    "target": 22.95,
+    "interval_m": [
+     22.9500008,
+     22.9500008
+    ],
+    "worst_error_m": 7.6e-7
+   },
+   "rooftop_seats": {
+    "n": 62,
+    "target": 22.95,
+    "interval_m": [
+     22.9500008,
+     22.9500008
+    ],
+    "worst_error_m": 7.6e-7
+   },
+   "tips": [
+    248,
+    [
+     23.9500008,
+     23.9500008
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "bridge_posts_xy_m": [
+    [
+     -2.57,
+     -22.2
+    ],
+    [
+     -2.57,
+     -21.05
+    ],
+    [
+     -2.57,
+     -19.75
+    ],
+    [
+     -2.57,
+     -18.6
+    ],
+    [
+     2.57,
+     -22.2
+    ],
+    [
+     2.57,
+     -21.05
+    ],
+    [
+     2.57,
+     -19.75
+    ],
+    [
+     2.57,
+     -18.6
+    ]
+   ],
+   "windows": {
+    "shell_first": 0,
+    "groups": 270,
+    "samples": 26730,
+    "range_m": [
+     0.0179989,
+     0.0180011
+    ]
+   }
+  },
+  {
+   "bridge": {
+    "n": 1955,
+    "target": 0,
+    "interval_m": [
+     0,
+     0
+    ],
+    "worst_error_m": 0
+   },
+   "trough": {
+    "n": 120,
+    "target": -0.62,
+    "interval_m": [
+     -0.62,
+     -0.62
+    ],
+    "worst_error_m": 0
+   },
+   "entrance": {
+    "n": 16,
+    "target": -18.402,
+    "interval_m": [
+     -18.402,
+     -18.402
+    ],
+    "worst_error_m": 0
+   },
+   "court": {
+    "n": 243,
+    "target": 3.6,
+    "interval_m": [
+     3.6,
+     3.6
+    ],
+    "worst_error_m": 0
+   },
+   "deck": {
+    "n": 20,
+    "target": 22.95,
+    "interval_m": [
+     22.95,
+     22.95
+    ],
+    "worst_error_m": 0
+   },
+   "rooftop_seats": {
+    "n": 62,
+    "target": 22.95,
+    "interval_m": [
+     22.95,
+     22.95
+    ],
+    "worst_error_m": 0
+   },
+   "tips": [
+    62,
+    [
+     23.9500008,
+     23.9500008
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "bridge_posts_xy_m": [
+    [
+     -2.57,
+     -22.2
+    ],
+    [
+     -2.57,
+     -21.05
+    ],
+    [
+     -2.57,
+     -19.75
+    ],
+    [
+     -2.57,
+     -18.6
+    ],
+    [
+     2.57,
+     -22.2
+    ],
+    [
+     2.57,
+     -21.05
+    ],
+    [
+     2.57,
+     -19.75
+    ],
+    [
+     2.57,
+     -18.6
+    ]
+   ],
+   "windows": {
+    "shell_first": 172,
+    "groups": 270,
+    "samples": 26730,
+    "range_m": [
+     0.0179989,
+     0.0180011
+    ]
+   }
+  },
+  {
+   "bridge": {
+    "n": 1955,
+    "target": 0,
+    "interval_m": [
+     0,
+     0
+    ],
+    "worst_error_m": 0
+   },
+   "trough": {
+    "n": 120,
+    "target": -0.62,
+    "interval_m": [
+     -0.62,
+     -0.62
+    ],
+    "worst_error_m": 0
+   },
+   "entrance": {
+    "n": 16,
+    "target": -18.402,
+    "interval_m": [
+     -18.402,
+     -18.402
+    ],
+    "worst_error_m": 0
+   },
+   "court": {
+    "n": 243,
+    "target": 3.6,
+    "interval_m": [
+     3.6,
+     3.6
+    ],
+    "worst_error_m": 0
+   },
+   "deck": {
+    "n": 20,
+    "target": 22.95,
+    "interval_m": [
+     22.95,
+     22.95
+    ],
+    "worst_error_m": 0
+   },
+   "rooftop_seats": {
+    "n": 62,
+    "target": 22.95,
+    "interval_m": [
+     22.95,
+     22.95
+    ],
+    "worst_error_m": 0
+   },
+   "tips": [
+    62,
+    [
+     23.9500008,
+     23.9500008
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "bridge_posts_xy_m": [
+    [
+     -2.57,
+     -22.2
+    ],
+    [
+     -2.57,
+     -21.05
+    ],
+    [
+     -2.57,
+     -19.75
+    ],
+    [
+     -2.57,
+     -18.6
+    ],
+    [
+     2.57,
+     -22.2
+    ],
+    [
+     2.57,
+     -21.05
+    ],
+    [
+     2.57,
+     -19.75
+    ],
+    [
+     2.57,
+     -18.6
+    ]
+   ],
+   "windows": {
+    "shell_first": 140,
+    "groups": 270,
+    "samples": 26730,
+    "range_m": [
+     0.0179989,
+     0.0180011
+    ]
+   }
+  }
+ ],
+ "north": {
+  "inside": {
+   "points": 78147,
+   "levels_m": [
+    [
+     0.08,
+     0.08,
+     0.08
+    ],
+    [
+     0.08,
+     0.08,
+     0.08
+    ],
+    [
+     0.08,
+     0.08,
+     0.08
+    ],
+    [
+     0.08,
+     0.08,
+     0.08
+    ]
+   ],
+   "vs_mid_max_m": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rim": {
+   "points": 14447,
+   "levels_m": [
+    [
+     0.06,
+     0.06,
+     0.06
+    ],
+    [
+     0.06,
+     0.06,
+     0.06
+    ],
+    [
+     0.08,
+     0.08,
+     0.08
+    ],
+    [
+     0.06,
+     0.06,
+     0.06
+    ]
+   ],
+   "vs_mid_max_m": [
+    0,
+    0,
+    0.02,
+    0
+   ]
+  },
+  "uv_distance_1024_px": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "points": 92594
+ },
+ "source_readback": {
+  "NA_HillCollegeHouse_10x6.fbx": {
+   "sha": "676d864c29e1f3fb273a3a8918bb7ff7c1617413392d9c3fc863e4c25f7d3875",
+   "bytes": 871516,
+   "version": 7400,
+   "units_cm": 100,
+   "images": [
+    "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_Emissive.png",
+    "NA_HillCollegeHouse_10x6_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_Base",
+     36198,
+     [
+      1,
+      1,
+      1
+     ],
+     1
+    ]
+   ],
+   "triangles": 36198,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -40,
+     -24,
+     -0.689999
+    ],
+    [
+     40,
+     24,
+     23.950003
+    ]
+   ],
+   "pos_sha": "c5e031cf54e3cfaa75c297acccf0ee53baa4a87a5253fbef5b5b024886fb6287",
+   "normal_sha": "457463f659d6cf22daf3ca305a1224008bc28a2007b2fdeeb58dc9361890af8e",
+   "uv_sha": "a9f77328d115f63e2bc05e6e549e132aaf25373d6613417012201301c97d707c"
+  },
+  "NA_HillCollegeHouse_10x6_LOD1.fbx": {
+   "sha": "71372a8b8b997a6c3d297ca9dac68ff4694d379ab9c852e8a6d91c9b0896bc41",
+   "bytes": 549612,
+   "version": 7400,
+   "units_cm": 100,
+   "images": [
+    "NA_HillCollegeHouse_10x6_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_Emissive.png",
+    "NA_HillCollegeHouse_10x6_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD1_Base",
+     23886,
+     [
+      1,
+      1,
+      1
+     ],
+     1
+    ]
+   ],
+   "triangles": 23886,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -40,
+     -24,
+     -0.689999
+    ],
+    [
+     40,
+     24,
+     23.950003
+    ]
+   ],
+   "pos_sha": "3ee5c155d005398b9b8ec9482ee1ffeae88aebeaf97367eeffc6ce76155c74a1",
+   "normal_sha": "a183109cf8f3143a55970b3e1de17c3070ed59b6e2e0d1caee9e67a7409975e5",
+   "uv_sha": "fa322a87e5c99952e47e8b51edfed74ceecc7cd7938416cfee2a3b098268f516"
+  },
+  "NA_HillCollegeHouse_10x6_LOD1_Win.fbx": {
+   "sha": "92624263bb046bd28e66dea3cd2fa8e5fb17a5c9760372b9df60d639b5315bb3",
+   "bytes": 27756,
+   "version": 7400,
+   "units_cm": 100,
+   "images": [],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD1_Win",
+     540,
+     [
+      1,
+      1,
+      1
+     ],
+     1
+    ]
+   ],
+   "triangles": 540,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -36.018002,
+     -18.018003,
+     4.599996
+    ],
+    [
+     36.018002,
+     18.018005,
+     21.400005
+    ]
+   ],
+   "pos_sha": "62a5d944432a814b3f0f99f29788cb1c70e0a473d2a48d774ed326edb31aa80c",
+   "normal_sha": "17128233d2bcc32414c79db593bae2f912660f4648e0cf4e1399e1aa25fe7e0e",
+   "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2.fbx": {
+   "sha": "a37b2a74f0c9c29026781be80338396db486b3bbb35afad3263f6ff5d1b28d11",
+   "bytes": 32156,
+   "version": 7400,
+   "units_cm": 100,
+   "images": [
+    "NA_HillCollegeHouse_10x6_LOD2_BaseColor.png",
+    "NA_HillCollegeHouse_10x6_LOD2_Emissive.png",
+    "NA_HillCollegeHouse_10x6_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD2_Base",
+     500,
+     [
+      1,
+      1,
+      1
+     ],
+     1
+    ]
+   ],
+   "triangles": 500,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -40,
+     -24,
+     -0.689999
+    ],
+    [
+     40,
+     24,
+     23.950003
+    ]
+   ],
+   "pos_sha": "a6cb7460b7224420f30953ad354735627695b0b589b5d52e8ed0c515abbff9b1",
+   "normal_sha": "b97ed9c3f158c2d938cd77ccfc6ad60823bfc0c582d5385c7e74a627e94eb28c",
+   "uv_sha": "3ecc26c0c75288e0d73ecdd152525d9244b7ece12bbc3f5af1db2f619cc3499c"
+  },
+  "NA_HillCollegeHouse_10x6_LOD2_Win.fbx": {
+   "sha": "7a53d7bd267d1ec7ad488245ad7d3808df836d9b49a3e989f6a68a5c4c90cbf7",
+   "bytes": 28236,
+   "version": 7400,
+   "units_cm": 100,
+   "images": [],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_LOD2_Win",
+     540,
+     [
+      1,
+      1,
+      1
+     ],
+     1
+    ]
+   ],
+   "triangles": 540,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -36.018005,
+     -18.018002,
+     4.599996
+    ],
+    [
+     36.018002,
+     18.018005,
+     21.400005
+    ]
+   ],
+   "pos_sha": "b141524bd19f85309ab510a6dd1596520cbc4c404095e47b937795b339e6f208",
+   "normal_sha": "195b807d506f4acd96906b2024c5b7fbe74208ab9eaace5fca8f8a4a9f767ebe",
+   "uv_sha": "576b063336da24c67c9d778ab1a515b245799144401aaffe1c309685c29bf839"
+  },
+  "NA_HillCollegeHouse_10x6_Win.fbx": {
+   "sha": "2b22a2e33b836a39c43da0ff24ed929cb146d197ec1467b94f80481a46dc1441",
+   "bytes": 27756,
+   "version": 7400,
+   "units_cm": 100,
+   "images": [],
+   "objects": [
+    [
+     "NA_HillCollegeHouse_10x6_Win",
+     540,
+     [
+      1,
+      1,
+      1
+     ],
+     1
+    ]
+   ],
+   "triangles": 540,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -36.018002,
+     -18.018003,
+     4.599996
+    ],
+    [
+     36.018002,
+     18.018005,
+     21.400005
+    ]
+   ],
+   "pos_sha": "62a5d944432a814b3f0f99f29788cb1c70e0a473d2a48d774ed326edb31aa80c",
+   "normal_sha": "17128233d2bcc32414c79db593bae2f912660f4648e0cf4e1399e1aa25fe7e0e",
+   "uv_sha": "bc1242fc2201da1d4abb03c57520f93499de3060f794747b6a54309871fbde97"
+  }
+ },
+ "profiles": [
+  {
+   "height_m": 0.025,
+   "shots": 32534,
+   "both": 20257,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 4.263256414560601e-14,
+   "mean_m": 6.438975662905741e-15
+  },
+  {
+   "height_m": 0.048,
+   "shots": 32534,
+   "both": 20257,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 4.263256414560601e-14,
+   "mean_m": 6.438975662905741e-15
+  },
+  {
+   "height_m": 0.0599,
+   "shots": 32534,
+   "both": 20257,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 4.263256414560601e-14,
+   "mean_m": 6.438975662905741e-15
+  },
+  {
+   "height_m": 0.0601,
+   "shots": 32534,
+   "both": 19953,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 4.263256414560601e-14,
+   "mean_m": 6.270531630647885e-15
+  },
+  {
+   "height_m": 0.07,
+   "shots": 32534,
+   "both": 19953,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 4.263256414560601e-14,
+   "mean_m": 6.277119632758626e-15
+  },
+  {
+   "height_m": 0.0799,
+   "shots": 32534,
+   "both": 19953,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 4.263256414560601e-14,
+   "mean_m": 6.28424179720267e-15
+  },
+  {
+   "height_m": 0.0801,
+   "shots": 32534,
+   "both": 0,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 0,
+   "mean_m": null
+  },
+  {
+   "height_m": 0.085,
+   "shots": 32534,
+   "both": 0,
+   "only_old": 0,
+   "only_new": 0,
+   "moved": 0,
+   "peak_m": 0,
+   "mean_m": null
+  }
+ ],
+ "substrate": {
+  "top": {
+   "points": 228592,
+   "voids": 17168,
+   "delta_m": 2.636779683484747e-16,
+   "raw_uv_px": 0.0000055437531543134355,
+   "f32_uv_px": [
+    0.0000063516764366979596,
+    0.0000355176485982156
+   ],
+   "half_uv_px": [
+    0.0107121729451057,
+    0.055658417693678075
+   ],
+   "half_error_peaks_px": [
+    0.2455701831318038,
+    0.24660852913098097
+   ],
+   "half_error_mean_change_px": 0.005854740305820165
+  },
+  "underside": {
+   "points": 227970,
+   "voids": 17790,
+   "delta_m": 4.163336342344337e-17,
+   "raw_uv_px": 0.000010010708876961871,
+   "f32_uv_px": [
+    0.000003059048787595802,
+    0.00001409510394978497
+   ],
+   "half_uv_px": [
+    0.014936298340965305,
+    0.06680053400862107
+   ],
+   "half_error_peaks_px": [
+    0.2444835985654663,
+    0.24655421786951592
+   ],
+   "half_error_mean_change_px": 0.01011721702453211
+  },
+  "s": [
+   {
+    "height_m": -0.022,
+    "shots": 32534,
+    "both": 32534,
+    "only_old": 0,
+    "only_new": 0,
+    "moved": 0,
+    "peak_m": 2.842170943040401e-14,
+    "mean_m": 4.465298304537754e-15
+   },
+   {
+    "height_m": 0.025,
+    "shots": 32534,
+    "both": 29373,
+    "only_old": 0,
+    "only_new": 0,
+    "moved": 0,
+    "peak_m": 2.842170943040401e-14,
+    "mean_m": 1.4273507685127399e-15
+   },
+   {
+    "height_m": 0.048,
+    "shots": 32534,
+    "both": 29373,
+    "only_old": 0,
+    "only_new": 0,
+    "moved": 0,
+    "peak_m": 2.842170943040401e-14,
+    "mean_m": 1.4273507685127399e-15
+   },
+   {
+    "height_m": 0.07,
+    "shots": 32534,
+    "both": 29219,
+    "only_old": 154,
+    "only_new": 0,
+    "moved": 10930,
+    "peak_m": 30.958450710016415,
+    "mean_m": 0.2063352848178528
+   },
+   {
+    "height_m": 0.085,
+    "shots": 32534,
+    "both": 27465,
+    "only_old": 0,
+    "only_new": 0,
+    "moved": 0,
+    "peak_m": 0,
+    "mean_m": 0
+   }
+  ]
+ },
+ "size": {
+  "source_zip": {
+   "zip_bytes": 6598329,
+   "zip_sha256": "3b3ad9bd47a8bf22dbc4424f69dbaf2549709ae5691b2b72faabd7ed087e758a",
+   "bytes": 7319685
+  },
+  "deflate6_raw": [
+   16389,
+   16215
+  ],
+  "estimated_trial_zip_bytes": 6598155,
+  "trial_directory_bytes": 7319541
+ },
+ "viewpoints": [
+  {
+   "origin": [
+    37.7,
+    23.2,
+    0.045
+   ],
+   "az": 141,
+   "el": 19,
+   "w": 1.26,
+   "W": 492,
+   "H": 236
+  },
+  {
+   "origin": [
+    37.67,
+    23.2,
+    0.045
+   ],
+   "az": 168,
+   "el": 3.6,
+   "w": 0.87,
+   "W": 492,
+   "H": 236
+  },
+  {
+   "origin": [
+    0,
+    -20.1,
+    1.2
+   ],
+   "az": 25,
+   "el": 15,
+   "w": 10.5,
+   "W": 492,
+   "H": 236
+  }
+ ],
+ "baseline": "24c54fa06db4e303ad6d5886dbd7a5f6fb1e3ac3",
+ "game": "pending",
+ "blender_trial": "pending"
+}

@@ -1,0 +1,3 @@
+# 2026-12-14 model-stage follow-up
+
+Independently re-read the five recovered Irvine Auditorium candidate meshes with Blender 4.3.2. Body main, LOD1 and LOD2: **19,196 / 16,088 / 562 triangles**; main/LOD1 window submeshes: 518 each. All five had a UV layer and no zero-area faces (threshold `1e-11 m²`); each body had one material slot. The 562 count applies to the entire candidate far body, not a stand-alone low wing. This checks the existing roof candidate without rebuilding it. LOD1 retains roughly 84% of main triangles; review window and ornament cost from matched views before simplifying, rather than blindly decimating. This was a local readback of the candidate, not a new upload, texture semantic check, or Editor/game result.

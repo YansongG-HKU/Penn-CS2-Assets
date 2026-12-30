@@ -1,0 +1,96 @@
+[
+ {
+  "detached": 0,
+  "pairs": 0,
+  "exposed": 0,
+  "crossings": 0,
+  "samples": {
+   "stations": 8112,
+   "first_outward": 2339,
+   "outward_lt_0_7m": 2339,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 46.2581,
+   "backing_distance_m_p0_p50_p100": [
+    0.017998,
+    0.018,
+    0.085
+   ]
+  },
+  "first": [],
+  "old_crossings": 928,
+  "trimmed": 232,
+  "added_faces": 0,
+  "body": {
+   "old": 13089,
+   "new": 12985,
+   "touch": 2320,
+   "removed": 104,
+   "topology_before": {
+    "open_edges": 620,
+    "multiple_owners": 210,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 412,
+    "multiple_owners": 210,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "2afc6c8e3d3ba1f8ea319403663f9fff2210837efc031ef6ba705d2dc9156d36",
+   "new_sha": "20e84ea01d1353bb91d5145d2baddc5e5aedf075d7871b325d12d9f1730ca49a",
+   "bytes": 1536
+  }
+ },
+ {
+  "detached": 0,
+  "pairs": 0,
+  "exposed": 0,
+  "crossings": 0,
+  "samples": {
+   "stations": 8112,
+   "first_outward": 2324,
+   "outward_lt_0_7m": 2324,
+   "missed_back": 0,
+   "below_1mm": 0,
+   "deep_20cm": 0,
+   "in_front_area_weighted_m2": 45.9965,
+   "backing_distance_m_p0_p50_p100": [
+    0.017998,
+    0.018,
+    0.085
+   ]
+  },
+  "first": [],
+  "old_crossings": 208,
+  "trimmed": 52,
+  "added_faces": 360,
+  "body": {
+   "old": 10761,
+   "new": 11017,
+   "touch": 520,
+   "removed": 104,
+   "topology_before": {
+    "open_edges": 590,
+    "multiple_owners": 210,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "topology": {
+    "open_edges": 1102,
+    "multiple_owners": 210,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "old_sha": "30fbeafca2576e6251d70d62bd6f79d518bd01457caf70b01cc6f7ef597109e3",
+   "new_sha": "c95462248348066c4a0ba629cc634c340fd5f443e0845832adcfec398a51c4d7",
+   "bytes": 4672
+  }
+ }
+]

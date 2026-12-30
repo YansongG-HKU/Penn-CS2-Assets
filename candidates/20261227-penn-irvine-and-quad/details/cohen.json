@@ -1,0 +1,1231 @@
+{
+ "baseline": [
+  {
+   "tris": 14702,
+   "windows": 216,
+   "body_topology": {
+    "open_edges": 432,
+    "multiple_owners": 224,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "base_and_summit_m": [
+    -6e-06,
+    23.00001
+   ],
+   "clusters_clear_of_structure": 80,
+   "overlap": {
+    "incidences": 3522,
+    "pairwise_m2": 2582.414444,
+    "centers_exposed": 854,
+    "area_of_exposed_pairs_m2": 14.27303,
+    "normal_exposed": 722,
+    "area_normal_m2": 14.070626,
+    "largest": [
+     [
+      0.459001,
+      41,
+      14475,
+      [
+       22.2,
+       -8.33999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      7234,
+      [
+       22.2,
+       -7.65999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      12099,
+      [
+       -22.2,
+       -7.65999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      4858,
+      [
+       -22.2,
+       -8.33999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      2218,
+      [
+       1.84,
+       -17.69999,
+       17.95001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      9723,
+      [
+       -1.84,
+       -17.69999,
+       18.10001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      2746,
+      [
+       -4.16,
+       -17.69999,
+       17.95001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      9459,
+      [
+       1.16,
+       -17.69999,
+       18.10001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      2482,
+      [
+       -1.16,
+       -17.69999,
+       17.95001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      5122,
+      [
+       -22.2,
+       -4.33999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      5650,
+      [
+       -22.2,
+       3.66001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      5914,
+      [
+       -22.2,
+       7.66001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      13155,
+      [
+       -22.2,
+       8.34001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      6706,
+      [
+       22.2,
+       0.34001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      5386,
+      [
+       -22.2,
+       -0.33999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      12627,
+      [
+       -22.2,
+       0.34001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      6442,
+      [
+       22.2,
+       4.34001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      6178,
+      [
+       22.2,
+       8.34001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      12891,
+      [
+       -22.2,
+       4.34001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      12363,
+      [
+       -22.2,
+       -3.65999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      13947,
+      [
+       22.2,
+       -0.33999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      13683,
+      [
+       22.2,
+       3.66001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      14211,
+      [
+       22.2,
+       -4.33999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      6970,
+      [
+       22.2,
+       -3.65999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      13419,
+      [
+       22.2,
+       7.66001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.455963,
+      46,
+      9195,
+      [
+       4.15168,
+       -17.69999,
+       18.09908
+      ],
+      6
+     ],
+     [
+      0.446738,
+      46,
+      1954,
+      [
+       4.82269,
+       -17.69999,
+       17.94358
+      ],
+      6
+     ],
+     [
+      0.4437,
+      46,
+      9987,
+      [
+       -4.81868,
+       -17.69999,
+       18.09673
+      ],
+      6
+     ],
+     [
+      0.002938,
+      11027,
+      11033,
+      [
+       -0.33598,
+       14.05001,
+       17.1832
+      ],
+      3
+     ],
+     [
+      0.002938,
+      7595,
+      7601,
+      [
+       16.33598,
+       -14.04999,
+       17.18321
+      ],
+      3
+     ],
+     [
+      0.002938,
+      10235,
+      10241,
+      [
+       -16.33598,
+       14.05001,
+       17.1832
+      ],
+      3
+     ],
+     [
+      0.002938,
+      8915,
+      8921,
+      [
+       -15.66402,
+       -14.04999,
+       17.18321
+      ],
+      3
+     ],
+     [
+      0.002938,
+      8651,
+      8657,
+      [
+       -10.66402,
+       -14.04999,
+       17.18321
+      ],
+      3
+     ],
+     [
+      0.002938,
+      7859,
+      7865,
+      [
+       11.33598,
+       -14.04999,
+       17.18321
+      ],
+      3
+     ],
+     [
+      0.002938,
+      11555,
+      11561,
+      [
+       10.66402,
+       14.05001,
+       17.1832
+      ],
+      3
+     ]
+    ]
+   },
+   "win_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0012038339752393765
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.001196026802062988
+    }
+   ],
+   "window_trace": {
+    "samples": 864,
+    "area_m2": 347.7599,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   "backing": {
+    "groups": 108,
+    "samples": 36936,
+    "within_51mm": 36936,
+    "within_201mm": 36936,
+    "visible": 25845,
+    "unbacked_visible": 0,
+    "fully_obscured": 0,
+    "least_exposed_fraction": 0.260234,
+    "median_back_m": 0.004499,
+    "p95_back_m": 0.004503
+   },
+   "entrance": {
+    "treads": [
+     0,
+     704
+    ],
+    "landing": [
+     0,
+     1760
+    ],
+    "door": [
+     0,
+     6048
+    ],
+    "street": 0,
+    "rail_hits": 52
+   }
+  },
+  {
+   "tris": 9446,
+   "windows": 216,
+   "body_topology": {
+    "open_edges": 432,
+    "multiple_owners": 224,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "base_and_summit_m": [
+    -6e-06,
+    23.00001
+   ],
+   "clusters_clear_of_structure": 80,
+   "overlap": {
+    "incidences": 66,
+    "pairwise_m2": 2576.884819,
+    "centers_exposed": 28,
+    "area_of_exposed_pairs_m2": 12.821421,
+    "normal_exposed": 28,
+    "area_normal_m2": 12.821421,
+    "largest": [
+     [
+      0.459001,
+      42,
+      3094,
+      [
+       -22.2,
+       -8.33999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      7707,
+      [
+       -22.2,
+       -7.65999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      4606,
+      [
+       22.2,
+       -7.65999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      9219,
+      [
+       22.2,
+       -8.33999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      1750,
+      [
+       -4.16,
+       -17.69999,
+       17.95001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      1414,
+      [
+       1.84,
+       -17.69999,
+       17.95001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      6195,
+      [
+       -1.84,
+       -17.69999,
+       18.10001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      6027,
+      [
+       1.16,
+       -17.69999,
+       18.10001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      46,
+      1582,
+      [
+       -1.16,
+       -17.69999,
+       17.95001
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      8211,
+      [
+       -22.2,
+       4.34001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      7875,
+      [
+       -22.2,
+       -3.65999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      3766,
+      [
+       -22.2,
+       7.66001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      8379,
+      [
+       -22.2,
+       8.34001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      8043,
+      [
+       -22.2,
+       0.34001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      3598,
+      [
+       -22.2,
+       3.66001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      3262,
+      [
+       -22.2,
+       -4.33999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      8547,
+      [
+       22.2,
+       7.66001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      4438,
+      [
+       22.2,
+       -3.65999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      9051,
+      [
+       22.2,
+       -4.33999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      8715,
+      [
+       22.2,
+       3.66001,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      4102,
+      [
+       22.2,
+       4.34001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      3934,
+      [
+       22.2,
+       8.34001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      42,
+      3430,
+      [
+       -22.2,
+       -0.33999,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      4270,
+      [
+       22.2,
+       0.34001,
+       17.95
+      ],
+      6
+     ],
+     [
+      0.459001,
+      41,
+      8883,
+      [
+       22.2,
+       -0.33999,
+       18.1
+      ],
+      6
+     ],
+     [
+      0.455963,
+      46,
+      5859,
+      [
+       4.15168,
+       -17.69999,
+       18.09908
+      ],
+      6
+     ],
+     [
+      0.446738,
+      46,
+      1246,
+      [
+       4.82269,
+       -17.69999,
+       17.94358
+      ],
+      6
+     ],
+     [
+      0.4437,
+      46,
+      6363,
+      [
+       -4.81868,
+       -17.69999,
+       18.09673
+      ],
+      6
+     ]
+    ]
+   },
+   "win_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.0012038339752393765
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 0.001196026802062988
+    }
+   ],
+   "window_trace": {
+    "samples": 864,
+    "area_m2": 347.7599,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   "backing": {
+    "groups": 108,
+    "samples": 36936,
+    "within_51mm": 36936,
+    "within_201mm": 36936,
+    "visible": 31713,
+    "unbacked_visible": 0,
+    "fully_obscured": 0,
+    "least_exposed_fraction": 0.327485,
+    "median_back_m": 0.004499,
+    "p95_back_m": 0.004503
+   },
+   "entrance": {
+    "treads": [
+     0,
+     704
+    ],
+    "landing": [
+     0,
+     1760
+    ],
+    "door": [
+     0,
+     6048
+    ],
+    "street": 0,
+    "rail_hits": 52
+   }
+  },
+  {
+   "tris": 1196,
+   "windows": 289,
+   "body_topology": {
+    "open_edges": 107,
+    "multiple_owners": 27,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "base_and_summit_m": [
+    -8e-06,
+    23.000013
+   ],
+   "clusters_clear_of_structure": 0,
+   "overlap": {
+    "incidences": 0,
+    "pairwise_m2": 0.0,
+    "centers_exposed": 0,
+    "area_of_exposed_pairs_m2": 0.0,
+    "normal_exposed": 0,
+    "area_normal_m2": 0.0,
+    "largest": []
+   },
+   "win_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.5004826610673966e-06
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 3.3378601074218754e-06
+    }
+   ],
+   "window_trace": {
+    "samples": 1156,
+    "area_m2": 347.7599,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 2e-07,
+    "offset_m_p95": 0.158
+   },
+   "backing": {
+    "groups": 125,
+    "samples": 49419,
+    "within_51mm": 49419,
+    "within_201mm": 49419,
+    "visible": 48070,
+    "unbacked_visible": 0,
+    "fully_obscured": 1,
+    "least_exposed_fraction": 0.0,
+    "median_back_m": 0.018,
+    "p95_back_m": 0.018004
+   },
+   "entrance": {
+    "treads": [
+     0,
+     704
+    ],
+    "landing": [
+     0,
+     1760
+    ],
+    "door": [
+     0,
+     6048
+    ],
+    "street": 0,
+    "rail_hits": 52,
+    "above_arch_p01_rgb": [
+     10.3,
+     13.2,
+     16.1
+    ],
+    "dark_point_count": 710,
+    "step_rail_bleed": 704
+   }
+  }
+ ],
+ "candidate": [
+  {
+   "tris": 18020,
+   "windows": 384,
+   "body_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "base_and_summit_m": [
+    -2e-06,
+    23.000004
+   ],
+   "clusters_clear_of_structure": 0,
+   "overlap": {
+    "incidences": 0,
+    "pairwise_m2": 0.0,
+    "centers_exposed": 0,
+    "area_of_exposed_pairs_m2": 0.0,
+    "normal_exposed": 0,
+    "area_normal_m2": 0.0,
+    "largest": []
+   },
+   "win_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2977141522773056e-06
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.026557922363283e-06
+    }
+   ],
+   "window_trace": {
+    "samples": 1536,
+    "area_m2": 349.2116,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   "backing": {
+    "groups": 108,
+    "samples": 65664,
+    "within_51mm": 65664,
+    "within_201mm": 65664,
+    "visible": 57169,
+    "unbacked_visible": 0,
+    "fully_obscured": 0,
+    "least_exposed_fraction": 0.763158,
+    "median_back_m": 0.024,
+    "p95_back_m": 0.024
+   },
+   "body_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2817552292053736e-07
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.1920928955078124e-07
+    }
+   ],
+   "entrance": {
+    "treads": [
+     704,
+     704
+    ],
+    "landing": [
+     1760,
+     1760
+    ],
+    "door": [
+     6048,
+     6048
+    ],
+    "street": 5996,
+    "rail_hits": 52
+   }
+  },
+  {
+   "tris": 11404,
+   "windows": 384,
+   "body_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "base_and_summit_m": [
+    -2e-06,
+    23.000004
+   ],
+   "clusters_clear_of_structure": 0,
+   "overlap": {
+    "incidences": 0,
+    "pairwise_m2": 0.0,
+    "centers_exposed": 0,
+    "area_of_exposed_pairs_m2": 0.0,
+    "normal_exposed": 0,
+    "area_normal_m2": 0.0,
+    "largest": []
+   },
+   "win_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2977141522773056e-06
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.026557922363283e-06
+    }
+   ],
+   "window_trace": {
+    "samples": 1536,
+    "area_m2": 349.2116,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   "backing": {
+    "groups": 108,
+    "samples": 65664,
+    "within_51mm": 65664,
+    "within_201mm": 65664,
+    "visible": 62401,
+    "unbacked_visible": 0,
+    "fully_obscured": 0,
+    "least_exposed_fraction": 0.910981,
+    "median_back_m": 0.024,
+    "p95_back_m": 0.024
+   },
+   "body_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2817552292053736e-07
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 1.1920928955078144e-07
+    }
+   ],
+   "entrance": {
+    "treads": [
+     704,
+     704
+    ],
+    "landing": [
+     1760,
+     1760
+    ],
+    "door": [
+     6048,
+     6048
+    ],
+    "street": 5996,
+    "rail_hits": 52
+   }
+  },
+  {
+   "tris": 496,
+   "windows": 384,
+   "body_topology": {
+    "open_edges": 0,
+    "multiple_owners": 0,
+    "wrong_pair": 0,
+    "repeated_triangles": 0,
+    "collapsed_edges": 0
+   },
+   "base_and_summit_m": [
+    -2e-06,
+    23.000002
+   ],
+   "clusters_clear_of_structure": 0,
+   "overlap": {
+    "incidences": 0,
+    "pairwise_m2": 0.0,
+    "centers_exposed": 0,
+    "area_of_exposed_pairs_m2": 0.0,
+    "normal_exposed": 0,
+    "area_normal_m2": 0.0,
+    "largest": []
+   },
+   "win_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.2977141522773056e-06
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 2.026557922363283e-06
+    }
+   ],
+   "window_trace": {
+    "samples": 1536,
+    "area_m2": 349.2116,
+    "no_match_m2": 0.0,
+    "different_uv_m2": 0.0,
+    "small_uv_difference_m2": 0.0,
+    "uv_error_p95": 0.0,
+    "offset_m_p95": 0.0
+   },
+   "backing": {
+    "groups": 108,
+    "samples": 65664,
+    "within_51mm": 65664,
+    "within_201mm": 65664,
+    "visible": 65664,
+    "unbacked_visible": 0,
+    "fully_obscured": 0,
+    "least_exposed_fraction": 1.0,
+    "median_back_m": 0.024,
+    "p95_back_m": 0.024
+   },
+   "body_uv": [
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.5422303638106195e-06
+    },
+    {
+     "zero": 0,
+     "small": 0,
+     "intersections": 0,
+     "max_overlap": 0.0,
+     "min_area": 7.510185241699223e-06
+    }
+   ],
+   "entrance": {
+    "treads": [
+     704,
+     704
+    ],
+    "landing": [
+     1760,
+     1760
+    ],
+    "door": [
+     6048,
+     6048
+    ],
+    "street": 6048,
+    "rail_hits": 0,
+    "above_arch_p01_rgb": [
+     159.0,
+     151.7,
+     130.8
+    ],
+    "dark_point_count": 0,
+    "step_rail_bleed": 0
+   }
+  }
+ ]
+}
